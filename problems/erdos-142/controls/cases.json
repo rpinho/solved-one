@@ -1,0 +1,44 @@
+[
+  [
+    "duplicate point",
+    "duplicate-point.json",
+    2,
+    false,
+    "duplicate point"
+  ],
+  [
+    "planted progression",
+    "planted-progression.json",
+    2,
+    false,
+    "forbidden progression"
+  ],
+  [
+    "outside interval",
+    "out-of-range.json",
+    2,
+    false,
+    "outside"
+  ],
+  [
+    "k=4 witness",
+    "../best/r4-150.json",
+    0,
+    true,
+    "59"
+  ],
+  [
+    "k=5 row 116",
+    "../best/r5-116.json",
+    0,
+    true,
+    "68"
+  ],
+  [
+    "k=6 witness",
+    "../best/r6-151.json",
+    0,
+    true,
+    "96"
+  ]
+]

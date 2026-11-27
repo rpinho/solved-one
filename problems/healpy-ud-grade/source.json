@@ -1,0 +1,75 @@
+{
+  "upstream": "healpy/healpy",
+  "pin": "aad0318075c9e7c8016f9b38ea1cce29d8652158",
+  "paths": [
+    "lib/healpy/pixelfunc.py"
+  ],
+  "suite": "healpy",
+  "suite_minimum": 442,
+  "regression_total": 24,
+  "submodules": true,
+  "control_repository": "rpinho/healpy",
+  "control_commit": "281329d19ea7512ca28080a76d8d51dacd8311e5",
+  "fixtures": {
+    "full_weights/healpix_full_weights_nside_0032.fits": [
+      "https://raw.githubusercontent.com/healpy/healpy-data/9ae7af095679c424dc0b085ccd0620c53f0f2928/full_weights/healpix_full_weights_nside_0032.fits",
+      "ca8f75a43999c6fe11b62a7c158c1b6a46a3a07b3ce48c9dee4ecb2263465bc4"
+    ],
+    "full_weights/healpix_full_weights_nside_0064.fits": [
+      "https://raw.githubusercontent.com/healpy/healpy-data/9ae7af095679c424dc0b085ccd0620c53f0f2928/full_weights/healpix_full_weights_nside_0064.fits",
+      "740ba942cc5c5bcb5c70ccf017dd6175d686f870f1ac3e0ee4dc64bd6a52a398"
+    ],
+    "pixel_window_functions/pixel_window_n0002.fits": [
+      "https://raw.githubusercontent.com/healpy/healpy-data/9ae7af095679c424dc0b085ccd0620c53f0f2928/pixel_window_functions/pixel_window_n0002.fits",
+      "35586160485dbe0b9883306b8b64d3b6a3b6b498afee7fa552f77a4aacf99398"
+    ],
+    "pixel_window_functions/pixel_window_n0004.fits": [
+      "https://raw.githubusercontent.com/healpy/healpy-data/9ae7af095679c424dc0b085ccd0620c53f0f2928/pixel_window_functions/pixel_window_n0004.fits",
+      "821a6257ae523f874257ed0f03aa82903d7ae260b536865412c5ae57a6e1b211"
+    ],
+    "pixel_window_functions/pixel_window_n0008.fits": [
+      "https://raw.githubusercontent.com/healpy/healpy-data/9ae7af095679c424dc0b085ccd0620c53f0f2928/pixel_window_functions/pixel_window_n0008.fits",
+      "09b84c7c95b69b581a7f25830aaf759448886d93ecc51694878947e8900767bd"
+    ],
+    "pixel_window_functions/pixel_window_n0016.fits": [
+      "https://raw.githubusercontent.com/healpy/healpy-data/9ae7af095679c424dc0b085ccd0620c53f0f2928/pixel_window_functions/pixel_window_n0016.fits",
+      "24017a12da632f8c7875e80262af502d015b33934c61cb7f06a534b5dc80d8fb"
+    ],
+    "pixel_window_functions/pixel_window_n0032.fits": [
+      "https://raw.githubusercontent.com/healpy/healpy-data/9ae7af095679c424dc0b085ccd0620c53f0f2928/pixel_window_functions/pixel_window_n0032.fits",
+      "90d5ebfba312d6926112ca7aadf8e051795f25a4c2db60af8bb492070db8af07"
+    ],
+    "pixel_window_functions/pixel_window_n0064.fits": [
+      "https://raw.githubusercontent.com/healpy/healpy-data/9ae7af095679c424dc0b085ccd0620c53f0f2928/pixel_window_functions/pixel_window_n0064.fits",
+      "5b4bac84881cb242778ac3ec7d6023eb90a07a9747281ccb4e1cd1ee93f91693"
+    ],
+    "pixel_window_functions/pixel_window_n0128.fits": [
+      "https://raw.githubusercontent.com/healpy/healpy-data/9ae7af095679c424dc0b085ccd0620c53f0f2928/pixel_window_functions/pixel_window_n0128.fits",
+      "830c1edee68c66f3a0545d1bb0202f1740d0eba1ba51bf8c589470029f8079f6"
+    ],
+    "pixel_window_functions/pixel_window_n0256.fits": [
+      "https://raw.githubusercontent.com/healpy/healpy-data/9ae7af095679c424dc0b085ccd0620c53f0f2928/pixel_window_functions/pixel_window_n0256.fits",
+      "cbd4d0af61bf782b8d5959dee53cf62e3f32f289f16049affd8eba87b8ab1270"
+    ],
+    "pixel_window_functions/pixel_window_n0512.fits": [
+      "https://raw.githubusercontent.com/healpy/healpy-data/9ae7af095679c424dc0b085ccd0620c53f0f2928/pixel_window_functions/pixel_window_n0512.fits",
+      "e8347684500ea839dac2512b37cc39a5f59bddd41055f42c8efe8260d9d0a4b1"
+    ],
+    "pixel_window_functions/pixel_window_n1024.fits": [
+      "https://raw.githubusercontent.com/healpy/healpy-data/9ae7af095679c424dc0b085ccd0620c53f0f2928/pixel_window_functions/pixel_window_n1024.fits",
+      "d1d2afc8b0cf662f46664ee680065d703c1082257586c20ace49f8fc672ae8f7"
+    ],
+    "pixel_window_functions/pixel_window_n2048.fits": [
+      "https://raw.githubusercontent.com/healpy/healpy-data/9ae7af095679c424dc0b085ccd0620c53f0f2928/pixel_window_functions/pixel_window_n2048.fits",
+      "15ec2d48a18dd6ef22bc92386c1971a209641b3a087e0b403ee84a47611c0113"
+    ],
+    "pixel_window_functions/pixel_window_n4096.fits": [
+      "https://raw.githubusercontent.com/healpy/healpy-data/9ae7af095679c424dc0b085ccd0620c53f0f2928/pixel_window_functions/pixel_window_n4096.fits",
+      "0078edc41305f983c32e0ef5f46560bce887e7a50ec8c071527bbce93d45138a"
+    ],
+    "pixel_window_functions/pixel_window_n8192.fits": [
+      "https://raw.githubusercontent.com/healpy/healpy-data/9ae7af095679c424dc0b085ccd0620c53f0f2928/pixel_window_functions/pixel_window_n8192.fits",
+      "9850ebad1824fdcc4179e415bd5040503f34fd483f2c7a60d451bc79cba00130"
+    ]
+  }
+}

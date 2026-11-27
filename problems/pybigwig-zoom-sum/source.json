@@ -1,0 +1,10 @@
+{
+  "upstream": "deeptools/pyBigWig",
+  "pin": "91362c55d40da9dcf007d5e0cdb4fd6118234151",
+  "paths": ["libBigWig/bwStats.c"],
+  "suite": "pybigwig",
+  "suite_minimum": 5,
+  "regression_total": 7,
+  "control_repository": "rpinho/pyBigWig",
+  "control_commit": "2b38c56ac1090f5bd05ae96ff62be082b8179a67"
+}

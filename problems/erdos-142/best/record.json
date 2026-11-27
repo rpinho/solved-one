@@ -1,0 +1,26 @@
+{
+  "name": "Erdős #142 – progression-free sets",
+  "value": "r_5(117) ≥ 68",
+  "holder": "@rpinho",
+  "extension": "json",
+  "active": "r5-117.json",
+  "improvements": [],
+  "rows": {
+    "r4-150": {
+      "file": "r4-150.json",
+      "holder": "@rpinho"
+    },
+    "r5-116": {
+      "file": "r5-116.json",
+      "holder": "@rpinho"
+    },
+    "r5-117": {
+      "file": "r5-117.json",
+      "holder": "@rpinho"
+    },
+    "r6-151": {
+      "file": "r6-151.json",
+      "holder": "@rpinho"
+    }
+  }
+}

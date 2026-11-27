@@ -1,0 +1,30 @@
+[
+  [
+    "loop",
+    "loop.json",
+    2,
+    false,
+    "invalid endpoint"
+  ],
+  [
+    "disconnected",
+    "disconnected.json",
+    2,
+    false,
+    "connected"
+  ],
+  [
+    "excluded K4",
+    "k4.json",
+    2,
+    false,
+    "excluded"
+  ],
+  [
+    "colourable parallel edges",
+    "parallel-colourable.json",
+    1,
+    false,
+    "five-colouring exists"
+  ]
+]

@@ -1,0 +1,13 @@
+{
+  "upstream": "brentp/cyvcf2",
+  "pin": "65a193c3611b9f5c87f1c28c79ff9787f6f6deab",
+  "paths": [
+    "cyvcf2/cyvcf2.pyx"
+  ],
+  "suite": "cyvcf2",
+  "suite_minimum": 137,
+  "regression_total": 3,
+  "submodules": true,
+  "control_repository": "rpinho/cyvcf2",
+  "control_commit": "5d153486df4103fab94f5e8bd3dba6df938b4e40"
+}

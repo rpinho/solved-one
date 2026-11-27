@@ -1,0 +1,10 @@
+{
+  "upstream": "marcelm/dnaio",
+  "pin": "d23e5669f453be169f6a090dd5b4ddc9c5757e39",
+  "paths": ["src/dnaio/chunks.py"],
+  "suite": "dnaio",
+  "suite_minimum": 643,
+  "regression_total": 7,
+  "control_repository": "rpinho/dnaio",
+  "control_commit": "b7b5c724bcde90706d2799b21b6566ec20124bd5"
+}

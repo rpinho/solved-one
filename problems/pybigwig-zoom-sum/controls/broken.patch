@@ -1,0 +1,6 @@
+diff --git a/libBigWig/bwStats.c b/libBigWig/bwStats.c
+--- a/libBigWig/bwStats.c
++++ b/libBigWig/bwStats.c
+@@ -1 +1 @@
+-absent source line
++replacement

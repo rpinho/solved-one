@@ -1,0 +1,6 @@
+diff --git a/cyvcf2/cyvcf2.pyx b/cyvcf2/cyvcf2.pyx
+--- a/cyvcf2/cyvcf2.pyx
++++ b/cyvcf2/cyvcf2.pyx
+@@ -1 +1 @@
+-absent source line
++replacement

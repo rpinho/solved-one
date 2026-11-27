@@ -1,0 +1,75 @@
+name: Verify submission
+
+on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
+  statuses: write
+
+concurrency:
+  group: submission-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      BASE_SHA: ${{ github.event.pull_request.base.sha }}
+      HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+      PR_NUMBER: ${{ github.event.pull_request.number }}
+      PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+      RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+    steps:
+      - name: Mark the PR head pending
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [[ "$HEAD_SHA" =~ ^[0-9a-f]{40}$ ]]
+          gh api --method POST "repos/$GITHUB_REPOSITORY/statuses/$HEAD_SHA" \
+            -f state=pending -f context="open-problems / verify" \
+            -f target_url="$RUN_URL" -f description="Checking the submission" >/dev/null
+
+      - name: Check out the trusted base
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Fetch the submitted commit as Git data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [[ "$PR_NUMBER" =~ ^[0-9]+$ ]]
+          auth="$(printf 'x-access-token:%s' "$GH_TOKEN" | base64 -w0)"
+          printf '::add-mask::%s\n' "$auth"
+          git -c "http.https://github.com/.extraheader=AUTHORIZATION: basic $auth" \
+            fetch --no-tags origin "refs/pull/$PR_NUMBER/head"
+          test "$(git rev-parse FETCH_HEAD)" = "$HEAD_SHA"
+
+      - name: Check the one added file
+        id: checker
+        run: tools/run_ci_local.sh pr --base "$BASE_SHA" --head "$HEAD_SHA" --author "$PR_AUTHOR"
+
+      - name: Record the verdict
+        if: always()
+        env:
+          OUTCOME: ${{ steps.checker.outcome }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [[ "$OUTCOME" == success ]]; then
+            state=success
+            verdict="Passed. The certificate improved or settled the problem."
+          else
+            state=failure
+            verdict="Rejected or unchecked. See the verification step."
+          fi
+          printf '## Submission verdict\n\n%s\n' "$verdict" >> "$GITHUB_STEP_SUMMARY"
+          [[ "$HEAD_SHA" =~ ^[0-9a-f]{40}$ ]]
+          gh api --method POST "repos/$GITHUB_REPOSITORY/statuses/$HEAD_SHA" \
+            -f state="$state" -f context="open-problems / verify" \
+            -f target_url="$RUN_URL" -f description="$verdict" >/dev/null

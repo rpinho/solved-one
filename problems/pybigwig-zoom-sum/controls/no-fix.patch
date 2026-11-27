@@ -1,0 +1,11 @@
+diff --git a/libBigWig/bwStats.c b/libBigWig/bwStats.c
+--- a/libBigWig/bwStats.c
++++ b/libBigWig/bwStats.c
+@@ -1,6 +1,7 @@
+ #include "bigWig.h"
+ #include "bwCommon.h"
+ #include <errno.h>
++/* A comment changes no output. */
+ #include <stdlib.h>
+ #include <zlib.h>
+ #include <math.h>
