@@ -71,6 +71,14 @@ FAMILIES = {
         "[Cambridge Cluster Database](https://www-wales.ch.cam.ac.uk/~wales/CCD/jon/structures/LJ/tables.150.html)",
         "David J. Wales, Jonathan P. K. Doye and collaborators curate the source table.",
     ),
+    "morse": Family(
+        "Morse clusters",
+        "For each N and range parameter ρ₀, minimize the total Morse energy of a free cluster. "
+        "Include all unordered pairs, with distances measured in equilibrium pair separations "
+        "and energies in pair-well-depth units.",
+        "[Cambridge Cluster Database](https://www-wales.ch.cam.ac.uk/~wales/CCD/jon/structures/Morse/tables.html)",
+        "Jonathan P. K. Doye and David J. Wales compiled the source table.",
+    ),
     "gset-maxcut": Family(
         "Gset Max-Cut",
         "Split the vertices of each benchmark graph into two sides. Maximize the sum of "

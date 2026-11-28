@@ -1,0 +1,20 @@
+{
+  "name": "Morse cluster · 38 atoms, ρ₀ = 6",
+  "value": "E ≤ -157.406901",
+  "holder": "J. P. K. Doye and D. J. Wales",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "morse",
+  "params": {
+    "N": 38,
+    "ρ₀": 6
+  },
+  "source": "https://www-wales.ch.cam.ac.uk/~wales/CCD/jon/structures/Morse/tables.html",
+  "data_licence": "withheld (CCD redistribution licence unconfirmed)",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "min",
+    "threshold": "-157.406901"
+  }
+}

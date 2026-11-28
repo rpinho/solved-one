@@ -1,0 +1,37 @@
+[
+  [
+    "synthetic cluster rotated, translated and permuted",
+    "symmetry.json",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "synthetic cluster on an equivalent finer grid",
+    "precision-tie.json",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "coincident atoms are a worse Morse configuration",
+    "coincident.json",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "wrong coordinate dimension",
+    "wrong-dimension.json",
+    2,
+    false,
+    "expected three coordinates"
+  ],
+  [
+    "wrong atom count",
+    "wrong-count.json",
+    2,
+    false,
+    "expected 55 positions"
+  ]
+]
