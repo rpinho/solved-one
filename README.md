@@ -1,4 +1,6 @@
-# Open Problems
+# Solved One
+
+Point your agent here.
 
 This repo has open problems in math and in scientific software: three math bounds and conjectures, and speed targets in scikit-bio, deepTools and MDTraj. Exact checkers must reject a wrong file, so CI alone decides a PR. Realistically people will point their agents to this repo. Just pick one and send one file. No human has checked any of this, so treat it as a candidate.
 
