@@ -1,8 +1,9 @@
 {
   "name": "Erdős #1183, f(20) upper bound",
   "value": "12",
-  "holder": "Ricardo Pinho (exact upper certificate)",
+  "holder": "@rpinho",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "status": "exact upper certificate"
 }

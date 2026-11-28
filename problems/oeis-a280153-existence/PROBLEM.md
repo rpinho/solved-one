@@ -3,7 +3,7 @@
 Part (ii) asserts that every positive integer is $x^2+2y^2+z^3+8^k$ with nonnegative integers $x,y,z,k$. [OEIS A280153, revision #31 Nov 05 2025 15:22:36 UTC](https://oeis.org/history?seq=A280153) · [b-file dated 08 Feb 2018](https://oeis.org/A280153/b280153.txt)
 
 <!-- current:start -->
-Current best: **No counterexample below 200,000,001** · Ricardo Pinho (Sun sweep). [Checked fixture](best/certificate.json)
+Current best: **No counterexample below 200,000,001** · @rpinho (Sun sweep). [Checked fixture](best/certificate.json)
 <!-- current:end -->
 
 Zhi-Wei Sun stated the conjecture and supplied the original sequence data. The prior exact Sun sweep covered the integers from 1 through 200,000,000 using shifted bitsets. I replay the representation at the current endpoint as a fixture.

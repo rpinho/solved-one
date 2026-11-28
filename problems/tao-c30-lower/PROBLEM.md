@@ -3,11 +3,11 @@
 Improve the lower bound on the exponential growth rate of permutations that avoid the pattern 1324.
 
 <!-- current:start -->
-Current best: **C30 ≥ 521/50 = 10.42 (conditional)** · Ricardo Pinho (conditional candidate). [Certificate](best/certificate.json)
+Current best: **C30 ≥ 521/50 = 10.42 (conditional)** · @rpinho (conditional candidate). [Certificate](best/certificate.json)
 <!-- current:end -->
 
-Bevan, Brignall, Elvey Price and Pantone established 10.27 with the domino and arch framework. Norton extended it to 10.412263 in v3. Pinho's candidate continues Norton's two-axis gap rule and Harris shared-neighbour argument with a two-leaf first moment and a value-word lemma. [Norton v3](https://arxiv.org/abs/2608.20292v3)
+Bevan, Brignall, Elvey Price and Pantone established 10.27 with the domino and arch framework. Norton extended it to 10.412263 in v3. @rpinho's candidate continues Norton's two-axis gap rule and Harris shared-neighbour argument with a two-leaf first moment and a value-word lemma. [Norton v3](https://arxiv.org/abs/2608.20292v3)
 
 Submit a JSON object with `mean_certificate` and `profile_certificate` fields as in the baseline. The mean certificate encloses the algebraic kernel root and validates the Markov threshold. The profile certificate gives rational frequencies, the saddle bracket and the proposed growth rate. The verifier checks the strict inequalities using dyadic intervals with integer endpoints. The lower bound uses the packet's reduction, conditional on the published BBEP results and the retained portions of Norton v3.
 
-[Table](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/30a.md) · [Pinho candidate #317](https://github.com/teorth/optimizationproblems/pull/317) · [Derivation and source checker](https://github.com/rpinho/math-certificates/tree/3539b91d83113480f49a4c4705ae0ce43395677d/c30/round1)
+[Table](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/30a.md) · [@rpinho candidate #317](https://github.com/teorth/optimizationproblems/pull/317) · [Derivation and source checker](https://github.com/rpinho/math-certificates/tree/3539b91d83113480f49a4c4705ae0ce43395677d/c30/round1)

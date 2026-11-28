@@ -1,8 +1,9 @@
 {
   "name": "Perfect phylogeny · six-clone weighted increment gap",
   "value": "worst squared-increment gap ≥ 91/30000",
-  "holder": "Ricardo Pinho (AI-assisted staging)",
+  "holder": "@rpinho",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "status": "AI-assisted staging"
 }

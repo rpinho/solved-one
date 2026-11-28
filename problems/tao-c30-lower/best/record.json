@@ -1,8 +1,9 @@
 {
   "name": "Tao C30, 1324-avoiding permutations",
   "value": "521/50",
-  "holder": "Ricardo Pinho (conditional candidate)",
+  "holder": "@rpinho",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "status": "conditional candidate"
 }

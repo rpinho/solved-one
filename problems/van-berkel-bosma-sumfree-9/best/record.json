@@ -1,8 +1,9 @@
 {
   "name": "van Berkel–Bosma preperiod formula",
   "value": "15",
-  "holder": "Ricardo Pinho (small explicit witness)",
+  "holder": "@rpinho",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "status": "small explicit witness"
 }

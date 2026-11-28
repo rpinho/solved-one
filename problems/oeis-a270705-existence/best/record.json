@@ -1,8 +1,9 @@
 {
   "name": "Pentagonal product and two generalized pentagonal numbers",
   "value": "No counterexample below 20,000,001",
-  "holder": "Ricardo Pinho (Sun sweep)",
+  "holder": "@rpinho",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "status": "Sun sweep"
 }

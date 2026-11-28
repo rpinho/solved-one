@@ -5,7 +5,7 @@ For each real square matrix of order n with entries in [-1,1], choose a sign for
 [Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/10c.md)
 
 <!-- current:start -->
-Current best: **C10c ≥ 5/sqrt(8)** · Y. H.. [Certificate](best/certificate.json)
+Current best: **C10c ≥ 5/sqrt(8)** · Y. H. [Certificate](best/certificate.json)
 <!-- current:end -->
 
 ## Sources and credit

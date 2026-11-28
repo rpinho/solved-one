@@ -1,8 +1,9 @@
 {
   "name": "Zhao–Ge antichain shadow",
   "value": "No counterexample through ground-set size 7",
-  "holder": "Ricardo Pinho (round-2 sweep)",
+  "holder": "@rpinho",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "status": "round-2 sweep"
 }

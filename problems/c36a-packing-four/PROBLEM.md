@@ -5,12 +5,12 @@ Improve the lower bound on the best density of equal-radius sphere packings in f
 [Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/36a.md)
 
 <!-- current:start -->
-Current best: **C36a ≥ pi^2/16** · Classical D4 lattice, recorded by de Laat, Oliveira Filho and Vallentin. [Certificate](best/certificate.json)
+Current best: **C36a ≥ pi^2/16** · Classical D4 lattice, recorded by de Laat, de Oliveira Filho and Vallentin. [Certificate](best/certificate.json)
 <!-- current:end -->
 
 ## Sources and credit
 
-I rebuilt a D4 basis and used its integer Gram matrix. The pinned table credits the center-density record to de Laat–Oliveira Filho–Vallentin and includes upper bounds from Cohn–Elkies and subsequent work.
+I rebuilt a D4 basis and used its integer Gram matrix. The pinned table credits the center-density record to de Laat–de Oliveira Filho–Vallentin and includes upper bounds from Cohn–Elkies and subsequent work.
 
 ## Submission
 

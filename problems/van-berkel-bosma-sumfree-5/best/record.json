@@ -1,8 +1,9 @@
 {
   "name": "van Berkel–Bosma period formula",
   "value": "15",
-  "holder": "van Berkel and Bosma (tabulated value); Ricardo Pinho (refutation)",
+  "holder": "van Berkel and Bosma (tabulated value); @rpinho",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "status": "refutation"
 }

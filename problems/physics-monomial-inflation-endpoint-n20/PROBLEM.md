@@ -3,7 +3,7 @@
 Tighten the interval around the first zero-deceleration endpoint on the pure-scalar attractor for a potential proportional to φ^40. Use the variable f of the certificate. If z=r² and v=r f(z), then the endpoint is z=1/2, with H/c^20 = 20^20/(sqrt(2·3^19)·f(1/2)^20) in the source normalization.
 
 <!-- current:start -->
-Current best: **endpoint interval width ≤ 0.0000000000000001704439212915110604506984** · Ricardo Pinho (AI-assisted). [Certificate](best/certificate.json)
+Current best: **endpoint interval width ≤ 0.0000000000000001704439212915110604506984** · @rpinho (AI-assisted). [Certificate](best/certificate.json)
 <!-- current:end -->
 
 ## Sources and credit

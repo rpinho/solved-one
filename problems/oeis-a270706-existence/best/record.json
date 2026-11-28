@@ -1,8 +1,9 @@
 {
   "name": "Triangular product, positive square and triangular number",
   "value": "No counterexample below 1,000,000,001",
-  "holder": "@physbuzz (Open Math Agents PR #8955)",
+  "holder": "@physbuzz",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "status": "Open Math Agents PR #8955"
 }

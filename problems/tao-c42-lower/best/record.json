@@ -1,8 +1,9 @@
 {
   "name": "Tao C42, Turán power-sum lower bound",
   "value": "501/1000",
-  "holder": "Jinhao Huang (candidate)",
+  "holder": "Jinhao Huang",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "status": "candidate"
 }

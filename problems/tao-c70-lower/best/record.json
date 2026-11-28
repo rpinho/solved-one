@@ -1,8 +1,9 @@
 {
   "name": "Tao C70, reverse Brunn–Minkowski constant",
   "value": "120194336847/100000000000",
-  "holder": "Ricardo Pinho (candidate)",
+  "holder": "@rpinho",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "status": "candidate"
 }

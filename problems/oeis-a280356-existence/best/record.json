@@ -1,8 +1,9 @@
 {
   "name": "Fourth power, cube, square and positive power of two",
   "value": "No counterexample below 2,000,000,001",
-  "holder": "Ricardo Pinho (Sun sweep)",
+  "holder": "@rpinho",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "status": "Sun sweep"
 }

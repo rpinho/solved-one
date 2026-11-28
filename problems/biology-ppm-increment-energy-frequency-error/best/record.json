@@ -1,8 +1,9 @@
 {
   "name": "Perfect phylogeny · frequency error defeating the increment-energy filter",
   "value": "maximum frequency change ≤ 316719/8000000",
-  "holder": "Ricardo Pinho (AI-assisted staging)",
+  "holder": "@rpinho",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "status": "AI-assisted staging"
 }

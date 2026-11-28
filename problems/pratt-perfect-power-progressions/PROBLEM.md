@@ -3,7 +3,7 @@
 Take k at least 4 and ell at least 2. The product of the k consecutive terms of a primitive arithmetic progression with nonzero initial term n and positive difference d can be a nonzero ell-th power only in the following cases. At k=4, ell=3, d=5, the initial term is -9 or -6. At ell=2 and d=2, either k is divisible by four and n=1-k, or k is an odd square and n=2-k. [arXiv:2611.33008v1](https://arxiv.org/abs/2611.33008v1)
 
 <!-- current:start -->
-Current best: **Only the stated powers in the 563,730-instance probe** · Kyle Pratt and Ricardo Pinho (paper and candidate sweep). [Checked fixture](best/certificate.json)
+Current best: **Only the stated powers in the 563,730-instance probe** · Kyle Pratt and @rpinho (paper and candidate sweep). [Checked fixture](best/certificate.json)
 <!-- current:end -->
 
 Kyle Pratt states this as Conjecture 1.1 and proves it in a large-k, small-exponent regime. It generalizes a question attributed to Erdős and the theorem of Erdős and Selfridge. Bennett and Siksek treat large prime exponents. The candidate probe used k through 18, d through 64 and absolute starting term through 480. I check a printed cube.

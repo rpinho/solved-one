@@ -1,8 +1,9 @@
 {
   "name": "Two weighted squares, cube and power of eight",
   "value": "No counterexample below 200,000,001",
-  "holder": "Ricardo Pinho (Sun sweep)",
+  "holder": "@rpinho",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "status": "Sun sweep"
 }

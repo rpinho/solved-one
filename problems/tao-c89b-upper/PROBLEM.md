@@ -3,10 +3,10 @@
 Minimise the limiting fraction of five-vertex cliques that are monochromatic in a red/blue colouring of a complete graph.
 
 <!-- current:start -->
-Current best: **C89b ≤ 62996970773869175491/38208246329257435856896** · cybergenesis621 (candidate). [Certificate](best/certificate.json)
+Current best: **C89b ≤ 62996970773869175491/38208246329257435856896** · @cybergenesis621 (candidate). [Certificate](best/certificate.json)
 <!-- current:end -->
 
-cybergenesis621 lifted Pinho's round-four Cayley graphon, after Jeetu SK, Parczyk–Pokutta–Spiegel–Szabó and Thomason. The problem starts with Erdős's random-colouring conjecture. [Public comparison](https://github.com/teorth/optimizationproblems/pull/425)
+@cybergenesis621 lifted @rpinho's round-four Cayley graphon, after Jeetu SK, Parczyk–Pokutta–Spiegel–Szabó and Thomason. The problem starts with Erdős's random-colouring conjecture. [Public comparison](https://github.com/teorth/optimizationproblems/pull/425)
 
 Submit integer group dimension, solid and fractional XOR offsets, denominator, fractional numerator and a balanced lift amplitude. A positive amplitude uses a cut parity and list of pairs of parity masks for the bilinear edge sign. The checker recomputes both monochromatic homomorphism densities from the offsets and the four-cycle correction, including repetitions of graphon parts. Independent sampling within the parts gives the claimed upper bound.
 

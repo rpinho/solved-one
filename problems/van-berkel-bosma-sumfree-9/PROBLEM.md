@@ -3,10 +3,10 @@
 Start with integers 0 < f < g and repeatedly adjoin the least larger integer that is not a sum of two distinct earlier terms. Conjecture 9 predicts its minimal preperiod length via K_r(f,d), where d=g−f. Find a smaller counterexample, ordered by f+g.
 
 <!-- current:start -->
-Current best: **(5,10), predicted 7, exact 6** · Ricardo Pinho (small explicit witness). [Certificate](best/certificate.json)
+Current best: **(5,10), predicted 7, exact 6** · @rpinho (small explicit witness). [Certificate](best/certificate.json)
 <!-- current:end -->
 
-Van Berkel and Bosma introduced the conjectures and tabulated the true period at the first witness. TrureTuring gave the earlier Conjecture 9 counterexample with seeds (251,1005). Ricardo Pinho's packet found the smaller explicit preperiod witness and checked the Conjecture 5 discrepancy. [Earlier Conjecture 9 refutation](https://github.com/the-omega-institute/trureturing/issues/34312#issuecomment-7178554093)
+Van Berkel and Bosma introduced the conjectures and tabulated the true period at the first witness. TrureTuring gave the earlier Conjecture 9 counterexample with seeds (251,1005). @rpinho's packet found the smaller explicit preperiod witness and checked the Conjecture 5 discrepancy. [Earlier Conjecture 9 refutation](https://github.com/the-omega-institute/trureturing/issues/34312#issuecomment-7178554093)
 
 Submit the two finite words for the head and the first repeating block with additive displacement m. Include the period, preperiod, seed and cutoff fields as in the baseline. The checker compares both the greedy prefix up to the five-block cutoff and the exact rational generating-function identity for the tail. It tests minimality and checks the printed formula at the same seeds.
 

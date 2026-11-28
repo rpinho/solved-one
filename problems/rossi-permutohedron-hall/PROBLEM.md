@@ -3,7 +3,7 @@
 Arrange the partitions of an n-element set into ordered nonempty blocks by the number of blocks. Join adjacent ranks by splitting one block into two ordered nonempty blocks, or equivalently by merging consecutive blocks. Conjecture 1.2 says each pair of adjacent ranks has a matching saturating the smaller rank. [arXiv:2611.34537v1](https://arxiv.org/abs/2611.34537v1)
 
 <!-- current:start -->
-Current best: **No ordinary Hall deficit through order 32** · Giovanni Rossi and Ricardo Pinho (paper and round-2 sweep). [Checked fixture](best/certificate.json)
+Current best: **No ordinary Hall deficit through order 32** · Giovanni Rossi and @rpinho (paper and round-2 sweep). [Checked fixture](best/certificate.json)
 <!-- current:end -->
 
 Rossi proved the theorem outside a rank window and derived a compression by ordered block sizes. The round-2 sweep checked 307 rank pairs in integer flow, covering all orders through 32 together with the theorem. The sample uses all two-block orbits at order 3. Rossi's normalized matching counterexample is included as a control for the ordinary count.

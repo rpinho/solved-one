@@ -1,8 +1,9 @@
 {
   "name": "Erdős #112, k(3,6) lower bound",
   "value": "73",
-  "holder": "05oz/certify (candidate)",
+  "holder": "Daniel Kirtchakov",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "status": "candidate"
 }

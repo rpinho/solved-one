@@ -6,7 +6,7 @@ In misère octal game 0.553, consider positions whose largest heap has size at l
 Current best: **Open, agrees on 336,422 eligible positions through 56 tokens** · Open (Kai Liang). [Certificate](best/certificate.json)
 <!-- current:end -->
 
-Kai Liang printed the tuple. Ricardo Pinho's AI agents checked the exact finite sweep by adapting the forward recurrence from the packet.
+Kai Liang printed the tuple. @rpinho's AI agents checked the exact finite sweep by adapting the forward recurrence from the packet.
 
 Submit a JSON object of kind `pair` with `P` and `N` heap lists in decreasing order, each totaling at most 76 tokens. A prescribed reduction must take one list to the other, and the recurrence checks both outcomes. A proof may be submitted as kind `monoid` with a `product` table of a finite commutative monoid with identity zero, `P_classes` and an eventually periodic heap map given as `heap_prefix` and `heap_period` starting at heap size one. The checker verifies the outcome recurrence on the complete product of attainable position profiles and the two reduction identities. It scores an open row as 0 and either verified resolution as 1.
 

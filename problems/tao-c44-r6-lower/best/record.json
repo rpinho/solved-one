@@ -1,8 +1,9 @@
 {
   "name": "Tao C44, degree-6 relevant variables",
   "value": "94",
-  "holder": "Chiarelli, Hatami and Saks (bound); Ricardo Pinho (explicit replay)",
+  "holder": "Chiarelli, Hatami and Saks (bound); @rpinho",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "status": "explicit replay"
 }

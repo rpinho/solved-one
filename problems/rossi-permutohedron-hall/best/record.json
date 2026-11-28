@@ -1,8 +1,9 @@
 {
   "name": "Rossi adjacent permutohedron ranks",
   "value": "No ordinary Hall deficit through order 32",
-  "holder": "Giovanni Rossi and Ricardo Pinho (paper and round-2 sweep)",
+  "holder": "Giovanni Rossi and @rpinho",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "status": "paper and round-2 sweep"
 }

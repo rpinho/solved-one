@@ -1,8 +1,9 @@
 {
   "name": "Perfect phylogeny · minimum identifying sample panel",
   "value": "minimum ≤ 4 samples",
-  "holder": "Ricardo Pinho (AI-assisted staging)",
+  "holder": "@rpinho",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "status": "AI-assisted staging"
 }

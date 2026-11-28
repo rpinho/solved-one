@@ -1,8 +1,9 @@
 {
   "name": "Tetrahedron directionwise cylinder covering",
   "value": "22336112365621112513451/50000000000000000000000",
-  "holder": "Ricardo Pinho (candidate)",
+  "holder": "@rpinho",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "status": "candidate"
 }

@@ -1,8 +1,9 @@
 {
   "name": "Fourfold quartic, squares and a power of four",
   "value": "No counterexample below 10,000,001",
-  "holder": "Ricardo Pinho (Sun sweep)",
+  "holder": "@rpinho",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "status": "Sun sweep"
 }

@@ -1,8 +1,9 @@
 {
   "name": "Lewis–Won rook placements at order 17",
   "value": "104476798194769",
-  "holder": "Ricardo Pinho (AI-checked construction)",
+  "holder": "@rpinho",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "status": "AI-checked construction"
 }

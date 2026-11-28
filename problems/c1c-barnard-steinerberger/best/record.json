@@ -1,1 +1,8 @@
-{"name":"Tao C1c – Barnard–Steinerberger autocorrelation constant","value":"C1c ≥ 0.410378195","holder":"SeanSagait","extension":"json","active":"certificate.json","improvements":[]}
+{
+  "name": "Tao C1c – Barnard–Steinerberger autocorrelation constant",
+  "value": "C1c ≥ 0.410378195",
+  "holder": "@SeanSagait",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": []
+}

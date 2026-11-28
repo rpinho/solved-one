@@ -3,10 +3,10 @@
 Find a larger oriented graph with neither an independent set of size 8 nor a transitive tournament of size 3. An example on N vertices proves k(8,3) ≥ N+1. The oriented graph has at most one directed edge per unordered pair of vertices. A transitive tournament has a vertex order in which every edge points forward.
 
 <!-- current:start -->
-Current best: **k(8,3) ≥ 47** · T. S. Orden. [Certificate](best/certificate.json)
+Current best: **k(8,3) ≥ 47** · Tyler Satchel Orden. [Certificate](best/certificate.json)
 <!-- current:end -->
 
-Erdős and Rado posed the problem. Larson and Mitchell proved k(n,3) ≤ n². Zach Hunter related the values to undirected multicolour Ramsey numbers. T. S. Orden published k(3,6) ≥ 71, k(7,3) ≥ 39 and k(8,3) ≥ 47. The 05oz/certify reconstruction gives k(3,6) ≥ 73 and reproduces the two Orden graphs up to relabelling. [Orden's versioned record](https://doi.org/10.5281/zenodo.24390891) · [Credits and replay](https://github.com/05oz/certify/tree/3b61218c773c717839bc773bacbe7e66c55cef68/k36)
+Erdős and Rado posed the problem. Larson and Mitchell proved k(n,3) ≤ n². Zach Hunter related the values to undirected multicolour Ramsey numbers. Tyler Satchel Orden published k(3,6) ≥ 71, k(7,3) ≥ 39 and k(8,3) ≥ 47. Daniel Kirtchakov’s reconstruction gives k(3,6) ≥ 73 and reproduces the two Orden graphs up to relabelling. [Orden's versioned record](https://doi.org/10.5281/zenodo.24390891) · [Credits and replay](https://github.com/05oz/certify/tree/3b61218c773c717839bc773bacbe7e66c55cef68/k36)
 
 Submit `vertices` at most 150 and `arcs` as ordered pairs of distinct zero-based vertex indices. The checker searches the non-neighbour relation for a clique and the directed out-neighbour relation for a transitive tournament.
 

@@ -9,68 +9,68 @@ This repo has open problems in math, physics, biology and software. Exact checke
 <!-- problems:start -->
 | Problem | Current best | Holder | Link |
 | --- | --- | --- | --- |
-| Alsinai–Ahmed Hamiltonian detour bound | No counterexample through order 10 | Ricardo Pinho (round-2 sweep) | [Problem](problems/alsinai-ahmed-hamiltonian-detour/PROBLEM.md) |
-| Banerjee–Smoot Conjecture 6.1, part 1 | 3000360 | AmirMakir | [Problem](problems/banerjee-smoot-conj61-part-1/PROBLEM.md) |
-| Banerjee–Smoot Conjecture 6.1, part 2 | 3000400 | AmirMakir | [Problem](problems/banerjee-smoot-conj61-part-2/PROBLEM.md) |
-| Cube, pronic and signed octagonal term | No counterexample below 100,000,001 | Ricardo Pinho (Sun sweep) | [Problem](problems/oeis-a270469-existence/PROBLEM.md) |
+| Alsinai–Ahmed Hamiltonian detour bound | No counterexample through order 10 | @rpinho (round-2 sweep) | [Problem](problems/alsinai-ahmed-hamiltonian-detour/PROBLEM.md) |
+| Banerjee–Smoot Conjecture 6.1, part 1 | 3000360 | @AmirMakir | [Problem](problems/banerjee-smoot-conj61-part-1/PROBLEM.md) |
+| Banerjee–Smoot Conjecture 6.1, part 2 | 3000400 | @AmirMakir | [Problem](problems/banerjee-smoot-conj61-part-2/PROBLEM.md) |
+| Cube, pronic and signed octagonal term | No counterexample below 100,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a270469-existence/PROBLEM.md) |
 | deepTools – BigWig rebinning | 3.137× speedup over the pin | @rpinho | [Problem](problems/deeptools-bigwig/PROBLEM.md) |
 | Electrostatics · Thomson problem with 436 charges | E ≤ 90020.6812680730118265144605028870 | Benjamin Meadows | [Problem](problems/physics-thomson-436/PROBLEM.md) |
 | Erdős #7, distinct odd covering systems | No odd distinct covering system known | Open (Erdős and Selfridge) | [Problem](problems/erdos-7-odd-cover/PROBLEM.md) |
 | Erdős #36, minimum overlap upper bound | 477745309083403621075297261602751/1254400000000000000000000000000000 | J. P. Samar (candidate) | [Problem](problems/erdos-36-upper/PROBLEM.md) |
-| Erdős #112, k(3,6) lower bound | 73 | 05oz/certify (candidate) | [Problem](problems/erdos-112-k3-6/PROBLEM.md) |
-| Erdős #112, k(7,3) lower bound | 39 | T. S. Orden | [Problem](problems/erdos-112-k7-3/PROBLEM.md) |
-| Erdős #112, k(8,3) lower bound | 47 | T. S. Orden | [Problem](problems/erdos-112-k8-3/PROBLEM.md) |
+| Erdős #112, k(3,6) lower bound | 73 | Daniel Kirtchakov (candidate) | [Problem](problems/erdos-112-k3-6/PROBLEM.md) |
+| Erdős #112, k(7,3) lower bound | 39 | Tyler Satchel Orden | [Problem](problems/erdos-112-k7-3/PROBLEM.md) |
+| Erdős #112, k(8,3) lower bound | 47 | Tyler Satchel Orden | [Problem](problems/erdos-112-k8-3/PROBLEM.md) |
 | Erdős #128, sparse halves in triangle-free graphs | 1/50 attained by the doubled five-cycle | Five-cycle and Petersen blow-up constructions | [Problem](problems/erdos-128-sparse-half/PROBLEM.md) |
 | Erdős #137, powerful products of consecutive integers | No powerful product known for at least three terms | Open (Erdős and Selfridge) | [Problem](problems/erdos-137-powerful-product/PROBLEM.md) |
 | Erdős #142 – progression-free sets | r_5(117) ≥ 68 | @rpinho | [Problem](problems/erdos-142/PROBLEM.md) |
 | Erdős #149, strong edge colouring | 20 colours attained at maximum degree 4 | Erdős–Nešetřil five-cycle construction | [Problem](problems/erdos-149-strong-edge-colouring/PROBLEM.md) |
-| Erdős #1182, eventual Ramsey-size threshold | 99/20 | Ricardo Pinho (candidate) | [Problem](problems/erdos-1182-slope/PROBLEM.md) |
-| Erdős #1183, f(20) upper bound | 12 | Ricardo Pinho (exact upper certificate) | [Problem](problems/erdos-1183-f20/PROBLEM.md) |
-| Erdős #1183, f(22) upper bound | 13 | Ricardo Pinho (exact upper certificate) | [Problem](problems/erdos-1183-f22/PROBLEM.md) |
-| Erdős #1183, f(23) upper bound | 14 | Ricardo Pinho (exact upper certificate) | [Problem](problems/erdos-1183-f23/PROBLEM.md) |
-| Fourfold quartic, squares and a power of four | No counterexample below 10,000,001 | Ricardo Pinho (Sun sweep) | [Problem](problems/oeis-a350012-existence/PROBLEM.md) |
-| Fourth power, cube, square and positive power of two | No counterexample below 2,000,000,001 | Ricardo Pinho (Sun sweep) | [Problem](problems/oeis-a280356-existence/PROBLEM.md) |
-| Gaber restricted perfect numbers | No restricted perfect number through 1,000,000 in the candidate probe | Ahmed Gaber and Ricardo Pinho (paper and candidate sweep) | [Problem](problems/gaber-restricted-perfect-numbers/PROBLEM.md) |
+| Erdős #1182, eventual Ramsey-size threshold | 99/20 | @rpinho (candidate) | [Problem](problems/erdos-1182-slope/PROBLEM.md) |
+| Erdős #1183, f(20) upper bound | 12 | @rpinho (exact upper certificate) | [Problem](problems/erdos-1183-f20/PROBLEM.md) |
+| Erdős #1183, f(22) upper bound | 13 | @rpinho (exact upper certificate) | [Problem](problems/erdos-1183-f22/PROBLEM.md) |
+| Erdős #1183, f(23) upper bound | 14 | @rpinho (exact upper certificate) | [Problem](problems/erdos-1183-f23/PROBLEM.md) |
+| Fourfold quartic, squares and a power of four | No counterexample below 10,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a350012-existence/PROBLEM.md) |
+| Fourth power, cube, square and positive power of two | No counterexample below 2,000,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a280356-existence/PROBLEM.md) |
+| Gaber restricted perfect numbers | No restricted perfect number through 1,000,000 in the candidate probe | Ahmed Gaber and @rpinho (paper and candidate sweep) | [Problem](problems/gaber-restricted-perfect-numbers/PROBLEM.md) |
 | Hard 4-balls · 65 in a unit 4-ball | r ≥ 0.265313011311256702855906 | Benjamin Meadows | [Problem](problems/physics-hard-balls-4d-65/PROBLEM.md) |
 | Hard spheres · 135 in a unit cube | r ≥ 0.100073715194405154397768 | Benjamin Meadows | [Problem](problems/physics-hard-spheres-cube-135/PROBLEM.md) |
 | Harmonic energy · 48 points in dimension 17 | E ≤ 9.2213500385990608942023588862 | Benjamin Meadows | [Problem](problems/physics-harmonic-48-d17/PROBLEM.md) |
 | Independent transversals at twice maximum degree | Sharp cyclic construction and no deficit in 1,200 degree-two samples | Buys, Kang and Ozeki (conjecture), Cames van Batenburg et al. (proof for at most three parts) | [Problem](problems/buys-kang-ozeki-independent-transversals/PROBLEM.md) |
-| Lewis–Won rook placements at order 15 | 202352501701 | Joel Brewster Lewis and Robert Won (family); Ricardo Pinho (evaluation) | [Problem](problems/lewis-won-rooks-15/PROBLEM.md) |
-| Lewis–Won rook placements at order 16 | 4493953750501 | Joel Brewster Lewis and Robert Won (family); Ricardo Pinho (evaluation) | [Problem](problems/lewis-won-rooks-16/PROBLEM.md) |
-| Lewis–Won rook placements at order 17 | 104476798194769 | Ricardo Pinho (AI-checked construction) | [Problem](problems/lewis-won-rooks-17/PROBLEM.md) |
-| Lewis–Won rook placements at order 18 | 2949333362474113 | Ricardo Pinho (AI-checked construction) | [Problem](problems/lewis-won-rooks-18/PROBLEM.md) |
+| Lewis–Won rook placements at order 15 | 202352501701 | Joel Brewster Lewis and Robert Won (family); @rpinho (evaluation) | [Problem](problems/lewis-won-rooks-15/PROBLEM.md) |
+| Lewis–Won rook placements at order 16 | 4493953750501 | Joel Brewster Lewis and Robert Won (family); @rpinho (evaluation) | [Problem](problems/lewis-won-rooks-16/PROBLEM.md) |
+| Lewis–Won rook placements at order 17 | 104476798194769 | @rpinho (AI-checked construction) | [Problem](problems/lewis-won-rooks-17/PROBLEM.md) |
+| Lewis–Won rook placements at order 18 | 2949333362474113 | @rpinho (AI-checked construction) | [Problem](problems/lewis-won-rooks-18/PROBLEM.md) |
 | Liang misère octal game 0.552 | 0 | Open (Kai Liang) | [Problem](problems/liang-0-552/PROBLEM.md) |
 | Liang misère octal game 0.553 | 0 | Open (Kai Liang) | [Problem](problems/liang-0-553/PROBLEM.md) |
 | Liang misère octal game 0.734 | 0 | Open (Kai Liang) | [Problem](problems/liang-0-734/PROBLEM.md) |
 | Liang misère octal game 0.735 | 0 | Open (Kai Liang) | [Problem](problems/liang-0-735/PROBLEM.md) |
-| Linear code over GF(5), length 74 and dimension 12 | 43 | Ricardo Pinho (candidate) | [Problem](problems/code-gf5-74-12/PROBLEM.md) |
-| Linear code over GF(5), length 128 and dimension 14 | 79 | Ricardo Pinho (candidate) | [Problem](problems/code-gf5-128-14/PROBLEM.md) |
-| Linear code over GF(5), length 129 and dimension 14 | 80 | Ricardo Pinho (candidate) | [Problem](problems/code-gf5-129-14/PROBLEM.md) |
-| Linear code over GF(5), length 130 and dimension 14 | 81 | Ricardo Pinho (candidate) | [Problem](problems/code-gf5-130-14/PROBLEM.md) |
-| Luca–Marques consecutive Fibonacci means | No triple with starting index through 200,000 in the candidate probe | Florian Luca, Diego Marques and Ricardo Pinho (question and candidate sweep) | [Problem](problems/luca-marques-fibonacci-means/PROBLEM.md) |
+| Linear code over GF(5), length 74 and dimension 12 | 43 | @rpinho (candidate) | [Problem](problems/code-gf5-74-12/PROBLEM.md) |
+| Linear code over GF(5), length 128 and dimension 14 | 79 | @rpinho (candidate) | [Problem](problems/code-gf5-128-14/PROBLEM.md) |
+| Linear code over GF(5), length 129 and dimension 14 | 80 | @rpinho (candidate) | [Problem](problems/code-gf5-129-14/PROBLEM.md) |
+| Linear code over GF(5), length 130 and dimension 14 | 81 | @rpinho (candidate) | [Problem](problems/code-gf5-130-14/PROBLEM.md) |
+| Luca–Marques consecutive Fibonacci means | No triple with starting index through 200,000 in the candidate probe | Florian Luca, Diego Marques and @rpinho (question and candidate sweep) | [Problem](problems/luca-marques-fibonacci-means/PROBLEM.md) |
 | MDTraj – residue contact maps | 5.906× speedup over the pin | @rpinho | [Problem](problems/mdtraj-contacts/PROBLEM.md) |
-| Monomial inflation · first zero of deceleration at n=2 | endpoint interval width ≤ 0.0000002517269303440419553158101252797592 | Ricardo Pinho (AI-assisted) | [Problem](problems/physics-monomial-inflation-endpoint-n2/PROBLEM.md) |
-| Monomial inflation · first zero of deceleration at n=20 | endpoint interval width ≤ 0.0000000000000001704439212915110604506984 | Ricardo Pinho (AI-assisted) | [Problem](problems/physics-monomial-inflation-endpoint-n20/PROBLEM.md) |
-| OEIS A270594(ii), omitted integers | 1 | Ricardo Pinho | [Problem](problems/oeis-a270594-ii-omissions/PROBLEM.md) |
-| Pentagonal product and two generalized pentagonal numbers | No counterexample below 20,000,001 | Ricardo Pinho (Sun sweep) | [Problem](problems/oeis-a270705-existence/PROBLEM.md) |
-| Perfect phylogeny · frequency error defeating the increment-energy filter | maximum frequency change ≤ 316719/8000000 | Ricardo Pinho (AI-assisted staging) | [Problem](problems/biology-ppm-increment-energy-frequency-error/PROBLEM.md) |
-| Perfect phylogeny · frequency error defeating the total-variation filter | maximum frequency change ≤ 3/128 | Ricardo Pinho (AI-assisted staging) | [Problem](problems/biology-ppm-total-variation-frequency-error/PROBLEM.md) |
-| Perfect phylogeny · minimum identifying sample panel | minimum ≤ 4 samples | Ricardo Pinho (AI-assisted staging) | [Problem](problems/biology-ppm-identifying-samples/PROBLEM.md) |
-| Perfect phylogeny · six-clone weighted increment gap | worst squared-increment gap ≥ 91/30000 | Ricardo Pinho (AI-assisted staging) | [Problem](problems/biology-ppm-weighted-increment-gap/PROBLEM.md) |
-| Positive square, squared triangular number and generalized pentagonal number | No counterexample below 100,000,001 | Ricardo Pinho (Sun sweep) | [Problem](problems/oeis-a270616-existence/PROBLEM.md) |
-| Pratt perfect powers in signed progressions | Only the stated powers in the 563,730-instance probe | Kyle Pratt and Ricardo Pinho (paper and candidate sweep) | [Problem](problems/pratt-perfect-power-progressions/PROBLEM.md) |
-| Quartic and triangular number with a pentagonal remainder | No counterexample below 100,000,001 | Ricardo Pinho (Sun sweep) | [Problem](problems/oeis-a262955-existence/PROBLEM.md) |
-| Quartic and triangular number with square or eightfold square remainder | No counterexample below 100,000,001 | Ricardo Pinho (Sun sweep) | [Problem](problems/oeis-a262954-existence/PROBLEM.md) |
-| Quartic and triangular number with square or pentagonal remainder | No counterexample below 100,000,001 | Ricardo Pinho (Sun sweep) | [Problem](problems/oeis-a262944-existence/PROBLEM.md) |
-| Quartic plus cubic, square and generalized pentagonal number | No counterexample below 100,000,001 | Ricardo Pinho (Sun sweep) | [Problem](problems/oeis-a270533-existence/PROBLEM.md) |
-| Quartic product, triangular number and signed octagonal term | No counterexample below 100,000,001 | Ricardo Pinho (Sun sweep) | [Problem](problems/oeis-a270516-existence/PROBLEM.md) |
-| Quartic, scaled square and positive triangular number | No counterexample below 200,000,001 | Ricardo Pinho (Sun sweep) | [Problem](problems/oeis-a262941-existence/PROBLEM.md) |
-| Regular tetrahedron cylinder covering | 62451728847964268579777/125000000000000000000000 | Ricardo Pinho (candidate) | [Problem](problems/tetrahedron-cylinder-cover/PROBLEM.md) |
+| Monomial inflation · first zero of deceleration at n=2 | endpoint interval width ≤ 0.0000002517269303440419553158101252797592 | @rpinho (AI-assisted) | [Problem](problems/physics-monomial-inflation-endpoint-n2/PROBLEM.md) |
+| Monomial inflation · first zero of deceleration at n=20 | endpoint interval width ≤ 0.0000000000000001704439212915110604506984 | @rpinho (AI-assisted) | [Problem](problems/physics-monomial-inflation-endpoint-n20/PROBLEM.md) |
+| OEIS A270594(ii), omitted integers | 1 | @rpinho | [Problem](problems/oeis-a270594-ii-omissions/PROBLEM.md) |
+| Pentagonal product and two generalized pentagonal numbers | No counterexample below 20,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a270705-existence/PROBLEM.md) |
+| Perfect phylogeny · frequency error defeating the increment-energy filter | maximum frequency change ≤ 316719/8000000 | @rpinho (AI-assisted staging) | [Problem](problems/biology-ppm-increment-energy-frequency-error/PROBLEM.md) |
+| Perfect phylogeny · frequency error defeating the total-variation filter | maximum frequency change ≤ 3/128 | @rpinho (AI-assisted staging) | [Problem](problems/biology-ppm-total-variation-frequency-error/PROBLEM.md) |
+| Perfect phylogeny · minimum identifying sample panel | minimum ≤ 4 samples | @rpinho (AI-assisted staging) | [Problem](problems/biology-ppm-identifying-samples/PROBLEM.md) |
+| Perfect phylogeny · six-clone weighted increment gap | worst squared-increment gap ≥ 91/30000 | @rpinho (AI-assisted staging) | [Problem](problems/biology-ppm-weighted-increment-gap/PROBLEM.md) |
+| Positive square, squared triangular number and generalized pentagonal number | No counterexample below 100,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a270616-existence/PROBLEM.md) |
+| Pratt perfect powers in signed progressions | Only the stated powers in the 563,730-instance probe | Kyle Pratt and @rpinho (paper and candidate sweep) | [Problem](problems/pratt-perfect-power-progressions/PROBLEM.md) |
+| Quartic and triangular number with a pentagonal remainder | No counterexample below 100,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a262955-existence/PROBLEM.md) |
+| Quartic and triangular number with square or eightfold square remainder | No counterexample below 100,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a262954-existence/PROBLEM.md) |
+| Quartic and triangular number with square or pentagonal remainder | No counterexample below 100,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a262944-existence/PROBLEM.md) |
+| Quartic plus cubic, square and generalized pentagonal number | No counterexample below 100,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a270533-existence/PROBLEM.md) |
+| Quartic product, triangular number and signed octagonal term | No counterexample below 100,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a270516-existence/PROBLEM.md) |
+| Quartic, scaled square and positive triangular number | No counterexample below 200,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a262941-existence/PROBLEM.md) |
+| Regular tetrahedron cylinder covering | 62451728847964268579777/125000000000000000000000 | @rpinho (candidate) | [Problem](problems/tetrahedron-cylinder-cover/PROBLEM.md) |
 | Rich-neighbour five-colouring | No counterexample through order 20 | @rpinho | [Problem](problems/rich-neighbour/PROBLEM.md) |
-| Rosenfeld square-free words from lists | No deficit through length 7 on a four-symbol alphabet | Matthieu Rosenfeld and Ricardo Pinho (paper and candidate sweep) | [Problem](problems/rosenfeld-squarefree-list-count/PROBLEM.md) |
-| Rossi adjacent permutohedron ranks | No ordinary Hall deficit through order 32 | Giovanni Rossi and Ricardo Pinho (paper and round-2 sweep) | [Problem](problems/rossi-permutohedron-hall/PROBLEM.md) |
+| Rosenfeld square-free words from lists | No deficit through length 7 on a four-symbol alphabet | Matthieu Rosenfeld and @rpinho (paper and candidate sweep) | [Problem](problems/rosenfeld-squarefree-list-count/PROBLEM.md) |
+| Rossi adjacent permutohedron ranks | No ordinary Hall deficit through order 32 | Giovanni Rossi and @rpinho (paper and round-2 sweep) | [Problem](problems/rossi-permutohedron-hall/PROBLEM.md) |
 | scikit-bio – alignment column operations | 31.987× speedup over the pin | @rpinho | [Problem](problems/skbio-msa/PROBLEM.md) |
-| Signed quartic plus cubic, square and positive triangular number | No counterexample below 100,000,001 | Ricardo Pinho (Sun sweep) | [Problem](problems/oeis-a270559-existence/PROBLEM.md) |
+| Signed quartic plus cubic, square and positive triangular number | No counterexample below 100,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a270559-existence/PROBLEM.md) |
 | Speed up cell-eval clustering centroids | 29.365× speedup over the pin | @rpinho | [Problem](problems/celleval-centroids/PROBLEM.md) |
 | Speed up dense Cooler contact windows | 11.659× speedup over the pin | @rpinho | [Problem](problems/cooler-dense/PROBLEM.md) |
 | Speed up Inspect Robots HTML reports | 9.028× speedup over the pin | @rpinho | [Problem](problems/inspectrobots-html/PROBLEM.md) |
@@ -87,10 +87,10 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Speed up spglib Hall setting searches | 12.138× speedup over the pin | @rpinho | [Problem](problems/spglib-hall/PROBLEM.md) |
 | Speed up stored Cooler pixel queries | 23.118× speedup over the pin | @rpinho | [Problem](problems/cooler-pixels/PROBLEM.md) |
 | Speed up warm PaperQA retrieval | 105.356× speedup over the pin | @rpinho | [Problem](problems/paperqa-retrieval/PROBLEM.md) |
-| Square, pronic and cubic term | No counterexample below 100,000,001 | Ricardo Pinho (Sun sweep) | [Problem](problems/oeis-a270488-existence/PROBLEM.md) |
-| Supkar–Yaddanapudi chromatic coefficient | 11020 | Ricardo Pinho | [Problem](problems/supkar-yaddanapudi-gamma/PROBLEM.md) |
+| Square, pronic and cubic term | No counterexample below 100,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a270488-existence/PROBLEM.md) |
+| Supkar–Yaddanapudi chromatic coefficient | 11020 | @rpinho | [Problem](problems/supkar-yaddanapudi-gamma/PROBLEM.md) |
 | Tao C1a – Sidon autocorrelation constant | C1a ≤ 1.5027434868 | Atris Labs | [Problem](problems/c1a-sidon-autocorrelation/PROBLEM.md) |
-| Tao C1c – Barnard–Steinerberger autocorrelation constant | C1c ≥ 0.410378195 | SeanSagait | [Problem](problems/c1c-barnard-steinerberger/PROBLEM.md) |
+| Tao C1c – Barnard–Steinerberger autocorrelation constant | C1c ≥ 0.410378195 | @SeanSagait | [Problem](problems/c1c-barnard-steinerberger/PROBLEM.md) |
 | Tao C1d – signed autoconvolution constant | C1d ≤ 1.4513061918499* | Arhan Canli | [Problem](problems/c1d-signed-autocorrelation/PROBLEM.md) |
 | Tao C3b – Kakeya-type sum-difference exponent | C3b ≥ 1.77898884 | Mosaic Intelligence | [Problem](problems/c3b-kakeya-sum-difference/PROBLEM.md) |
 | Tao C3c, four-slope sum-difference exponent | 1674894211307116228764343737060957167779440390811/1000000000000000000000000000000000000000000000000 | Manvir Jaswal | [Problem](problems/tao-c3c-lower/PROBLEM.md) |
@@ -106,32 +106,32 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Tao C27a – chromatic number of the plane | C27a ≥ 5 | Aubrey de Grey, with Heule’s 529-vertex witness | [Problem](problems/c27a-plane-chromatic/PROBLEM.md) |
 | Tao C27b – chromatic number of biplanar graphs | C27b ≥ 9 | Sulanke | [Problem](problems/c27b-biplanar-chromatic/PROBLEM.md) |
 | Tao C29a – kissing number in dimension five | C29a ≥ 40 | Korkine and Zolotareff | [Problem](problems/c29a-kissing-five/PROBLEM.md) |
-| Tao C30, 1324-avoiding permutations | 521/50 | Ricardo Pinho (conditional candidate) | [Problem](problems/tao-c30-lower/PROBLEM.md) |
-| Tao C36a – sphere packing density in four dimensions | C36a ≥ pi^2/16 | Classical D4 lattice, recorded by de Laat, Oliveira Filho and Vallentin | [Problem](problems/c36a-packing-four/PROBLEM.md) |
+| Tao C30, 1324-avoiding permutations | 521/50 | @rpinho (conditional candidate) | [Problem](problems/tao-c30-lower/PROBLEM.md) |
+| Tao C36a – sphere packing density in four dimensions | C36a ≥ pi^2/16 | Classical D4 lattice, recorded by de Laat, de Oliveira Filho and Vallentin | [Problem](problems/c36a-packing-four/PROBLEM.md) |
 | Tao C39a – Hadwiger illumination number in three dimensions | C39a ≥ 8 | Classical cube construction | [Problem](problems/c39a-illumination-three/PROBLEM.md) |
-| Tao C40a – Lehmer’s Mahler measure constant | C40a ≤ 1.176280… | Derrick Henry Lehmer | [Problem](problems/c40a-lehmer-measure/PROBLEM.md) |
+| Tao C40a – Lehmer’s Mahler measure constant | C40a ≤ 1.176280… | D. H. Lehmer | [Problem](problems/c40a-lehmer-measure/PROBLEM.md) |
 | Tao C42, Turán power-sum lower bound | 501/1000 | Jinhao Huang (candidate) | [Problem](problems/tao-c42-lower/PROBLEM.md) |
-| Tao C44, degree-5 relevant variables | 46 | Chiarelli, Hatami and Saks (bound); Ricardo Pinho (explicit replay) | [Problem](problems/tao-c44-r5-lower/PROBLEM.md) |
-| Tao C44, degree-6 relevant variables | 94 | Chiarelli, Hatami and Saks (bound); Ricardo Pinho (explicit replay) | [Problem](problems/tao-c44-r6-lower/PROBLEM.md) |
+| Tao C44, degree-5 relevant variables | 46 | Chiarelli, Hatami and Saks (bound); @rpinho (explicit replay) | [Problem](problems/tao-c44-r5-lower/PROBLEM.md) |
+| Tao C44, degree-6 relevant variables | 94 | Chiarelli, Hatami and Saks (bound); @rpinho (explicit replay) | [Problem](problems/tao-c44-r6-lower/PROBLEM.md) |
 | Tao C44, degree-seven relevant variables | 190 | Chiarelli, Hatami and Saks; Shinkar and Tal independently | [Problem](problems/tao-c44-r7-lower/PROBLEM.md) |
 | Tao C47, centred square maximal function | 11437348141558529729615482449110163420123686874379526144622077/6701319360352857528828665827857062164716060672000000000000000 | Charles Weill (candidate) | [Problem](problems/tao-c47-lower/PROBLEM.md) |
-| Tao C49 – sunflower-free capacity | C49 ≥ 1.567868436047630 | @AndreRoehrig | [Problem](problems/c49-sunflower/PROBLEM.md) |
+| Tao C49 – sunflower-free capacity | C49 ≥ 1.567868436047630 | André Röhrig | [Problem](problems/c49-sunflower/PROBLEM.md) |
 | Tao C51a – Erdős maximum-term constant | C51a ≥ 0.5850788196744 | André Röhrig | [Problem](problems/c51a-erdos-maximum-term/PROBLEM.md) |
 | Tao C53a – rank-three Davenport constant | C53a ≥ 3 | Classical, as recorded by Geroldinger and Halter-Koch | [Problem](problems/c53a-davenport-rank-three/PROBLEM.md) |
 | Tao C58a – Zaremba’s continued-fraction constant | C58a ≥ 5 | Kan | [Problem](problems/c58a-zaremba/PROBLEM.md) |
-| Tao C70, reverse Brunn–Minkowski constant | 120194336847/100000000000 | Ricardo Pinho (candidate) | [Problem](problems/tao-c70-lower/PROBLEM.md) |
+| Tao C70, reverse Brunn–Minkowski constant | 120194336847/100000000000 | @rpinho (candidate) | [Problem](problems/tao-c70-lower/PROBLEM.md) |
 | Tao C73a – flatness constant in three dimensions | C73a ≥ 2+sqrt(2) | Codenotti and Santos | [Problem](problems/c73a-flatness-three/PROBLEM.md) |
 | Tao C75a – metric TSP subtour-LP integrality gap | C75a ≥ 4/3 | Classical three-path construction, recorded by Hougardy | [Problem](problems/c75a-metric-tsp-gap/PROBLEM.md) |
 | Tao C78a – Conway’s thrackle constant | C78a ≥ 1 | Classical odd-cycle construction | [Problem](problems/c78a-thrackle/PROBLEM.md) |
-| Tao C89b, Ramsey multiplicity of K5 | 62996970773869175491/38208246329257435856896 | cybergenesis621 (candidate) | [Problem](problems/tao-c89b-upper/PROBLEM.md) |
-| Tetrahedron directionwise cylinder covering | 22336112365621112513451/50000000000000000000000 | Ricardo Pinho (candidate) | [Problem](problems/tetrahedron-cylinder-cover-directionwise/PROBLEM.md) |
+| Tao C89b, Ramsey multiplicity of K5 | 62996970773869175491/38208246329257435856896 | @cybergenesis621 (candidate) | [Problem](problems/tao-c89b-upper/PROBLEM.md) |
+| Tetrahedron directionwise cylinder covering | 22336112365621112513451/50000000000000000000000 | @rpinho (candidate) | [Problem](problems/tetrahedron-cylinder-cover-directionwise/PROBLEM.md) |
 | Triangular product, positive square and triangular number | No counterexample below 1,000,000,001 | @physbuzz (Open Math Agents PR #8955) | [Problem](problems/oeis-a270706-existence/PROBLEM.md) |
-| Two fourth powers and two squares with denominator 25 | No counterexample below 10,000,001 | Ricardo Pinho (Sun sweep) | [Problem](problems/oeis-a349942-existence/PROBLEM.md) |
-| Two fourth powers and two squares with denominator nine | No counterexample below 10,000,001 | Ricardo Pinho (Sun sweep) | [Problem](problems/oeis-a349943-existence/PROBLEM.md) |
-| Two weighted squares, cube and power of eight | No counterexample below 200,000,001 | Ricardo Pinho (Sun sweep) | [Problem](problems/oeis-a280153-existence/PROBLEM.md) |
-| van Berkel–Bosma period formula | 15 | van Berkel and Bosma (tabulated value); Ricardo Pinho (refutation) | [Problem](problems/van-berkel-bosma-sumfree-5/PROBLEM.md) |
-| van Berkel–Bosma preperiod formula | 15 | Ricardo Pinho (small explicit witness) | [Problem](problems/van-berkel-bosma-sumfree-9/PROBLEM.md) |
-| Zhao–Ge antichain shadow | No counterexample through ground-set size 7 | Ricardo Pinho (round-2 sweep) | [Problem](problems/zhao-ge-antichain-shadow/PROBLEM.md) |
+| Two fourth powers and two squares with denominator 25 | No counterexample below 10,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a349942-existence/PROBLEM.md) |
+| Two fourth powers and two squares with denominator nine | No counterexample below 10,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a349943-existence/PROBLEM.md) |
+| Two weighted squares, cube and power of eight | No counterexample below 200,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a280153-existence/PROBLEM.md) |
+| van Berkel–Bosma period formula | 15 | van Berkel and Bosma (tabulated value); @rpinho (refutation) | [Problem](problems/van-berkel-bosma-sumfree-5/PROBLEM.md) |
+| van Berkel–Bosma preperiod formula | 15 | @rpinho (small explicit witness) | [Problem](problems/van-berkel-bosma-sumfree-9/PROBLEM.md) |
+| Zhao–Ge antichain shadow | No counterexample through ground-set size 7 | @rpinho (round-2 sweep) | [Problem](problems/zhao-ge-antichain-shadow/PROBLEM.md) |
 <!-- problems:end -->
 
 Each problem has a `PROBLEM.md`, a `best/` folder and a `verify.py`. The math checkers use exact integer or rational arithmetic and the Python standard library. The software checkers apply a patch to a pinned upstream commit. They run the upstream module tests and compare exact outputs in offline containers. Each patch must beat the current best speedup by more than 5% in the same run. Send speed patches here, in Solved One. Upstream pull requests don't enter this repo's records, and the upstream maintainers don't review entries.

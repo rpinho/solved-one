@@ -1,8 +1,9 @@
 {
   "name": "Alsinai–Ahmed Hamiltonian detour bound",
   "value": "No counterexample through order 10",
-  "holder": "Ricardo Pinho (round-2 sweep)",
+  "holder": "@rpinho",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "status": "round-2 sweep"
 }

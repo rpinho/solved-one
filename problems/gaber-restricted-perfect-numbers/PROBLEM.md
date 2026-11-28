@@ -3,7 +3,7 @@
 For an integer ell at least two, take the divisors of n in which every positive prime exponent is at least ell. Include 1 in the sum. Conjecture 3.5 says this restricted divisor sum never equals twice n. [arXiv:2611.32068v1](https://arxiv.org/abs/2611.32068v1)
 
 <!-- current:start -->
-Current best: **No restricted perfect number through 1,000,000 in the candidate probe** · Ahmed Gaber and Ricardo Pinho (paper and candidate sweep). [Checked fixture](best/certificate.json)
+Current best: **No restricted perfect number through 1,000,000 in the candidate probe** · Ahmed Gaber and @rpinho (paper and candidate sweep). [Checked fixture](best/certificate.json)
 <!-- current:end -->
 
 Ahmed Gaber proved obstructions for prime powers and for certain exponent parities. The earlier probe tested 705,194 nontrivial (n, ell) pairs. I check the restricted sum for $n=72$, ell=2.

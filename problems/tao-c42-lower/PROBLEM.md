@@ -6,7 +6,7 @@ Take n complex numbers with largest absolute value one. Take the largest magnitu
 Current best: **C42 ≥ 0.501** · Jinhao Huang (candidate). [Certificate](best/certificate.json)
 <!-- current:end -->
 
-Atkinson established the early lower bounds, Biró reached one half and then proved a uniform strict gap using Newton identities. Ricardo Pinho made Biró's gap explicit as 2^−4096. Huang's covariance estimate gives 0.501 and uses the same first-escape method. [Biró and Atkinson sources](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/42a.md)
+Atkinson established the early lower bounds, Biró reached one half and then proved a uniform strict gap using Newton identities. @rpinho made Biró's gap explicit as 2^−4096. Huang's covariance estimate gives 0.501 and uses the same first-escape method. [Biró and Atkinson sources](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/42a.md)
 
 Submit rational `q` and `c`, positive integer `t_cells` and `z_cells` and a nonnegative integer `max_depth`. The checker tests Huang's Newton-identity and first-escape preconditions and covers the separation domain by outward-rounded bisection with integer endpoints. The argument from those inequalities to R_n > q is in the paper.
 

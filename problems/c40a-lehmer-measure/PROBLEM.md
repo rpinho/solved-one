@@ -5,7 +5,7 @@ Improve the upper bound on the infimum of Mahler measures strictly above one amo
 [Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/40a.md)
 
 <!-- current:start -->
-Current best: **C40a ≤ 1.176280…** · Derrick Henry Lehmer. [Certificate](best/certificate.json)
+Current best: **C40a ≤ 1.176280…** · D. H. Lehmer. [Certificate](best/certificate.json)
 <!-- current:end -->
 
 ## Sources and credit

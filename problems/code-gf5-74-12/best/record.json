@@ -1,8 +1,9 @@
 {
   "name": "Linear code over GF(5), length 74 and dimension 12",
   "value": "43",
-  "holder": "Ricardo Pinho (candidate)",
+  "holder": "@rpinho",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "status": "candidate"
 }

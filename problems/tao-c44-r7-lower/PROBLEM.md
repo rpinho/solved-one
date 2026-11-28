@@ -6,7 +6,7 @@ Find a Boolean function of real multilinear degree at most seven with more than 
 Current best: **R7 ≥ 190** · Chiarelli, Hatami and Saks; Shinkar and Tal independently. [Certificate](best/certificate.json)
 <!-- current:end -->
 
-The lower bound is the Chiarelli–Hatami–Saks family, also observed by Shinkar and Tal. The exact checker uses the sparse Fourier representation from the Pinho small-degree packet and verifies the selector identities directly.
+The lower bound is the Chiarelli–Hatami–Saks family, also observed by Shinkar and Tal. The exact checker uses the sparse Fourier representation from the @rpinho small-degree packet and verifies the selector identities directly.
 
 Submit a polynomial in sign variables, or an expression built by selectors as in the baseline. For disjoint nonconstant children P and Q the select operation with fresh variables x,y computes ((x+y)P+(x−y)Q)/2. It uses both selectors and all variables in the two children. The checker verifies polynomial leaves by exact Fourier squaring and each selector by disjoint support and its degree and relevance identities. A polynomial leaf has kind `poly`, positive `denominator` and signed `terms` as [bitmask, numerator] pairs.
 

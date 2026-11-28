@@ -13,10 +13,21 @@ def natural(text):
     return [int(part) if part.isdigit() else part.lower() for part in re.split(r"(\d+)", text)]
 
 
-def problem_table(records):
+def records():
+    files = sorted((ROOT / "problems").glob("*/best/record.json"))
+    return {file.parents[1].name: json.loads(file.read_text()) for file in files}
+
+
+def holder_text(record):
+    holder = record["holder"]
+    status = record.get("status")
+    return f"{holder} ({status})" if status else holder
+
+
+def table(problem_records):
     rows = []
-    for slug, record in records.items():
-        cells = [record["name"], record["value"], record["holder"], f"[Problem](problems/{slug}/PROBLEM.md)"]
+    for slug, record in problem_records.items():
+        cells = [record["name"], record["value"], holder_text(record), f"[Problem](problems/{slug}/PROBLEM.md)"]
         rows.append([cell.replace("|", "\\|") for cell in cells])
     rows.sort(key=lambda row: natural(row[0]))
     lines = ["| Problem | Current best | Holder | Link |", "| --- | --- | --- | --- |"]
@@ -24,16 +35,10 @@ def problem_table(records):
     return "\n".join(lines), len(rows)
 
 
-def table():
-    records = {file.parents[1].name: json.loads(file.read_text())
-               for file in sorted((ROOT / "problems").glob("*/best/record.json"))}
-    return problem_table(records)
-
-
 def main():
     readme = ROOT / "README.md"
     text = readme.read_text()
-    body, count = table()
+    body, count = table(records())
     head, rest = text.split(START, 1)
     _, tail = rest.split(END, 1)
     new = f"{head}{START}\n{body}\n{END}{tail}"

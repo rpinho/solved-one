@@ -3,10 +3,10 @@
 Two-colour all subsets of a 22-element set. For each colouring take the size of its largest monochromatic family closed under union and intersection. The minimum of those sizes is f(22). The unconditional interval is [12,13]. Determine which endpoint is the value.
 
 <!-- current:start -->
-Current best: **f(22) ≤ 13** · Ricardo Pinho (exact upper certificate). [Certificate](best/certificate.json)
+Current best: **f(22) ≤ 13** · @rpinho (exact upper certificate). [Certificate](best/certificate.json)
 <!-- current:end -->
 
-Deep Bhattacharjee and Ushashi Bhattacharya stated exact values through 20. The value 12 at n=20 and 13 at n=22 use the computer-assisted window lemma in Bhattacharjee, Mandal and Bhattacharya's manuscript. The independently replayed numerical upper bound is by Ricardo Pinho's AI agents. [BLLM values](https://github.com/creelie/eBLLM/blob/241326bbba4726afde74ae1858265878b2176c59/paper/bllm/paper/sections/sec10d_crossing.tex) · [BMB](https://github.com/anaxia-research/Erdos-1183/blob/2842ef3a58604a8f4b35271d5753c2bf9bdecd0b/paper/Erdos.tex)
+Deep Bhattacharjee and Ushashi Bhattacharya stated exact values through 20. The value 12 at n=20 and 13 at n=22 use the computer-assisted window lemma in Bhattacharjee, Mandal and Bhattacharya's manuscript. The independently replayed numerical upper bound is by @rpinho's AI agents. [BLLM values](https://github.com/creelie/eBLLM/blob/241326bbba4726afde74ae1858265878b2176c59/paper/bllm/paper/sections/sec10d_crossing.tex) · [BMB](https://github.com/anaxia-research/Erdos-1183/blob/2842ef3a58604a8f4b35271d5753c2bf9bdecd0b/paper/Erdos.tex)
 
 Submit a JSON rank word, integer upper bound and two base64-encoded gzip proof trees as in the certificate. The trees must exhaust the weighted-poset representation of sublattices for their respective colours. A proof of the upper endpoint uses kind `lower`, with a list `families` of closed families of at least the upper endpoint's size, given as subset masks, and `resolutions`. Each family in order gives two initial clauses, first positive and then negative, with a variable of index 1+mask for each subset. An entry [a,b,pivot] resolves zero-based earlier clause indices a and b at the positive variable pivot. The last clause must be empty.
 

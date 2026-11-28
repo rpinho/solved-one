@@ -1,8 +1,9 @@
 {
   "name": "Quartic plus cubic, square and generalized pentagonal number",
   "value": "No counterexample below 100,000,001",
-  "holder": "Ricardo Pinho (Sun sweep)",
+  "holder": "@rpinho",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "status": "Sun sweep"
 }

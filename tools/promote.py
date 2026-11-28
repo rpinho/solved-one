@@ -2,16 +2,10 @@
 import argparse
 from collections import defaultdict
 import json
-from pathlib import Path
 import sys
 
 from ci import ROOT, Refused, accepted, check_file, git, problem_info, validate_file
-from readme_table import problem_table
-
-
-def records():
-    files = sorted((ROOT / "problems").glob("*/best/record.json"))
-    return {file.parents[1].name: json.loads(file.read_text()) for file in files}
+from readme_table import holder_text, records, table
 
 
 def markdown_table(rows, header):
@@ -28,7 +22,7 @@ def replace_block(text, block, replacement):
 
 
 def render_tables(text, rows):
-    problems, _ = problem_table(rows)
+    problems, _ = table(rows)
     leaderboard = defaultdict(set)
     for slug, record in rows.items():
         for event in record["improvements"]:
@@ -57,6 +51,7 @@ def record_updates(path, value):
         if key in value:
             record[key] = value[key]
     record["holder"], record["active"] = holder, file.name
+    record.pop("status", None)
     record["improvements"].append({"file": file.name, "holder": holder, "value": value["value"]})
 
     index = records()
@@ -64,7 +59,7 @@ def record_updates(path, value):
     readme = ROOT / "README.md"
     new_readme = render_tables(readme.read_text(), index)
     statement = problem / "PROBLEM.md"
-    active = f"Current best: **{record['value']}** · {holder}. [Certificate](best/{file.name})"
+    active = f"Current best: **{record['value']}** · {holder_text(record)}. [Certificate](best/{file.name})"
     new_statement = replace_block(statement.read_text(), "current", active)
 
     return dest, {

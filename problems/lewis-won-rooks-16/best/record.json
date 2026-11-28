@@ -1,8 +1,9 @@
 {
   "name": "Lewis–Won rook placements at order 16",
   "value": "4493953750501",
-  "holder": "Joel Brewster Lewis and Robert Won (family); Ricardo Pinho (evaluation)",
+  "holder": "Joel Brewster Lewis and Robert Won (family); @rpinho",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "status": "evaluation"
 }

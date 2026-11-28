@@ -14,7 +14,7 @@ The reference parent list is `[-1,0,1,0,3,1]`. Its increment matrix below is clo
 ```
 
 <!-- current:start -->
-Current best: **worst squared-increment gap ≥ 91/30000** · Ricardo Pinho (AI-assisted staging). [Certificate](best/certificate.json)
+Current best: **worst squared-increment gap ≥ 91/30000** · @rpinho (AI-assisted staging). [Certificate](best/certificate.json)
 <!-- current:end -->
 
 ## Sources and credit

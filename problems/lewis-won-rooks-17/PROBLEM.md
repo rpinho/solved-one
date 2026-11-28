@@ -3,10 +3,10 @@
 On a 17 by 17 board, shade one cell in every row and every column. Put one rook in each uninterrupted horizontal and vertical run of unshaded cells. The shaded cells block their lines of attack. Maximise the number of such placements over the permutation specifying the shaded cells.
 
 <!-- current:start -->
-Current best: **104476798194769** · Ricardo Pinho (AI-checked construction). [Certificate](best/certificate.json)
+Current best: **104476798194769** · @rpinho (AI-checked construction). [Certificate](best/certificate.json)
 <!-- current:end -->
 
-Lewis and Won stated the layered extremum conjecture and counted its single-shell family. Xiaojian Zeng computed the order-nine maximum. Pinho's packet certifies order 15 and 16 within the tested families and gives larger constructions than the conjectured values at orders 17 and 18. [Zeng's manuscript](https://raw.githubusercontent.com/ArtificialZeng/AI-Has-Taste/f3ae144b74f238f22c2b84b5283cb14ce912fd33/reproducible_source_code/BigWIN2/BW2-B41-P04/source/manuscript/main.tex)
+Lewis and Won stated the layered extremum conjecture and counted its single-shell family. Xiaojian Zeng computed the order-nine maximum. @rpinho's packet certifies order 15 and 16 within the tested families and gives larger constructions than the conjectured values at orders 17 and 18. [Zeng's manuscript](https://raw.githubusercontent.com/ArtificialZeng/AI-Has-Taste/f3ae144b74f238f22c2b84b5283cb14ce912fd33/reproducible_source_code/BigWIN2/BW2-B41-P04/source/manuscript/main.tex)
 
 Submit a one-based `permutation` and integer `rook_placements`. The checker constructs the row-run and column-run bipartite graph and counts its perfect matchings in both orientations by exact integer dynamic programming.
 

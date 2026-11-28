@@ -1,8 +1,9 @@
 {
   "name": "Erdős #1182, eventual Ramsey-size threshold",
   "value": "99/20",
-  "holder": "Ricardo Pinho (candidate)",
+  "holder": "@rpinho",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "status": "candidate"
 }

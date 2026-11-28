@@ -3,10 +3,10 @@
 Cover a regular tetrahedron using finitely many cylinders of the form B + Ru. Minimise the sum of the Euclidean areas of their planar bases perpendicular to the axes, divided by the least area of an orthogonal projection of the tetrahedron.
 
 <!-- current:start -->
-Current best: **Normalized area < 0.499613830783714149** · Ricardo Pinho (candidate). [Certificate](best/certificate.json)
+Current best: **Normalized area < 0.499613830783714149** · @rpinho (candidate). [Certificate](best/certificate.json)
 <!-- current:end -->
 
-The angular family and an initial strict improvement on one half are due to the OpenAI problem 100 authors. Ricardo Pinho's packet uses finite tilt and LP duals to certify a larger saving.
+The angular family and an initial strict improvement on one half are due to the OpenAI problem 100 authors. @rpinho's packet uses finite tilt and LP duals to certify a larger saving.
 
 Submit the `cover` angular triangle family as in the baseline and `dual_codes`, a base64/zlib byte stream. For each lexicographically least rotation representative (j,k), a byte indexes a four-element subset of the ten LP row indices in lexicographic order. The checker verifies all first-crossing angular pair duals using integer determinants and bounds the sum of normalized base areas with integer square roots. This format allows at most 2,048 wedges in each of the two families.
 

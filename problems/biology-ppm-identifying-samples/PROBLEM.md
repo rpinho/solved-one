@@ -24,7 +24,7 @@ The reference parent list is `[-1, 0, 0, 1, 1, 2, 2, 6]`. The input below has on
 ```
 
 <!-- current:start -->
-Current best: **minimum ≤ 4 samples** · Ricardo Pinho (AI-assisted staging). [Certificate](best/certificate.json)
+Current best: **minimum ≤ 4 samples** · @rpinho (AI-assisted staging). [Certificate](best/certificate.json)
 <!-- current:end -->
 
 ## Sources and credit
