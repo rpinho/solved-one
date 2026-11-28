@@ -1,1 +1,23 @@
-[["zero radius","zero-radius.json",2,false,"must lie"],["full radius","full-radius.json",2,false,"must lie"]]
+[
+  [
+    "zero radius",
+    "zero-radius.json",
+    2,
+    false,
+    "must lie"
+  ],
+  [
+    "full radius",
+    "full-radius.json",
+    2,
+    false,
+    "must lie"
+  ],
+  [
+    "radius fraction reaches excluded half",
+    "fidelity-degenerate.json",
+    2,
+    false,
+    "Invalid certificate: radius fraction must lie in (0,1/2)"
+  ]
+]

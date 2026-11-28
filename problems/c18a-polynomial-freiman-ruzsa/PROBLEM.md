@@ -23,3 +23,7 @@ I rebuilt Green–Tao’s Hamming-ball construction at the printed asymptoticall
 ## Submission
 
 Submit a rational `radius_fraction` strictly between zero and one half. In dimension n take the Hamming ball of radius floor(radius_fraction·n). Its sumset doubles that radius, and the minimum cover projects to a ball in the remaining coordinates. The checker recomputes the ratio of the exponential rates of covering and doubling using rigorous rational entropy bounds.
+
+## What CI checks
+
+CI checks the entropy-rate calculation for the Hamming-ball family. The implication for the coset-covering exponent uses the ball-doubling and coset-projection argument in the cited Green–Tao construction.
