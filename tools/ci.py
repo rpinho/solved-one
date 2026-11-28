@@ -122,10 +122,10 @@ def check_file(problem, file, *, baseline=False, native=False, record=None, trus
         except (OutputLimit, subprocess.TimeoutExpired, KeyboardInterrupt) as exc:
             # Give the Docker supervisor a chance to remove its named container.
             if software:
-                os.killpg(process.pid, signal.SIGINT)
                 try:
+                    os.killpg(process.pid, signal.SIGINT)
                     process.wait(timeout=15)
-                except subprocess.TimeoutExpired:
+                except (ProcessLookupError, subprocess.TimeoutExpired):
                     pass
             try:
                 os.killpg(process.pid, signal.SIGKILL)

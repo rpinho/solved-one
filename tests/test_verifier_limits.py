@@ -49,6 +49,25 @@ def test_expired_deadline_cannot_return_a_value(tmp_path, monkeypatch):
         run_fixture(tmp_path, 'print(\'{"value":"ordinary receipt"}\')')
 
 
+def test_deadline_rechecked_after_wait(tmp_path, monkeypatch):
+    import process_output
+    import subprocess
+
+    elapsed = 0
+    wait = subprocess.Popen.wait
+
+    def observe_exit(process, *args, **kwargs):
+        nonlocal elapsed
+        status = wait(process, *args, **kwargs)
+        elapsed = 61
+        return status
+
+    monkeypatch.setattr(process_output, "monotonic", lambda: elapsed)
+    monkeypatch.setattr(subprocess.Popen, "wait", observe_exit)
+    with pytest.raises(ci.Refused, match=r"verifier stopped before finishing \(60s limit\)"):
+        run_fixture(tmp_path, 'print(\'{"value":"ordinary receipt"}\')')
+
+
 FAMILIES = json.loads((Path(__file__).parent / "fixtures/equivalent-witnesses.json").read_text())
 
 

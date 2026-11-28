@@ -30,4 +30,7 @@ def bounded_output(process, timeout, limit=4 * 1024**2):
                     raise OutputLimit(f"verifier output exceeds {limit} bytes")
                 key.data.extend(chunk)
     process.wait(timeout=max(0, deadline - monotonic()))
+    # An already-exited child can pass wait(timeout=0) after the deadline.
+    if monotonic() >= deadline:
+        raise subprocess.TimeoutExpired(process.args, timeout)
     return bytes(buffers[0]), bytes(buffers[1])
