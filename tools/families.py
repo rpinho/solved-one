@@ -64,6 +64,13 @@ FAMILIES = {
         "David J. Wales and collaborators curate the Cambridge table. Wayne Deeter maintains a separate table.",
         "Problem pages identify the published source of each bound and link to available certificates.",
     ),
+    "lennard-jones": Family(
+        "Lennard-Jones clusters",
+        "For each N, minimize the total 12–6 Lennard-Jones energy of a free cluster of N identical atoms. "
+        "Include every unordered pair, with distances in units of sigma and energies in pair-well-depth units.",
+        "[Cambridge Cluster Database](https://www-wales.ch.cam.ac.uk/~wales/CCD/jon/structures/LJ/tables.150.html)",
+        "David J. Wales, Jonathan P. K. Doye and collaborators curate the source table.",
+    ),
     'oeis-a096221': Family(
         'Prime-complete rulers',
         "Minimize the number of adjacent gaps in a ruler that uses each of the first N primes once as a gap, with any number of unit gaps. Its marks must realize every integer distance from 1 through the ruler's total length.",

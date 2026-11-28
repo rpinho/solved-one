@@ -1,0 +1,30 @@
+[
+  [
+    "rotated, translated and permuted configuration",
+    "symmetry.json",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "precision-only tie (finer Cartesian grid)",
+    "precision-tie.json",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "coincident atoms",
+    "coincident.json",
+    2,
+    false,
+    "coincident atoms"
+  ],
+  [
+    "wrong atom count",
+    "wrong-count.json",
+    2,
+    false,
+    "expected 75 positions"
+  ]
+]

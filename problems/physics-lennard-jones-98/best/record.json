@@ -1,0 +1,19 @@
+{
+  "name": "Lennard-Jones cluster · 98 atoms",
+  "value": "E ≤ -543.665360",
+  "holder": "R. H. Leary and J. P. K. Doye",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "lennard-jones",
+  "params": {
+    "N": 98
+  },
+  "source": "https://www-wales.ch.cam.ac.uk/~wales/CCD/jon/structures/LJ/tables.150.html",
+  "data_licence": "withheld (CCD redistribution licence unconfirmed)",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "min",
+    "threshold": "-543.665360"
+  }
+}
