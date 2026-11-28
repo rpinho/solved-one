@@ -1,0 +1,37 @@
+[
+  [
+    "global spin flip",
+    "global-spin-flip.json",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "same exact spins in different JSON formatting",
+    "serialization-tie.json",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "wrong spin count",
+    "wrong-count.json",
+    2,
+    false,
+    "expected 263 spins"
+  ],
+  [
+    "spin outside {-1, +1}",
+    "invalid-spin.json",
+    2,
+    false,
+    "expected integer spins equal to -1 or 1"
+  ],
+  [
+    "precision-only claimed energy",
+    "claimed-value.json",
+    2,
+    false,
+    "expected only the spins field"
+  ]
+]

@@ -1,0 +1,15 @@
+{
+  "name": "3D Ising spin glass · 678 spins, realization 1",
+  "value": "E ≤ -2335258939581790609/2251799813685248",
+  "holder": "Hao Zhang and Alex Kamenev",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "ising-spin-glass",
+  "params": {
+    "N": 678,
+    "realization": 1
+  },
+  "source": "https://doi.org/10.5281/zenodo.16547191",
+  "data_licence": "CC-BY-4.0 (Hao Zhang and Alex Kamenev)"
+}
