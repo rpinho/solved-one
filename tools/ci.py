@@ -5,6 +5,7 @@ import math
 import os
 from pathlib import Path
 import re
+import resource
 import shutil
 import signal
 import subprocess
@@ -16,6 +17,7 @@ from objectives import compare_bound
 ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / ".solved-one-work"
 MAX_BYTES = 2_000_000
+MATH_ADDRESS_SPACE = 4 * 1024**3
 COMMIT = re.compile(r"[0-9a-f]{40}")
 LOGIN = r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?"
 SUBMISSION = re.compile(
@@ -75,6 +77,12 @@ def diff_submission(repo, base, head):
     return path
 
 
+def limit_math_memory():
+    soft, hard = resource.getrlimit(resource.RLIMIT_AS)
+    cap = min(bound for bound in (MATH_ADDRESS_SPACE, soft, hard) if bound != resource.RLIM_INFINITY)
+    resource.setrlimit(resource.RLIMIT_AS, (cap, cap))
+
+
 def check_file(problem, file, *, baseline=False, native=False, record=None, trusted_control=False):
     if file.suffix == ".json":
         try:
@@ -91,7 +99,8 @@ def check_file(problem, file, *, baseline=False, native=False, record=None, trus
         raise Refused("a withheld record must have a null active certificate")
     # Exact math fixtures can exceed a submission's deadline on a shared host.
     timeout = 120 if trusted_control else 60
-    if (problem / "source.json").exists():
+    software = (problem / "source.json").exists()
+    if software:
         timeout = 540
     env = os.environ.copy()
     env.pop("OPEN_PROBLEMS_NATIVE", None)
@@ -104,6 +113,7 @@ def check_file(problem, file, *, baseline=False, native=False, record=None, trus
     with subprocess.Popen(
         command, cwd=ROOT, env=env, stdin=subprocess.DEVNULL,
         stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, start_new_session=True,
+        preexec_fn=limit_math_memory if sys.platform == "linux" and not software else None,
     ) as process:
         try:
             out, err = process.communicate(timeout=timeout)
@@ -117,6 +127,8 @@ def check_file(problem, file, *, baseline=False, native=False, record=None, trus
             if isinstance(exc, KeyboardInterrupt):
                 raise
             raise Refused(f"verifier stopped before finishing ({timeout}s limit)") from exc
+    if not software and process.returncode and err.strip().splitlines()[-1:] == ["MemoryError"]:
+        return 2, "Invalid or unchecked certificate: verifier ran out of memory", ""
     result = process.returncode, out.strip(), err.strip()
     if withheld and not baseline and process.returncode == 0:
         value = accepted(result)["value"]
