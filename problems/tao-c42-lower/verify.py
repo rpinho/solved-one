@@ -449,7 +449,7 @@ def verify_theorem1_a(
 # ---------------------------------------------------------------------------
 
 def evaluate(data):
-    q, c = Fraction(data["q"]), Fraction(data["c"])
+    q, c = certificate_rational(data["q"]), certificate_rational(data["c"])
     nt, nz, depth = (data[k] for k in ("t_cells", "z_cells", "max_depth"))
     if not (all(type(x) is int for x in (nt,nz,depth)) and
             1 <= nt <= 100 and 1 <= nz <= 100 and 0 <= depth <= 15):
@@ -470,6 +470,9 @@ import json
 from pathlib import Path
 import sys
 from fractions import Fraction
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))
+from objectives import certificate_rational
 
 def run():
     parser = argparse.ArgumentParser()

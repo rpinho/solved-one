@@ -70,7 +70,7 @@ def evaluate(data):
     if not all(type(x) is int and 0 < x < 2**160 for x in (px, py, scale, mass_scale)):
         raise ValueError("positive integer scales required")
     lam = Fraction(geometry["level"])
-    claim = Fraction(data["claim"])
+    claim = certificate_rational(data["claim"])
     if not 0 < lam < 2**128 or claim <= 0:
         raise ValueError("invalid level or claim")
     points = integer_rows(geometry["points"], 3)
@@ -118,6 +118,9 @@ import json
 from pathlib import Path
 import sys
 from fractions import Fraction
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))
+from objectives import certificate_rational
 
 def run():
     parser = argparse.ArgumentParser()

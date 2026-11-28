@@ -12,5 +12,26 @@
     2,
     false,
     "Invalid certificate"
+  ],
+  [
+    "Unicode rational digits",
+    "unicode-rational.json",
+    2,
+    false,
+    "expected an exact integer, decimal or fraction"
+  ],
+  [
+    "underscore rational",
+    "underscore-rational.json",
+    2,
+    false,
+    "expected an exact integer, decimal or fraction"
+  ],
+  [
+    "boolean rational",
+    "boolean-rational.json",
+    2,
+    false,
+    "expected an exact integer, decimal or fraction"
   ]
 ]

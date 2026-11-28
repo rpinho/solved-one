@@ -16,6 +16,13 @@ def exact_number(text):
         raise ValueError("zero denominator in exact score") from exc
 
 
+def certificate_rational(value):
+    """Exact scalar fields allow JSON integers or decimal/fraction strings."""
+    if type(value) is int:
+        return Fraction(value)
+    return exact_number(value)
+
+
 def parse_bound(text, sense):
     match = BOUND.fullmatch(text) if isinstance(text, str) else None
     if sense not in ("min", "max"):

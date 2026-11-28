@@ -217,7 +217,7 @@ def e_bounds():
 
 
 def evaluate(c):
-    kind, claim = c["kind"], F(c["claim"])
+    kind, claim = c["kind"], certificate_rational(c["claim"])
     e_lo, e_hi = e_bounds()
     if kind == "limit":
         if claim != F("1.20194336847") or not log_range(claim)[1] < 1/(2*e_hi):
@@ -226,7 +226,7 @@ def evaluate(c):
     if kind not in ("finite","steiner-sum"):
         raise ValueError("unknown certificate kind")
     n = c["n"]
-    side = F(c["normalized_side"])
+    side = certificate_rational(c["normalized_side"])
     if (type(n) is not int or not 2 <= n <= 10**20 or n % 2
             or not F(1,10**20) <= side <= 10**20 or not 1 < claim < 10):
         raise ValueError("invalid dimensions or normalized cube side")
@@ -269,6 +269,9 @@ import json
 from pathlib import Path
 import sys
 from fractions import Fraction
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))
+from objectives import certificate_rational
 
 def run():
     parser = argparse.ArgumentParser()
