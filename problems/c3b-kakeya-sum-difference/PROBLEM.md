@@ -25,3 +25,7 @@ I repacked the thirteen-point Mosaic Intelligence law mirrored by Carlos Toledo.
 Submit `laws`, up to eight distributions, each with positive integer `multiplicity` and an `atoms` array containing distinct [x,y,weight] triples. Coordinates are integers and weights are positive rationals summing to one per law. Independent digits in a sufficiently large base make the entropies add. The typical-set construction then lower-bounds the exponent by the entropy of x−y divided by the largest input entropy. The checker derives every marginal from the atoms and compares outward rational intervals.
 
 Certificate data licence: [CC-BY-4.0 (Mosaic Intelligence)](https://doi.org/10.5281/zenodo.20794135).
+
+## What CI checks
+
+CI checks the pushforward distributions and the certified entropy ratio. The cardinality lower bound uses the typical-set transfer for independent repetitions of the laws, as in the entropy formulation cited above.

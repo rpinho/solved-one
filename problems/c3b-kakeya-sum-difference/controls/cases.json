@@ -1,1 +1,23 @@
-[["duplicate atom","duplicate-atom.json",2,false,"duplicate atom"],["wrong total mass","wrong-total-mass.json",2,false,"sum to one"]]
+[
+  [
+    "duplicate atom",
+    "duplicate-atom.json",
+    2,
+    false,
+    "duplicate atom"
+  ],
+  [
+    "wrong total mass",
+    "wrong-total-mass.json",
+    2,
+    false,
+    "sum to one"
+  ],
+  [
+    "no probability law for the claimed exponent",
+    "fidelity-degenerate.json",
+    2,
+    false,
+    "Invalid certificate: law count out of range"
+  ]
+]
