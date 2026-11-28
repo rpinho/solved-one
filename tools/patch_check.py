@@ -192,6 +192,16 @@ def benchmark(problem, installed, work, image, timeout):
     return result
 
 
+def install_edit(installed, file, data):
+    root = installed.resolve()
+    path = root / file.removeprefix("pydeeptools/")
+    if not path.is_relative_to(root) or path.resolve() != path:
+        raise CheckError("installed implementation must be a direct path inside the package")
+    if not path.is_file():
+        raise CheckError(f"implementation file missing from the installed package: {file}")
+    path.write_bytes(data)
+
+
 def verify(problem, filepath, old_best, native):
     spec = json.loads((problem / "source.json").read_text())
     record = json.loads((problem / "best" / "record.json").read_text())
@@ -229,10 +239,7 @@ def verify(problem, filepath, old_best, native):
             if edits:
                 shutil.copytree(pinned, installed, symlinks=True)
                 for file, data in edits.items():
-                    path = installed / file.removeprefix("pydeeptools/")
-                    if not path.is_file():
-                        raise CheckError(f"implementation file missing from the installed package: {file}")
-                    path.write_bytes(data)
+                    install_edit(installed, file, data)
             results[label] = benchmark(problem, installed, work / f"run-{label}", image, remaining())
 
     reference = results["pinned"]["hashes"][0]

@@ -34,3 +34,19 @@ def test_binary_marker_rejected_before_apply(tmp_path):
     patch.write_bytes(b"GIT binary patch\n")
     with pytest.raises(checker.CheckError, match="expected a text patch"):
         checker.patched_files(source, patch, ["module.py"], tmp_path)
+
+
+@pytest.mark.parametrize("link", ["file", "parent"])
+def test_installed_path_must_be_direct(tmp_path, link):
+    installed = tmp_path / "installed"
+    installed.mkdir()
+    source = source_tree(tmp_path)
+    if link == "file":
+        (installed / "module.py").symlink_to(source / "module.py")
+        name = "module.py"
+    else:
+        (installed / "package").symlink_to(source, target_is_directory=True)
+        name = "package/module.py"
+    with pytest.raises(checker.CheckError, match="direct path inside the package"):
+        checker.install_edit(installed, name, b"# reviewed\n")
+    assert (source / "module.py").read_bytes() == b"# old\n"
