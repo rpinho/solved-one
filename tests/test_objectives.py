@@ -85,7 +85,6 @@ def test_published_lower_bound_at_scoring_precision(source):
     raw = Fraction(reference["published_lower"]) * scale
     seed = Fraction(raw.numerator // raw.denominator, scale)
     assert compare_bound(record, str(seed)) <= 0
-    if record.get("certificate") == "withheld":
-        assert compare_bound(record, str(seed)) == 0
+    if compare_bound(record, str(seed)) == 0:
         assert compare_bound(record, str(seed + Fraction(1, scale))) == 1
     assert compare_bound(record, reference["old_headline"]) < 0

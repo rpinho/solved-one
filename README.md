@@ -133,7 +133,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Tao C44, degree-seven relevant variables | 190 | Chiarelli, Hatami and Saks; Shinkar and Tal independently | [Problem](problems/tao-c44-r7-lower/PROBLEM.md) |
 | Tao C47, centred square maximal function | 11437348141558529729615482449110163420123686874379526144622077/6701319360352857528828665827857062164716060672000000000000000 | Charles Weill (candidate) | [Problem](problems/tao-c47-lower/PROBLEM.md) |
 | Tao C49 – sunflower-free capacity | C49 ≥ 1.567868436047630 | André Röhrig | [Problem](problems/c49-sunflower/PROBLEM.md) |
-| Tao C51a – Erdős maximum-term constant | C51a ≥ 0.5850788196744 | André Röhrig | [Problem](problems/c51a-erdos-maximum-term/PROBLEM.md) |
+| Tao C51a – Erdős maximum-term constant | C51a ≥ 0.585078819674464320841 | André Röhrig | [Problem](problems/c51a-erdos-maximum-term/PROBLEM.md) |
 | Tao C53a – rank-three Davenport constant | C53a ≥ 3 | Classical, as recorded by Geroldinger and Halter-Koch | [Problem](problems/c53a-davenport-rank-three/PROBLEM.md) |
 | Tao C58a – Zaremba’s continued-fraction constant | C58a ≥ 5 | Kan | [Problem](problems/c58a-zaremba/PROBLEM.md) |
 | Tao C70, reverse Brunn–Minkowski constant | 120194336847/100000000000 | @rpinho (candidate) | [Problem](problems/tao-c70-lower/PROBLEM.md) |

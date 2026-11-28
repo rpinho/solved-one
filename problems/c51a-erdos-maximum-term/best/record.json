@@ -1,6 +1,6 @@
 {
   "name": "Tao C51a – Erdős maximum-term constant",
-  "value": "C51a ≥ 0.5850788196744",
+  "value": "C51a ≥ 0.585078819674464320841",
   "holder": "André Röhrig",
   "extension": "json",
   "active": null,
@@ -10,6 +10,6 @@
   "data_licence": "withheld",
   "objective": {
     "sense": "max",
-    "threshold": "0.5850788196744"
+    "threshold": "0.585078819674464320841"
   }
 }
