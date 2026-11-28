@@ -1,0 +1,19 @@
+{
+  "name": "Electrostatics · Thomson problem with 1382 charges",
+  "value": "E ≤ 926576.0908469",
+  "holder": "Cambridge Cluster Database",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "thomson",
+  "params": {
+    "N": 1382
+  },
+  "source": "https://www-wales.ch.cam.ac.uk/~wales/CCD/Thomson/site/s_1/",
+  "data_licence": "withheld (CCD redistribution licence unconfirmed)",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "min",
+    "threshold": "926576.0908469"
+  }
+}

@@ -55,6 +55,15 @@ FAMILIES = {
         "[Sloane's archive](https://neilsloane.com/packings/)",
         "Henry Cohn maintains the current table. N. J. A. Sloane compiled the historical tables.",
     ),
+    "thomson": Family(
+        "Thomson problem",
+        "Place N unit charges on the unit sphere in three-dimensional space. "
+        "Minimize the sum of reciprocal straight-line distances over unordered pairs.",
+        "[Cambridge Cluster Database](https://www-wales.ch.cam.ac.uk/~wales/CCD/Thomson/site/s_1/) · "
+        "[Wayne Deeter's table](https://deetour.net/oppp/thomson/)",
+        "David J. Wales and collaborators curate the Cambridge table. Wayne Deeter maintains a separate table.",
+        "Problem pages identify the published source of each bound and link to available certificates.",
+    ),
     'oeis-a096221': Family(
         'Prime-complete rulers',
         "Minimize the number of adjacent gaps in a ruler that uses each of the first N primes once as a gap, with any number of unit gaps. Its marks must realize every integer distance from 1 through the ruler's total length.",

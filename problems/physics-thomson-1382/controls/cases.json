@@ -1,0 +1,30 @@
+[
+  [
+    "rotated and permuted configuration",
+    "symmetry.json",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "precision-only tie (finer integer encoding)",
+    "precision-tie.json",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "zero direction",
+    "zero-direction.json",
+    2,
+    false,
+    "zero direction"
+  ],
+  [
+    "coincident normalized pair",
+    "coincident.json",
+    2,
+    false,
+    "coincident charges"
+  ]
+]

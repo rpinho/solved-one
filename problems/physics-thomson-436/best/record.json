@@ -6,5 +6,9 @@
   "active": "certificate.json",
   "improvements": [],
   "source": "https://github.com/TheBenMeadows/packing-records/blob/46ff715485e325fb92413a5eb4458fd54587a1fb/thomson/436.txt",
-  "data_licence": "CC0-1.0 (Meadows)"
+  "data_licence": "CC0-1.0 (Meadows)",
+  "family": "thomson",
+  "params": {
+    "N": 436
+  }
 }

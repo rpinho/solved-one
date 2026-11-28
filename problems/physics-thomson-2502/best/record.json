@@ -1,0 +1,14 @@
+{
+  "name": "Electrostatics · Thomson problem with 2502 charges",
+  "value": "E ≤ 3060842.1789773579567038808765299964",
+  "holder": "Tao Wang",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "thomson",
+  "params": {
+    "N": 2502
+  },
+  "source": "https://doi.org/10.5281/zenodo.24028585",
+  "data_licence": "CC-BY-4.0 (Tao Wang)"
+}
