@@ -1,0 +1,21 @@
+{
+  "name": "Covering design C(19,4,3)",
+  "value": "258",
+  "holder": "Adolf Muehl and Dietmar Pree",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "covering-design",
+  "params": {
+    "v": 19,
+    "k": 4,
+    "t": 3
+  },
+  "source": "https://doi.org/10.5281/zenodo.24119701",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "min",
+    "threshold": "258"
+  }
+}

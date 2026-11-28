@@ -1,0 +1,21 @@
+{
+  "name": "Covering design C(18,6,5)",
+  "value": "1530",
+  "holder": "Bluskov-Sidorenko",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "covering-design",
+  "params": {
+    "v": 18,
+    "k": 6,
+    "t": 5
+  },
+  "source": "https://doi.org/10.5281/zenodo.24119701",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "min",
+    "threshold": "1530"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Covering design C(13,8,7)",
+  "value": "295",
+  "holder": "Chaoying Dai, Ben Li and Michel Toulouse",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "covering-design",
+  "params": {
+    "v": 13,
+    "k": 8,
+    "t": 7
+  },
+  "source": "https://doi.org/10.5281/zenodo.24119701",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "min",
+    "threshold": "295"
+  }
+}

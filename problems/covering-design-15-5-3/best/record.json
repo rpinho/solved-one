@@ -1,0 +1,21 @@
+{
+  "name": "Covering design C(15,5,3)",
+  "value": "55",
+  "holder": "Carmine Iorio",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "covering-design",
+  "params": {
+    "v": 15,
+    "k": 5,
+    "t": 3
+  },
+  "source": "https://doi.org/10.5281/zenodo.24119701",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "min",
+    "threshold": "55"
+  }
+}

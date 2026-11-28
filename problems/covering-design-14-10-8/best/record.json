@@ -1,0 +1,21 @@
+{
+  "name": "Covering design C(14,10,8)",
+  "value": "115",
+  "holder": "Alessandro Jurcovich",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "covering-design",
+  "params": {
+    "v": 14,
+    "k": 10,
+    "t": 8
+  },
+  "source": "https://doi.org/10.5281/zenodo.24119701",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "min",
+    "threshold": "115"
+  }
+}

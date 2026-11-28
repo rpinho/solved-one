@@ -1,0 +1,21 @@
+{
+  "name": "Covering design C(14,6,3)",
+  "value": "25",
+  "holder": "JCD article",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "covering-design",
+  "params": {
+    "v": 14,
+    "k": 6,
+    "t": 3
+  },
+  "source": "https://doi.org/10.5281/zenodo.24119701",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "min",
+    "threshold": "25"
+  }
+}

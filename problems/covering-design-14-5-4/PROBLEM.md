@@ -1,0 +1,28 @@
+# Covering design C(14,5,4)
+
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/covering-design-14-5-4/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate covering-design-14-5-4 path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
+Find a covering of the point set `1..14` that uses fewer blocks than the current best. Each block must
+contain exactly 5 distinct points. Every 4-element subset of the point set
+must be contained in at least one block. The score is the number of blocks.
+
+<!-- current:start -->
+Current best: **229** · Jan de Heer and Steve Muir. [Source](https://doi.org/10.5281/zenodo.24119701). The incumbent certificate is withheld.
+<!-- current:end -->
+
+## Certificate
+
+Submit a UTF-8 JSON array of blocks, each a JSON array of 5 integers in
+`1..14`. Point and block order are arbitrary. Repeated blocks count toward
+the score. The verifier enumerates the 4-subsets of each block and checks
+that their union has size `binom(14,4)`.
+
+## Source
+
+The La Jolla Coverings Repository archive, maintained by Daniel M. Gordon, credits **Jan de Heer and Steve Muir**. [Version 1.2.1 source bounds and block lists](https://doi.org/10.5281/zenodo.24119701).

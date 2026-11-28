@@ -1,0 +1,21 @@
+{
+  "name": "Covering design C(19,7,3)",
+  "value": "35",
+  "holder": "Roy Gourgi",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "covering-design",
+  "params": {
+    "v": 19,
+    "k": 7,
+    "t": 3
+  },
+  "source": "https://doi.org/10.5281/zenodo.24119701",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "min",
+    "threshold": "35"
+  }
+}

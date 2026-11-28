@@ -1,0 +1,23 @@
+[
+  [
+    "uncovered subset",
+    "uncovered.json",
+    2,
+    false,
+    "Invalid certificate: uncovered"
+  ],
+  [
+    "repeated point in a block",
+    "repeated-point.json",
+    2,
+    false,
+    "distinct points"
+  ],
+  [
+    "synthetic invalid better",
+    "synthetic-invalid-better.json",
+    2,
+    false,
+    "uncovered"
+  ]
+]

@@ -1,0 +1,21 @@
+{
+  "name": "Covering design C(17,12,8)",
+  "value": "122",
+  "holder": "Jan de Heer and Steve Muir",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "covering-design",
+  "params": {
+    "v": 17,
+    "k": 12,
+    "t": 8
+  },
+  "source": "https://doi.org/10.5281/zenodo.24119701",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "min",
+    "threshold": "122"
+  }
+}

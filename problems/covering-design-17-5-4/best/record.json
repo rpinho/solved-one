@@ -1,0 +1,21 @@
+{
+  "name": "Covering design C(17,5,4)",
+  "value": "491",
+  "holder": "Rade Belic and Jan de Heer",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "covering-design",
+  "params": {
+    "v": 17,
+    "k": 5,
+    "t": 4
+  },
+  "source": "https://doi.org/10.5281/zenodo.24119701",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "min",
+    "threshold": "491"
+  }
+}

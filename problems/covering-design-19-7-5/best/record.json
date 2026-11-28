@@ -1,0 +1,21 @@
+{
+  "name": "Covering design C(19,7,5)",
+  "value": "703",
+  "holder": "Dietmar Pree",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "covering-design",
+  "params": {
+    "v": 19,
+    "k": 7,
+    "t": 5
+  },
+  "source": "https://doi.org/10.5281/zenodo.24119701",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "min",
+    "threshold": "703"
+  }
+}

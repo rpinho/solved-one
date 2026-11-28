@@ -1,0 +1,21 @@
+{
+  "name": "Covering design C(20,7,3)",
+  "value": "45",
+  "holder": "Rade Belic",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "covering-design",
+  "params": {
+    "v": 20,
+    "k": 7,
+    "t": 3
+  },
+  "source": "https://doi.org/10.5281/zenodo.24119701",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "min",
+    "threshold": "45"
+  }
+}

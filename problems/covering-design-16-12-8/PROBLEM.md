@@ -1,0 +1,28 @@
+# Covering design C(16,12,8)
+
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/covering-design-16-12-8/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate covering-design-16-12-8 path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
+Find a covering of the point set `1..16` that uses fewer blocks than the current best. Each block must
+contain exactly 12 distinct points. Every 8-element subset of the point set
+must be contained in at least one block. The score is the number of blocks.
+
+<!-- current:start -->
+Current best: **59** · Alex Sidorenko. [Source](https://doi.org/10.5281/zenodo.24119701). The incumbent certificate is withheld.
+<!-- current:end -->
+
+## Certificate
+
+Submit a UTF-8 JSON array of blocks, each a JSON array of 12 integers in
+`1..16`. Point and block order are arbitrary. Repeated blocks count toward
+the score. The verifier enumerates the 8-subsets of each block and checks
+that their union has size `binom(16,8)`.
+
+## Source
+
+The La Jolla Coverings Repository archive, maintained by Daniel M. Gordon, credits **Alex Sidorenko**. [Version 1.2.1 source bounds and block lists](https://doi.org/10.5281/zenodo.24119701).

@@ -1,0 +1,21 @@
+{
+  "name": "Covering design C(12,7,6)",
+  "value": "176",
+  "holder": "Jan de Heer",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "covering-design",
+  "params": {
+    "v": 12,
+    "k": 7,
+    "t": 6
+  },
+  "source": "https://doi.org/10.5281/zenodo.24119701",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "min",
+    "threshold": "176"
+  }
+}
