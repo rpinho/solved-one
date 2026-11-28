@@ -24,3 +24,7 @@ Current best: **r_5(117) ≥ 68** · @rpinho, from the earlier finite-frontier p
 The table ends credit Fausto A. C. Cariboni. The finite enumeration lineage includes Samuel S. Wagstaff, Jacek Dybizbański, and William Gasarch, James Glenn and Clyde Kruskal. @rpinho’s earlier packet supplied the endpoint-based checker and incumbent witnesses. [Gasarch, Glenn and Kruskal](https://arxiv.org/abs/2501.01634) · [Earlier certificate collection](https://github.com/rpinho/math-certificates)
 
 Submit a UTF-8 JSON file with three keys. Use integer `k`, integer `n` and an array of distinct integer `points`. The verifier checks endpoints and intermediate points. The size must exceed every recorded bound that applies at `n`, including witnesses at smaller intervals, by monotonicity. The format permits up to 5,000 points and `n ≤ 100,000`. An accepted witness says nothing about how large an optimal set is beyond its own size.
+
+## What CI checks
+
+CI verifies the points of a finite progression-free set and compares its size with the frozen lower bounds for that interval. Erdős #142 asks for an asymptotic formula for r_k(N) as N tends to infinity. This page offers finite lower-bound targets, and its certificates establish the reported bounds for their specified intervals.

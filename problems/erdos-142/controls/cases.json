@@ -47,5 +47,12 @@
     1,
     false,
     "already has lower bound 68"
+  ],
+  [
+    "out-of-interval encoding",
+    "encoded-outside-interval.json",
+    2,
+    false,
+    "point outside [1,n]"
   ]
 ]
