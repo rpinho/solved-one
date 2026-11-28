@@ -11,9 +11,11 @@ from statistics import median
 import subprocess
 import sys
 import tempfile
+from tokenize import TokenError
 from time import monotonic, monotonic_ns
 import uuid
 
+from implementation_identity import same_implementation
 from process_output import OutputLimit, bounded_output
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -238,7 +240,9 @@ def verify(problem, filepath, old_best, native):
         variants = {"pinned": {}}
         if not old_best:
             incumbent = changes if identical else patched_files(source, best, spec["paths"], work)
-            identical = changes == incumbent
+            if same_implementation(changes, incumbent):
+                print("No improvement: same implementation as the current best")
+                return 1
             variants["current_best"] = incumbent
         variants["submission"] = changes
         image = None if native else ensure_image(remaining())
@@ -278,7 +282,7 @@ def verify(problem, filepath, old_best, native):
         "sha256": reference, "elapsed_seconds": round(monotonic() - started, 2),
     }
     faster = times["submission"] * (100 + MARGIN_PERCENT) < limit * 100
-    if (identical and not old_best) or not faster:
+    if not faster:
         print("No improvement: not strictly better · " + json.dumps(receipt))
         return 1
     print(json.dumps(receipt))
@@ -292,6 +296,6 @@ def main(problem):
     args = parser.parse_args()
     try:
         return verify(problem, args.file.resolve(), args.baseline, os.environ.get("OPEN_PROBLEMS_NATIVE") == "1")
-    except (CheckError, OSError, subprocess.TimeoutExpired, ValueError) as exc:
+    except (CheckError, OSError, subprocess.TimeoutExpired, ValueError, SyntaxError, TokenError) as exc:
         print(f"Invalid or unchecked patch: {exc}")
         return 2
