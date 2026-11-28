@@ -13,17 +13,21 @@ def natural(text):
     return [int(part) if part.isdigit() else part.lower() for part in re.split(r"(\d+)", text)]
 
 
-def table():
+def problem_table(records):
     rows = []
-    for record_file in sorted((ROOT / "problems").glob("*/best/record.json")):
-        slug = record_file.parent.parent.name
-        record = json.loads(record_file.read_text())
+    for slug, record in records.items():
         cells = [record["name"], record["value"], record["holder"], f"[Problem](problems/{slug}/PROBLEM.md)"]
         rows.append([cell.replace("|", "\\|") for cell in cells])
     rows.sort(key=lambda row: natural(row[0]))
     lines = ["| Problem | Current best | Holder | Link |", "| --- | --- | --- | --- |"]
     lines += ["| " + " | ".join(row) + " |" for row in rows]
     return "\n".join(lines), len(rows)
+
+
+def table():
+    records = {file.parents[1].name: json.loads(file.read_text())
+               for file in sorted((ROOT / "problems").glob("*/best/record.json"))}
+    return problem_table(records)
 
 
 def main():
