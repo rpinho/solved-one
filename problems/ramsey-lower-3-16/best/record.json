@@ -1,0 +1,21 @@
+{
+  "name": "Ramsey lower bound R(3,16)",
+  "value": "82",
+  "holder": "Geoffrey Exoo",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "status": "published incumbent",
+  "family": "ramsey-lower",
+  "params": {
+    "s": 3,
+    "t": 16
+  },
+  "source": "https://cs.indstate.edu/ge/RAMSEY/cay316.81.5.34",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "82"
+  }
+}

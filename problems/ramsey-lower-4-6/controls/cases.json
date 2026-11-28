@@ -1,0 +1,23 @@
+[
+  [
+    "blue forbidden clique",
+    "invalid-1.json",
+    2,
+    false,
+    "Invalid certificate: forbidden blue clique"
+  ],
+  [
+    "red forbidden clique",
+    "invalid-2.json",
+    2,
+    false,
+    "Invalid certificate: forbidden red clique"
+  ],
+  [
+    "synthetic invalid better",
+    "synthetic-invalid-better.json",
+    2,
+    false,
+    "forbidden blue clique"
+  ]
+]

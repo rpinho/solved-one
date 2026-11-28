@@ -1,0 +1,21 @@
+{
+  "name": "Ramsey lower bound R(8,8)",
+  "value": "282",
+  "holder": "J. P. Burling and S. W. Reyner",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "status": "published incumbent",
+  "family": "ramsey-lower",
+  "params": {
+    "s": 8,
+    "t": 8
+  },
+  "source": "https://github.com/daniel-munro/leaps-in-bounds/blob/c563a3eaae9e1b26f07db508a6b2f9857cc3872f/certificates/ramsey/ramsey-8-8-lower-282.yml",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "282"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Ramsey lower bound R(3,15)",
+  "value": "74",
+  "holder": "Google Research",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "status": "published incumbent",
+  "family": "ramsey-lower",
+  "params": {
+    "s": 3,
+    "t": 15
+  },
+  "source": "https://github.com/daniel-munro/leaps-in-bounds/blob/c563a3eaae9e1b26f07db508a6b2f9857cc3872f/certificates/ramsey/ramsey-3-15-lower-74.yml",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "74"
+  }
+}

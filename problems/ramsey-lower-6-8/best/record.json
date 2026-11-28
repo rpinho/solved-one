@@ -1,0 +1,16 @@
+{
+  "name": "Ramsey lower bound R(6,8)",
+  "value": "135",
+  "holder": "Fritz Cremer (Codex-directed CPU search)",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "status": "published incumbent",
+  "family": "ramsey-lower",
+  "params": {
+    "s": 6,
+    "t": 8
+  },
+  "source": "https://github.com/fritzcremer/ramsey-lower-bounds/blob/9382a5eb8e6ec634873cea0850b133764e0eecbf/R6_8/n134-gpt-6.1-sol.g6",
+  "data_licence": "CC-BY-4.0 (Cremer)"
+}

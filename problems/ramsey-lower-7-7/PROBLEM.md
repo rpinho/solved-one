@@ -1,0 +1,21 @@
+# Ramsey lower bound R(7,7)
+
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/ramsey-lower-7-7/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate ramsey-lower-7-7 path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
+Find the largest complete graph with a two-colouring of its edges that avoids a blue K_7 and a red K_7. A witness on v vertices gives R(7,7) ≥ v+1.
+
+<!-- current:start -->
+Current best: **205** · Rudolf Mathon. [Source](https://github.com/daniel-munro/leaps-in-bounds/blob/c563a3eaae9e1b26f07db508a6b2f9857cc3872f/certificates/ramsey/ramsey-7-7-lower-205.yml). The incumbent certificate is withheld.
+<!-- current:end -->
+
+Supply JSON with vertices and red_rows_hex, one lowercase hexadecimal integer per row with vertex j in bit j, numbered from zero. For a circulant graph, use red_distances instead, listing its distances from 1 through floor(vertices/2). Blue is the complement.
+
+Leaps in Bounds source attribution: mathon-1987. Witness archived there by daniel-munro. The graph6 edges are blue in this submission format.
+
+[Published source](https://github.com/daniel-munro/leaps-in-bounds/blob/c563a3eaae9e1b26f07db508a6b2f9857cc3872f/certificates/ramsey/ramsey-7-7-lower-205.yml)

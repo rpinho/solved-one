@@ -1,0 +1,21 @@
+{
+  "name": "Ramsey lower bound R(4,7)",
+  "value": "49",
+  "holder": "Geoffrey Exoo",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "status": "published incumbent",
+  "family": "ramsey-lower",
+  "params": {
+    "s": 4,
+    "t": 7
+  },
+  "source": "https://github.com/daniel-munro/leaps-in-bounds/blob/c563a3eaae9e1b26f07db508a6b2f9857cc3872f/certificates/ramsey/ramsey-4-7-lower-49.yml",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "49"
+  }
+}

@@ -1,0 +1,21 @@
+# Ramsey lower bound R(5,10)
+
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/ramsey-lower-5-10/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate ramsey-lower-5-10 path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
+Find the largest complete graph with a two-colouring of its edges that avoids a blue K_5 and a red K_10. A witness on v vertices gives R(5,10) ≥ v+1.
+
+<!-- current:start -->
+Current best: **149** · Geoffrey Exoo and Miloš Tatarević. [Source](https://github.com/daniel-munro/leaps-in-bounds/blob/c563a3eaae9e1b26f07db508a6b2f9857cc3872f/certificates/ramsey/ramsey-5-10-lower-149.yml). The incumbent certificate is withheld.
+<!-- current:end -->
+
+Supply JSON with vertices and red_rows_hex, one lowercase hexadecimal integer per row with vertex j in bit j, numbered from zero. For a circulant graph, use red_distances instead, listing its distances from 1 through floor(vertices/2). Blue is the complement.
+
+Leaps in Bounds source attribution: exoo-tatarevic-2015. Witness archived there by daniel-munro. The graph6 edges are blue in this submission format.
+
+[Published source](https://github.com/daniel-munro/leaps-in-bounds/blob/c563a3eaae9e1b26f07db508a6b2f9857cc3872f/certificates/ramsey/ramsey-5-10-lower-149.yml)

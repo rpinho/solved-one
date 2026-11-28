@@ -138,6 +138,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Two fourth powers and two squares with denominator 25 | No counterexample below 10,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a349942-existence/PROBLEM.md) |
 | Two fourth powers and two squares with denominator nine | No counterexample below 10,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a349943-existence/PROBLEM.md) |
 | Two weighted squares, cube and power of eight | No counterexample below 200,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a280153-existence/PROBLEM.md) |
+| Two-colour Ramsey lower bounds | 31 instances | [Small Ramsey Numbers](https://doi.org/10.37236/21) · [Leaps in Bounds](https://leapsinbounds.org/) | [Family](families/ramsey-lower.md) |
 | van Berkel–Bosma period formula | 15 | van Berkel and Bosma (tabulated value); @rpinho (refutation) | [Problem](problems/van-berkel-bosma-sumfree-5/PROBLEM.md) |
 | van Berkel–Bosma preperiod formula | 15 | @rpinho (small explicit witness) | [Problem](problems/van-berkel-bosma-sumfree-9/PROBLEM.md) |
 | Zhao–Ge antichain shadow | No counterexample through ground-set size 7 | @rpinho (round-2 sweep) | [Problem](problems/zhao-ge-antichain-shadow/PROBLEM.md) |

@@ -1,0 +1,21 @@
+{
+  "name": "Ramsey lower bound R(4,9)",
+  "value": "73",
+  "holder": "Geoffrey Exoo",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "status": "published incumbent",
+  "family": "ramsey-lower",
+  "params": {
+    "s": 4,
+    "t": 9
+  },
+  "source": "https://cs.indstate.edu/ge/RAMSEY/r4.9.72",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "73"
+  }
+}
