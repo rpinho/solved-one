@@ -309,8 +309,12 @@ def run_controls(native, *, math_only=False, slug=None):
                 shutil.copyfile(active, copy)
                 software = (problem / "source.json").is_file()
                 label = "current best against unchanged pin" if software else "baseline"
-                refusal = "No improvement: not strictly better" if software else "No improvement"
+                refusal = "No improvement: same implementation as the current best" if software else "No improvement"
                 primary = [(label, active, 0, True, ""), ("duplicate", copy, 1, False, refusal)]
+                if software:
+                    from cosmetic_controls import cosmetic_cases
+
+                    primary.extend(cosmetic_cases(problem, active, work))
             cases = primary + [
                 (name, problem / "controls" / file, code, baseline, match)
                 for name, file, code, baseline, match in cases
