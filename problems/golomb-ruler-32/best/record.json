@@ -1,0 +1,20 @@
+{
+  "name": "Golomb ruler with 32 marks",
+  "value": "784",
+  "holder": "Tomas Rokicki and Gil Dogon",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "status": "published incumbent",
+  "family": "golomb-ruler",
+  "params": {
+    "N": 32
+  },
+  "source": "https://cube20.org/golomb/rulers-all-00.zip",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "min",
+    "threshold": "784"
+  }
+}

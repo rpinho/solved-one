@@ -1,0 +1,23 @@
+[
+  [
+    "repeated distance",
+    "invalid-1.json",
+    2,
+    false,
+    "Invalid certificate: repeated distance"
+  ],
+  [
+    "missing mark",
+    "invalid-2.json",
+    2,
+    false,
+    "Invalid certificate: wrong number of marks"
+  ],
+  [
+    "synthetic invalid better",
+    "synthetic-invalid-better.json",
+    2,
+    false,
+    "repeated distance"
+  ]
+]
