@@ -36,3 +36,24 @@ def test_reject_non_exact_receipts(malformed):
     record = {"value": "1", "objective": {"sense": "min", "threshold": "1"}}
     with pytest.raises(ValueError):
         compare_bound(record, malformed)
+
+
+@pytest.mark.parametrize(("value", "reason"), [
+    ("area ≥ 1", "different objective"),
+    ("r > 1", "numeric certified bound"),
+    ("r ≥ 1e309", "numeric certified bound"),
+    ("r ≥ 1_000", "numeric certified bound"),
+    ("r ≥ ０", "numeric certified bound"),
+])
+def test_bound_must_describe_the_same_exact_quantity(value, reason):
+    record = {"value": "r ≥ 0", "objective": {"sense": "max", "threshold": "-0"}}
+    with pytest.raises(ValueError, match=reason):
+        compare_bound(record, value)
+
+
+def test_outward_rounding():
+    lower = {"value": "r ≥ 1/2", "objective": {"sense": "max", "threshold": "0.5"}}
+    assert compare_bound(lower, "r ≥ 0.500000000000000000 (rounded down)") == 0
+    upper = {"value": "E ≤ 1/2", "objective": {"sense": "min", "threshold": "0.5"}}
+    with pytest.raises(ValueError, match="rounding down"):
+        compare_bound(upper, "E ≤ 0.49 (rounded down)")

@@ -50,7 +50,7 @@ def record_updates(path, value):
         raise Refused("that submission number has already been used")
 
     withheld = record.get("certificate") == "withheld"
-    if withheld:
+    if withheld or "objective" in record:
         if compare_bound(record, value["value"]) <= 0:
             raise Refused("No improvement: not strictly better")
     if "objective" in record:
