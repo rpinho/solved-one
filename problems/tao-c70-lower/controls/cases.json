@@ -33,5 +33,12 @@
     2,
     false,
     "expected an exact integer, decimal or fraction"
+  ],
+  [
+    "inflate limiting ratio by changing only the numerical claim",
+    "fidelity-degenerate.json",
+    2,
+    false,
+    "Invalid certificate: asymptotic claim does not match the certified limit"
   ]
 ]
