@@ -11,7 +11,7 @@
 Speed up projected .pairs output when a condition discards most rows. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/open2c/pairtools/tree/677b90858a36305d5092a02ed314b319f0a7eb34). Edit only `pairtools/cli/select.py`, `pairtools/lib/select.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/pairtools-select/<github-handle>-<n>.patch`.
 
 <!-- current:start -->
-Current best: **1.474× speedup over the pin** · @rpinho. [Patch](best/rpinho-289.patch)
+Current best: **1.616× speedup over the pin** · @rpinho (recorded on Ubuntu 24.04). [Patch](best/rpinho-289.patch)
 <!-- current:end -->
 
 I submitted the current patch in [open2c/pairtools #289](https://github.com/open2c/pairtools/pull/289). The [patch source](https://github.com/open2c/pairtools/commit/e965b9f505a40457c319c639961e143663ac47b3) was first proposed on 2026-11-26. Credit to the pairtools contributors who wrote and maintained the pinned implementation. The source patch retains the upstream [license](LICENSE).
@@ -19,3 +19,7 @@ I submitted the current patch in [open2c/pairtools #289](https://github.com/open
 The benchmark selects long-range uniquely mapped pairs from 240,000 synthetic records and removes two optional trailing columns. See [the workload](benchmark.py).
 
 CI warms up each version once and takes the median of five timings. The full ordered result file, including the projected header, must match the pin byte for byte. CI also runs pinned upstream tests. A submission must improve on the current best speedup by more than 5% in the same run.
+
+## What CI checks
+
+CI measures the stated workload against the pinned implementation and the incumbent on the same runner. Its equivalence checks cover the workload outputs and the named test cases. Behavior on other inputs remains outside this benchmark.
