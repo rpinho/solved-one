@@ -1,6 +1,6 @@
 """Exact verifier for Zhao–Ge antichain shadow."""
 
-BASELINE = '10 sets, 10 shadow sets; the conjecture holds'
+BASELINE = '10 sets, 10 shadow sets; the shadow inequality holds for this family'
 
 
 def graph(n, edges):
@@ -71,7 +71,7 @@ def evaluate(data):
     summary = f"{len(members)} sets, {len(shadow)} shadow sets"
     if len(members) > len(shadow) or observed != designated:
         return True, f"Counterexample for d = {d}: {summary}"
-    return False, f"{summary}; the conjecture holds"
+    return False, f"{summary}; the shadow inequality holds for this family"
 
 
 import argparse
