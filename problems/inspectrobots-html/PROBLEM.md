@@ -11,7 +11,7 @@
 Speed up `render_html` for a completed evaluation with stored camera frames. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/robocurve/inspect-robots/tree/772019598e42ccc7921a043dee3a2ea2692020ea). Edit only `src/inspect_robots/_html.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/inspectrobots-html/<github-handle>-<n>.patch`.
 
 <!-- current:start -->
-Current best: **14.167× speedup over the pin** · @rpinho. [Patch](best/rpinho-622.patch)
+Current best: **9.028× speedup over the pin** · @rpinho (recorded on Ubuntu 24.04). [Patch](best/rpinho-622.patch)
 <!-- current:end -->
 
 I submitted the current patch in [robocurve/inspect-robots #622](https://github.com/robocurve/inspect-robots/pull/622). The [patch source](https://github.com/robocurve/inspect-robots/commit/45bf1507aef8ac8a7f0a52cd64b1e94cdca91d09) was first proposed on 2026-11-17. Credit to the inspect-robots contributors who wrote and maintained the pinned implementation. The source patch retains the upstream [license](LICENSE).
@@ -19,3 +19,7 @@ I submitted the current patch in [robocurve/inspect-robots #622](https://github.
 The benchmark builds a synthetic evaluation with 140 transcripts and 14,000 camera frames across two similarly named scenes. The report uses the built-in fallback for systems without an encoder. See [the workload](benchmark.py).
 
 CI warms up each version once and takes the median of five timings. The entire UTF-8 report must match the pin byte for byte. CI also runs pinned upstream tests. A submission must improve on the current best speedup by more than 5% in the same run.
+
+## What CI checks
+
+CI measures the stated workload against the pinned implementation and the incumbent on the same runner. Its equivalence checks cover the workload outputs and the named test cases. Behavior on other inputs remains outside this benchmark.
