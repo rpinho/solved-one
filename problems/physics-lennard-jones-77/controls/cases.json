@@ -1,0 +1,30 @@
+[
+  [
+    "synthetic cluster rotated, translated and permuted",
+    "symmetry.json",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "synthetic cluster on an equivalent finer grid",
+    "precision-tie.json",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "coincident atoms",
+    "coincident.json",
+    2,
+    false,
+    "coincident atoms"
+  ],
+  [
+    "wrong atom count",
+    "wrong-count.json",
+    2,
+    false,
+    "expected 77 positions"
+  ]
+]

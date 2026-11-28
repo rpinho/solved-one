@@ -10,4 +10,7 @@ The source tables hold the original data. We link to certificates without redist
 | --- | --- | --- | --- |
 | N = 38 | E ≤ -173.928426 | S. Gómez and D. Romero, J. Pillardy and L. Piela, J. P. K. Doye, D. J. Wales and R. S. Berry | [Problem](../problems/physics-lennard-jones-38/PROBLEM.md) |
 | N = 75 | E ≤ -397.492330 | J. P. K. Doye, D. J. Wales and R. S. Berry | [Problem](../problems/physics-lennard-jones-75/PROBLEM.md) |
+| N = 76 | E ≤ -402.894865 | J. P. K. Doye, D. J. Wales and R. S. Berry | [Problem](../problems/physics-lennard-jones-76/PROBLEM.md) |
+| N = 77 | E ≤ -409.083516 | J. P. K. Doye, D. J. Wales and R. S. Berry | [Problem](../problems/physics-lennard-jones-77/PROBLEM.md) |
 | N = 98 | E ≤ -543.665360 | R. H. Leary and J. P. K. Doye | [Problem](../problems/physics-lennard-jones-98/PROBLEM.md) |
+| N = 102 | E ≤ -569.363651 | J. P. K. Doye and D. J. Wales | [Problem](../problems/physics-lennard-jones-102/PROBLEM.md) |

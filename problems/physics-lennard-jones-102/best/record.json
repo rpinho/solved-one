@@ -1,0 +1,19 @@
+{
+  "name": "Lennard-Jones cluster · 102 atoms",
+  "value": "E ≤ -569.363651",
+  "holder": "J. P. K. Doye and D. J. Wales",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "lennard-jones",
+  "params": {
+    "N": 102
+  },
+  "source": "https://www-wales.ch.cam.ac.uk/~wales/CCD/jon/structures/LJ/tables.150.html",
+  "data_licence": "withheld (CCD redistribution licence unconfirmed)",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "min",
+    "threshold": "-569.363651"
+  }
+}
