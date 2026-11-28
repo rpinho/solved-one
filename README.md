@@ -54,6 +54,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Golomb rulers | 60 instances | [Rokicki and Dogon](https://cube20.org/golomb/) | [Family](families/golomb-ruler.md) |
 | Grid subsets avoiding axis-parallel squares | 19 instances | [The On-Line Encyclopedia of Integer Sequences, A227133](https://oeis.org/A227133). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). | [Family](families/oeis-a227133.md) |
 | Harmonic energy · 48 points in dimension 17 | E ≤ 9.2213500385990608942023588862 | Benjamin Meadows | [Problem](problems/physics-harmonic-48-d17/PROBLEM.md) |
+| Hydrophobic–polar protein folding on the square lattice | 2 instances | [Lesh, Mitzenmacher and Whitesides](https://www.merl.com/publications/docs/TR2003-07.pdf) · [Wüst and Landau](https://arxiv.org/abs/1207.3974) | [Family](families/hp-lattice-square.md) |
 | Independent transversals at twice maximum degree | Sharp cyclic construction and no deficit in 1,200 degree-two samples | Buys, Kang and Ozeki (conjecture), Cames van Batenburg et al. (proof for at most three parts) | [Problem](problems/buys-kang-ozeki-independent-transversals/PROBLEM.md) |
 | Lewis–Won rook placements at order 15 | 202352501701 | Joel Brewster Lewis and Robert Won (family); @rpinho (evaluation) | [Problem](problems/lewis-won-rooks-15/PROBLEM.md) |
 | Lewis–Won rook placements at order 16 | 4493953750501 | Joel Brewster Lewis and Robert Won (family); @rpinho (evaluation) | [Problem](problems/lewis-won-rooks-16/PROBLEM.md) |

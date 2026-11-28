@@ -1,0 +1,37 @@
+[
+  [
+    "rotated incumbent",
+    "rotated.json",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "integer formatting tie of incumbent",
+    "integer-format-tie.json",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "repeated lattice site",
+    "repeated-site.json",
+    2,
+    false,
+    "repeated lattice site"
+  ],
+  [
+    "non-unit step",
+    "non-unit-step.json",
+    2,
+    false,
+    "consecutive points must be unit lattice neighbours"
+  ],
+  [
+    "floating point coordinate",
+    "noninteger.json",
+    2,
+    false,
+    "coordinates must be integers"
+  ]
+]

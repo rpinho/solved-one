@@ -1,0 +1,20 @@
+{
+  "name": "HP lattice protein folding · 2D100b",
+  "value": "-50",
+  "holder": "Neal Lesh, Michael Mitzenmacher and Sue Whitesides",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "params": {
+    "D": 2,
+    "N": 100,
+    "benchmark": "2D100b"
+  },
+  "source": "https://github.com/Brsanch/hp-folding/blob/a15bda3a2124a5a9d26ef33f96a9c3dba7961284/submissions/S10.json",
+  "data_licence": "Apache-2.0 benchmark sequence and tie certificate, Bryan Sanchez, https://github.com/Brsanch/hp-folding/blob/a15bda3a2124a5a9d26ef33f96a9c3dba7961284/submissions/S10.json",
+  "objective": {
+    "sense": "min",
+    "threshold": "-50"
+  },
+  "family": "hp-lattice-square"
+}

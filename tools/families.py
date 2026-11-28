@@ -118,6 +118,15 @@ FAMILIES = {
         "The problem pages link to the active block lists. "
         "Attribution for La Jolla certificates accompanies each block list.",
     ),
+    "hp-lattice-square": Family(
+        "Hydrophobic–polar protein folding on the square lattice",
+        "Embed each benchmark HP sequence as a self-avoiding walk on the square lattice. "
+        "Minimize the negative number of nonconsecutive hydrophobic nearest-neighbour contacts.",
+        "[Lesh, Mitzenmacher and Whitesides](https://www.merl.com/publications/docs/TR2003-07.pdf) · "
+        "[Wüst and Landau](https://arxiv.org/abs/1207.3974)",
+        "Ken A. Dill introduced the hydrophobic–polar model.",
+        "The problem pages link to the original figures. An openly licensed tie accompanies 2D100b.",
+    ),
     "golomb-ruler": Family(
         "Golomb rulers",
         "Minimize the span of an integer ruler with N marks and no repeated distances.",

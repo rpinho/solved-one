@@ -1,0 +1,21 @@
+{
+  "name": "HP lattice protein folding · 2D100a",
+  "value": "-48",
+  "holder": "Neal Lesh, Michael Mitzenmacher and Sue Whitesides",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "params": {
+    "D": 2,
+    "N": 100,
+    "benchmark": "2D100a"
+  },
+  "source": "https://www.merl.com/publications/docs/TR2003-07.pdf",
+  "data_licence": "Apache-2.0 benchmark sequence; incumbent withheld, Bryan Sanchez, https://github.com/Brsanch/hp-folding/blob/a15bda3a2124a5a9d26ef33f96a9c3dba7961284/submissions/2D100a.json",
+  "objective": {
+    "sense": "min",
+    "threshold": "-48"
+  },
+  "family": "hp-lattice-square",
+  "certificate": "withheld"
+}
