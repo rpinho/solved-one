@@ -2,7 +2,7 @@
   "name": "Speed up Pyteomics q-values",
   "extension": "patch",
   "active": "rpinho-243.patch",
-  "value": "3.033× speedup over the pin",
+  "value": "2.052× speedup over the pin",
   "holder": "@rpinho",
   "settled": false,
   "improvements": []
