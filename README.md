@@ -69,7 +69,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Rich-neighbour five-colouring | No counterexample through order 20 | @rpinho | [Problem](problems/rich-neighbour/PROBLEM.md) |
 | Rosenfeld square-free words from lists | No deficit through length 7 on a four-symbol alphabet | Matthieu Rosenfeld and Ricardo Pinho (paper and candidate sweep) | [Problem](problems/rosenfeld-squarefree-list-count/PROBLEM.md) |
 | Rossi adjacent permutohedron ranks | No ordinary Hall deficit through order 32 | Giovanni Rossi and Ricardo Pinho (paper and round-2 sweep) | [Problem](problems/rossi-permutohedron-hall/PROBLEM.md) |
-| scikit-bio – alignment column operations | 32.575× speedup over the pin | @rpinho | [Problem](problems/skbio-msa/PROBLEM.md) |
+| scikit-bio – alignment column operations | 26.889× speedup over the pin | @rpinho | [Problem](problems/skbio-msa/PROBLEM.md) |
 | Signed quartic plus cubic, square and positive triangular number | No counterexample below 100,000,001 | Ricardo Pinho (Sun sweep) | [Problem](problems/oeis-a270559-existence/PROBLEM.md) |
 | Speed up cell-eval clustering centroids | 43.318× speedup over the pin | @rpinho | [Problem](problems/celleval-centroids/PROBLEM.md) |
 | Speed up dense Cooler contact windows | 14.190× speedup over the pin | @rpinho | [Problem](problems/cooler-dense/PROBLEM.md) |
