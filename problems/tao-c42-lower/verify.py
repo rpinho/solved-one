@@ -32,18 +32,13 @@ SCALE = 10 ** 24  # exact integer scale; all bounds are int representing n / SCA
 # ---------------------------------------------------------------------------
 # Exact integer outward-rounded primitives (NO floats anywhere in bounds!)
 # ---------------------------------------------------------------------------
-def check_condition(condition, message):
-    if not condition:
-        raise ValueError(message)
-
-
 def floor_div(a: int, b: int) -> int:
-    check_condition(b > 0, 'expected positive divisor')
+    assert b > 0
     return a // b
 
 
 def ceil_div(a: int, b: int) -> int:
-    check_condition(b > 0, 'expected positive divisor')
+    assert b > 0
     return -((-a) // b)
 
 
@@ -92,11 +87,11 @@ def sqrt_hi(a: int) -> int:
 def r_enclosure():
     """Exact outward enclosure of r = 1/sqrt(2) = sqrt(1/2)."""
     half = SCALE // 2
-    check_condition(2 * half == SCALE, 'invalid half-scale')
+    assert 2 * half == SCALE
     r_lo = sqrt_lo(half)
     r_hi = sqrt_hi(half)
     # Self-check exact mathematical inequalities: 2*r_lo^2 <= SCALE^2 <= 2*r_hi^2
-    check_condition(2 * r_lo * r_lo <= SCALE * SCALE <= 2 * r_hi * r_hi, 'radius enclosure does not contain target')
+    assert 2 * r_lo * r_lo <= SCALE * SCALE <= 2 * r_hi * r_hi
     return r_lo, r_hi
 
 

@@ -39,11 +39,6 @@ from pathlib import Path
 import sys
 
 
-def check_condition(condition, message):
-    if not condition:
-        raise ValueError(message)
-
-
 def build_crossword_grid_from_perm(w):
     """Return n x n matrix G where G[r][c] == 1 iff square (r+1, c+1) is black."""
     n = len(w)
@@ -227,8 +222,8 @@ def count_rook_placements_verified(w, check_ryser=False):
     grid = build_crossword_grid_from_perm(w)
     across_words, down_words, biadj = extract_words_and_biadjacency(grid)
     if len(w) >= 2:
-        check_condition(len(across_words) == 2 * len(w) - 2, 'incorrect across-word count')
-        check_condition(len(down_words) == 2 * len(w) - 2, 'incorrect down-word count')
+        assert len(across_words) == 2 * len(w) - 2
+        assert len(down_words) == 2 * len(w) - 2
     c_across = perm_backtrack_exact(biadj)
     c_down = perm_backtrack_exact(transpose_matrix(biadj))
     if c_across != c_down:

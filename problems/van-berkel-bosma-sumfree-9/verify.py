@@ -24,18 +24,13 @@
 PART = 9
 from collections import Counter
 from fractions import Fraction
-def check_condition(condition, message):
-    if not condition:
-        raise ValueError(message)
-
-
 def eval_L(f: int, d: int) -> Fraction:
     """Evaluate Definition 3 (\\LL_f(d), main.tex lines 285-344) in exact arithmetic."""
     if f < 1 or d < 1:
         raise ValueError(f"Invalid parameters f={f}, d={d}")
     q_minus = f // 2
     q_plus = (f + 1) // 2
-    check_condition(q_minus + q_plus == f, 'gap class counts do not sum to the period')
+    assert q_minus + q_plus == f
 
     if d <= f - 1:
         val = f
@@ -43,8 +38,8 @@ def eval_L(f: int, d: int) -> Fraction:
         # Lines 294-295: blocks of length 2f for every k >= 1:
         # block k covers [(2k-1)f, (2k+1)f - 1].
         k = (d + f) // (2 * f)
-        check_condition(k >= 1, 'period index must be positive')
-        check_condition((2 * k - 1) * f <= d <= (2 * k + 1) * f - 1, 'gap outside period interval')
+        assert k >= 1
+        assert (2 * k - 1) * f <= d <= (2 * k + 1) * f - 1
 
         if (2 * k - 1) * f <= d <= (2 * k - 1) * f + q_minus:
             # Clause (2), line 297
@@ -129,7 +124,7 @@ def eval_K_all(f: int, d: int) -> list[Fraction]:
         raise ValueError(f"Invalid parameters f={f}, d={d}")
     r = ((d - 1) % (2 * f)) + 1
     h = (d - r) // (2 * f)
-    check_condition(1 <= r <= 2 * f and h >= 0 and d == r + 2 * f * h, 'gap decomposition does not reconstruct the distance')
+    assert 1 <= r <= 2 * f and h >= 0 and d == r + 2 * f * h
 
     if f >= 5:
         if r == 1:

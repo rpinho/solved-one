@@ -30,18 +30,13 @@ if not __debug__:
 
 ZERO=F(0)
 
-def check_condition(condition, message):
-    if not condition:
-        raise ValueError(message)
-
-
 def dot(a,b): return sum((x*y for x,y in zip(a,b)),ZERO)
 def sub(a,b): return tuple(x-y for x,y in zip(a,b))
 def cross(a,b): return (a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0])
 def det(a,b,c): return dot(cross(a,b),c)
 def parse_cyl(c):
-    check_condition(len(c['vertices'])==3 and all(len(p)==3 for p in c['vertices']), 'expected three 3D prism vertices')
-    check_condition(len(c['axis'])==3, 'expected a three-component axis')
+    assert len(c['vertices'])==3 and all(len(p)==3 for p in c['vertices'])
+    assert len(c['axis'])==3
     return ([tuple(map(F,p)) for p in c['vertices']],tuple(map(F,c['axis'])))
 
 def faces(c):
@@ -52,9 +47,9 @@ def faces(c):
     for i,j,k in [(0,1,2),(2,0,1),(1,2,0)]:
         normal=cross(sub(P[j],P[i]),v); b=dot(normal,P[i])
         sign=dot(normal,P[k])-b
-        check_condition(sign!=0, 'Degenerate triangular prism')
+        assert sign!=0, 'Degenerate triangular prism'
         if sign>0: normal=tuple(-x for x in normal); b=-b
-        scale=sum(map(abs,normal)); check_condition(scale>0, 'zero supporting plane normal')
+        scale=sum(map(abs,normal)); assert scale>0
         rows.append((tuple(x/scale for x in normal),b/scale))
     return rows
 
@@ -69,30 +64,30 @@ def same_cylinder(c,d):
     return set(p)==set(q) and cross(v,w)==(0,0,0)
 
 def check_geometry(data):
-    check_condition(data['format']=='angular-triangles-v1', 'unknown angular triangle format')
+    assert data['format']=='angular-triangles-v1'
     L=list(map(parse_cyl,data['lower'])); U=list(map(parse_cyl,data['upper']))
-    n=len(L); check_condition(len(U)==n and n>0, 'upper and lower wedges must have equal positive counts')
+    n=len(L); assert len(U)==n and n>0
     for family,cs in [('lower',L),('upper',U)]:
         previous=None
         for j,(P,v) in enumerate(cs):
             if family=='lower':
-                check_condition(P[0]==(0,0,0) and v[0]==1, 'lower wedge origin or axis normalization')
-                check_condition(all(p[0]==0 for p in P) and P[1][2]>0 and P[2][2]>0, 'lower wedge vertices outside support plane')
+                assert P[0]==(0,0,0) and v[0]==1
+                assert all(p[0]==0 for p in P) and P[1][2]>0 and P[2][2]>0
                 qs=[p[1]/p[2] for p in P[1:]]
                 shifts=[v[1]-q*v[2] for q in qs]
             else:
-                check_condition(P[0]==(0,0,1) and v[1]==1, 'upper wedge origin or axis normalization')
-                check_condition(all(p[1]==0 for p in P) and P[1][2]<1 and P[2][2]<1, 'upper wedge vertices outside support plane')
+                assert P[0]==(0,0,1) and v[1]==1
+                assert all(p[1]==0 for p in P) and P[1][2]<1 and P[2][2]<1
                 qs=[p[0]/(1-p[2]) for p in P[1:]]
                 shifts=[v[0]+q*v[2] for q in qs]
-            check_condition(-1<=qs[0]<qs[1]<=1, 'angular wedge interval out of order')
-            if j==0: check_condition(qs[0]==-1 and shifts[0]==0, 'first angular wedge has the wrong boundary')
-            else: check_condition(previous==(qs[0],shifts[0]), 'Angular supporting planes do not match')
+            assert -1<=qs[0]<qs[1]<=1
+            if j==0: assert qs[0]==-1 and shifts[0]==0
+            else: assert previous==(qs[0],shifts[0]), 'Angular supporting planes do not match'
             previous=(qs[1],shifts[1])
-        check_condition(previous==(1,0), 'last angular wedge has the wrong boundary')
+        assert previous==(1,0)
     for j in range(n):
-        check_condition(same_cylinder(rotation(L[j]),U[n-1-j]), 'Rotation symmetry fails')
-        check_condition(same_cylinder(rotation(U[j]),L[j]), 'Rotation symmetry fails')
+        assert same_cylinder(rotation(L[j]),U[n-1-j]), 'Rotation symmetry fails'
+        assert same_cylinder(rotation(U[j]),L[j]), 'Rotation symmetry fails'
     return L,U
 
 """Exact duals for the tetrahedron cover, using determinants of integer rows."""
