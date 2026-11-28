@@ -80,3 +80,10 @@ def test_main_like_branch_receives_its_own_status():
     ci.publish(api, receipt, 17, "main", BASE, RUN_URL)
     assert [(kind, body["state"]) for kind, body in api.writes] == [("status", "failure")]
     assert api.calls[-1] == ("POST", f"repos/{REPO}/statuses/{HEAD}")
+
+
+@pytest.mark.parametrize("slug", ["pybedtools-bam-count", "skbio-msa"])
+def test_software_records_paused(slug):
+    path = PATH.replace("erdos-142", slug).replace(".json", ".patch")
+    with pytest.raises(ci.Refused, match="software records are paused"):
+        ci.submission_problem(path, "contributor", BASE)
