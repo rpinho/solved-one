@@ -147,7 +147,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Tao C78a – Conway’s thrackle constant | C78a ≥ 1 | Classical odd-cycle construction | [Problem](problems/c78a-thrackle/PROBLEM.md) |
 | Tao C89b, Ramsey multiplicity of K5 | 62996970773869175491/38208246329257435856896 | @cybergenesis621 (candidate) | [Problem](problems/tao-c89b-upper/PROBLEM.md) |
 | Tetrahedron directionwise cylinder covering | 22336112365621112513451/50000000000000000000000 | @rpinho (candidate) | [Problem](problems/tetrahedron-cylinder-cover-directionwise/PROBLEM.md) |
-| Thomson problem | 3 instances | [Cambridge Cluster Database](https://www-wales.ch.cam.ac.uk/~wales/CCD/Thomson/site/s_1/) · [Wayne Deeter's table](https://deetour.net/oppp/thomson/) | [Family](families/thomson.md) |
+| Thomson problem | 6 instances | [Cambridge Cluster Database](https://www-wales.ch.cam.ac.uk/~wales/CCD/Thomson/site/s_1/) · [Wayne Deeter's table](https://deetour.net/oppp/thomson/) | [Family](families/thomson.md) |
 | Toroidal queen domination | 60 instances | [The On-Line Encyclopedia of Integer Sequences, A279402](https://oeis.org/A279402). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). | [Family](families/oeis-a279402.md) |
 | Triangular product, positive square and triangular number | No counterexample below 1,000,000,001 | @physbuzz (Open Math Agents PR #8955) | [Problem](problems/oeis-a270706-existence/PROBLEM.md) |
 | Two-colour Ramsey lower bounds | 31 instances | [Small Ramsey Numbers](https://doi.org/10.37236/21) · [Leaps in Bounds](https://leapsinbounds.org/) | [Family](families/ramsey-lower.md) |

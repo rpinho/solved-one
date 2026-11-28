@@ -1,0 +1,19 @@
+{
+  "name": "Electrostatics · Thomson problem with 572 charges",
+  "value": "E ≤ 156036.2385635",
+  "holder": "Paolo Amore and David J. Wales (Cambridge Cluster Database)",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "thomson",
+  "params": {
+    "N": 572
+  },
+  "source": "https://www-wales.ch.cam.ac.uk/~wales/CCD/Thomson/site/s_1/",
+  "data_licence": "withheld (CCD redistribution licence unconfirmed)",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "min",
+    "threshold": "156036.2385635"
+  }
+}

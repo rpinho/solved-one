@@ -1,0 +1,38 @@
+# Electrostatics · Thomson problem with 572 charges
+
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/physics-thomson-572/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate physics-thomson-572 path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
+Place 572 unit point charges on the unit sphere in three-dimensional
+Euclidean space. Minimize the total Coulomb energy `E = Σᵢ<ⱼ 1 / ‖uᵢ − uⱼ‖`,
+where `uᵢ` and `uⱼ` are unit vectors and the distance is the straight-line
+chord. Count every unordered pair once. The sphere radius and the Coulomb
+energy prefactor are both 1.
+
+<!-- current:start -->
+Current best: **E ≤ 156036.2385635** · Paolo Amore and David J. Wales (Cambridge Cluster Database). [Source](https://www-wales.ch.cam.ac.uk/~wales/CCD/Thomson/site/s_1/). The incumbent certificate is withheld.
+<!-- current:end -->
+
+## Sources and credit
+
+Paolo Amore and David J. Wales developed the search method and maintain
+the [Cambridge Cluster Database Riesz s = 1 table](https://www-wales.ch.cam.ac.uk/~wales/CCD/Thomson/site/s_1/). Its N = 572 row
+lists **156036.2385635**. The
+[raw directions](https://www-wales.ch.cam.ac.uk/~wales/CCD/Thomson/site/s_1/dat/points_572_1.dat) reproduce that value to nearest
+rounding. Rounding the certified upper energy bound upward gives **156036.2385635**.
+The coordinate redistribution licence is unconfirmed.
+[Amore and Wales (2026)](https://doi.org/10.1063/5.0355867) ·
+[Shao et al., Eq. (1)](https://arxiv.org/html/2611.17776v1#S3.E1).
+
+## Submission
+
+Submit a JSON object with `directions`, an array of 572 triples of integers
+with absolute values below 10^50. Each nonzero vector specifies a point by
+positive radial normalization. The checker encloses the total Coulomb energy
+with integer arithmetic and rounds the upper bound upward to seven decimal
+places. A submission must give a strictly smaller certified value.
