@@ -2,7 +2,7 @@
   "name": "Speed up dense Cooler contact windows",
   "extension": "patch",
   "active": "rpinho-547.patch",
-  "value": "16.790× speedup over the pin",
+  "value": "14.190× speedup over the pin",
   "holder": "@rpinho",
   "settled": false,
   "improvements": []
