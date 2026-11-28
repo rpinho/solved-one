@@ -19,3 +19,7 @@ The OpenAI problem 100 papers established the two normalizations and showed how 
 Submit the angular family and `dual_codes` as in the attached certificate. The checker verifies every angular-pair coverage dual and sums the directionwise normalized terms. In the right-angle tetrahedron coordinates of the packet each term is a ratio of a determinant and a sum of two maxima. The exact score is rounded upwards term by term to 24 decimal places.
 
 [OpenAI problem 100](https://github.com/openai/math/blob/3344da59991ed94f9ba711217b29c1d760badfa6/lean/docs/100.md) · [Prior explicit cover and directionwise formula](https://github.com/rpinho/math-certificates/tree/3539b91d83113480f49a4c4705ae0ce43395677d/tetrahedron-cover)
+
+## What CI checks
+
+CI checks the exact angular-pair dual inequalities and computes the sum with a separate projection denominator for each axis. The geometric reduction from tetrahedron coverage and its directionwise area formula are given in the linked proof.

@@ -12,5 +12,12 @@
     2,
     false,
     "lower wedge origin or axis normalization"
+  ],
+  [
+    "empty cylinder cover",
+    "fidelity-degenerate.json",
+    2,
+    false,
+    "invalid wedge count"
   ]
 ]
