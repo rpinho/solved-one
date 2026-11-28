@@ -47,3 +47,18 @@ def test_expired_deadline_cannot_return_a_value(tmp_path, monkeypatch):
     monkeypatch.setattr(ci, "bounded_output", lambda p, t: bounded_output(p, 0))
     with pytest.raises(ci.Refused, match="verifier stopped before finishing"):
         run_fixture(tmp_path, 'print(\'{"value":"ordinary receipt"}\')')
+
+
+FAMILIES = json.loads((Path(__file__).parent / "fixtures/equivalent-witnesses.json").read_text())
+
+
+@pytest.mark.parametrize("case", FAMILIES, ids=lambda case: case["problem"])
+def test_family_cannot_pass_after_deadline(case, monkeypatch):
+    from process_output import bounded_output
+    problem = ci.ROOT / "problems" / case["problem"]
+    record = json.loads((problem / "best/record.json").read_text())
+    witness = (problem / "best" / record["active"] if record["active"] else
+               problem / "controls/synthetic-worse.json")
+    monkeypatch.setattr(ci, "bounded_output", lambda p, t: bounded_output(p, 0))
+    with pytest.raises(ci.Refused, match="verifier stopped before finishing"):
+        ci.check_file(problem, witness, baseline=True, record=record)
