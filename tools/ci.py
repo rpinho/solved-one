@@ -10,8 +10,6 @@ import subprocess
 import sys
 import tempfile
 
-from patch_check import positive_patch
-
 ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / ".open-problems-work"
 COMMIT = re.compile(r"[0-9a-f]{40}")
@@ -188,19 +186,13 @@ def run_controls(native):
             active = problem / "best" / record["active"]
             copy = work / active.name
             shutil.copyfile(active, copy)
-            baselines = [("baseline", active, 0, True, "")]
-            cases = baselines + [("duplicate", copy, 1, False, "No improvement")] + [
+            software = (problem / "source.json").is_file()
+            label = "current best against unchanged pin" if software else "baseline"
+            refusal = "No improvement: not strictly better" if software else "No improvement"
+            cases = [(label, active, 0, True, ""), ("duplicate", copy, 1, False, refusal)] + [
                 (name, problem / "controls" / file, code, baseline, match)
                 for name, file, code, baseline, match in cases
             ]
-            if (problem / "source.json").is_file() and not active.stat().st_size:
-                public = work / "public-control.patch"
-                try:
-                    positive_patch(problem, json.loads((problem / "source.json").read_text()), public)
-                    cases.append(("public positive", public, 0, False, "Passing patch"))
-                except Exception as exc:
-                    failures.append(f"{problem.name}/public positive")
-                    print(f"FAIL {problem.name} / public positive · {exc}", flush=True)
             for name, file, expected, baseline, contains in cases:
                 try:
                     validate_file(file)

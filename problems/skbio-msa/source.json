@@ -1,0 +1,11 @@
+{
+  "pin": "e7b1916baacc68dfa6de69a3a0602be588da9ab4",
+  "upstream": "scikit-bio/scikit-bio",
+  "paths": [
+    "skbio/alignment/_tabular_msa.py"
+  ],
+  "public_best": {
+    "commit": "7b2b2dd7c0de35788e1151b638edcf2c7134f0c0",
+    "url": "https://github.com/scikit-bio/scikit-bio/pull/2676"
+  }
+}

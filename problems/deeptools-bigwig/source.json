@@ -1,0 +1,11 @@
+{
+  "pin": "c678938e18dfaa801484a78b8328da7e6a4b3006",
+  "upstream": "deeptools/deepTools",
+  "paths": [
+    "pydeeptools/deeptools/writeBedGraph_bam_and_bw.py"
+  ],
+  "public_best": {
+    "commit": "c9b2646bf82f3119774a7e1d5073194e8b565a50",
+    "url": "https://github.com/deeptools/deepTools/pull/1507"
+  }
+}

@@ -1,8 +1,0 @@
-{
-  "name": "healpy – downgrade masked sky maps",
-  "value": "Open at pinned commit",
-  "holder": "healpy maintainers",
-  "extension": "patch",
-  "active": "certificate.patch",
-  "improvements": []
-}

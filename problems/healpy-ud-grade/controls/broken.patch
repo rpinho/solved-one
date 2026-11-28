@@ -1,6 +1,0 @@
-diff --git a/lib/healpy/pixelfunc.py b/lib/healpy/pixelfunc.py
---- a/lib/healpy/pixelfunc.py
-+++ b/lib/healpy/pixelfunc.py
-@@ -1 +1 @@
--absent source line
-+replacement

@@ -1,0 +1,8 @@
+--- a/README.md
++++ b/README.md
+@@ -59,3 +59,5 @@
+ MDTraj is actively maintained by community members and representatives from Folding@Home, The Molecular Sciences Software Institute, and Open Force Field Initiative. We welcome new users and contributors!
+ 
+ If you are interested in contributing, please check out the [repository issue tracker](https://github.com/mdtraj/mdtraj/issues). For feature ideas or general questions, please post in the [repository discussions](https://github.com/mdtraj/mdtraj/discussions).
++
++Out-of-scope control.

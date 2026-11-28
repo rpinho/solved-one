@@ -1,6 +1,0 @@
-diff --git a/src/dnaio/chunks.py b/src/dnaio/chunks.py
---- a/src/dnaio/chunks.py
-+++ b/src/dnaio/chunks.py
-@@ -1 +1 @@
--absent source line
-+replacement

@@ -1,8 +1,0 @@
-{
-  "name": "cyvcf2 – missing genotype likelihoods",
-  "value": "Open at pinned commit",
-  "holder": "cyvcf2 maintainers",
-  "extension": "patch",
-  "active": "certificate.patch",
-  "improvements": []
-}

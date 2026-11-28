@@ -1,0 +1,11 @@
+{
+  "pin": "432af8f5d89d6cfb4c98226e947f364f7e51ff42",
+  "upstream": "mdtraj/mdtraj",
+  "paths": [
+    "mdtraj/geometry/contact.py"
+  ],
+  "public_best": {
+    "commit": "cc26e04615294a5d4cec722c0b3ade4ce5266def",
+    "url": "https://github.com/mdtraj/mdtraj/pull/2241"
+  }
+}

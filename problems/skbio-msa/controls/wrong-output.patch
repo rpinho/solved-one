@@ -1,0 +1,11 @@
+--- a/skbio/alignment/_tabular_msa.py
++++ b/skbio/alignment/_tabular_msa.py
+@@ -1354,7 +1354,7 @@
+ 
+         """
+         indices = range(self.shape.position)
+-        if reverse:
++        if not reverse:
+             indices = reversed(indices)
+ 
+         return (

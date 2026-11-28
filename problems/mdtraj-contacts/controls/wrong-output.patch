@@ -1,0 +1,11 @@
+--- a/mdtraj/geometry/contact.py
++++ b/mdtraj/geometry/contact.py
+@@ -279,7 +279,7 @@
+     else:
+         raise ValueError("This is not supposed to happen!")
+ 
+-    return distances, residue_pairs
++    return distances + 1, residue_pairs
+ 
+ 
+ def squareform(distances, residue_pairs):

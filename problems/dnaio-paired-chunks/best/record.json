@@ -1,8 +1,0 @@
-{
-  "name": "dNAIO – paired-read chunk boundaries",
-  "value": "Open at pinned commit",
-  "holder": "dNAIO maintainers",
-  "extension": "patch",
-  "active": "certificate.patch",
-  "improvements": []
-}

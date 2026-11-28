@@ -1,0 +1,8 @@
+--- a/README.md
++++ b/README.md
+@@ -82,3 +82,5 @@
+ ------------------------------------
+ 
+ [Documentation](https://deeptools.readthedocs.io/en/latest/index.html) | [FAQ](https://deeptools.readthedocs.io/en/latest/content/help_faq.html)
++
++Out-of-scope control.

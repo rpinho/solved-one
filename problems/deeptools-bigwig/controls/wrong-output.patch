@@ -1,0 +1,11 @@
+--- a/pydeeptools/deeptools/writeBedGraph_bam_and_bw.py
++++ b/pydeeptools/deeptools/writeBedGraph_bam_and_bw.py
+@@ -32,7 +32,7 @@
+         cov = np.array(
+             [np.mean(coverage[x:x + tileSize])
+              for x in range(0, len(coverage), tileSize)])
+-    return cov
++    return cov + 1
+ 
+ 
+ def writeBedGraph_wrapper(args):
