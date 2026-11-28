@@ -54,3 +54,29 @@ def test_other_board_checked_under_destination_rules(source, target, reason):
     content = (origin / "best/certificate.json").read_bytes()
     with pytest.raises(ci.Refused, match=re.escape(reason)):
         ci.check_submission(problem, path, content)
+
+
+def test_progression_witness_under_covering_problem():
+    content = b'{"k":5,"n":117,"points":[1]}\n'
+    target = PATH.replace("erdos-142", "erdos-7-odd-cover")
+    with pytest.raises(ci.Refused, match="expected exactly these keys: classes"):
+        ci.check_submission(ci.submission_problem(target, "contributor", BASE), target, content)
+
+
+def test_main_like_branch_receives_its_own_status():
+    from copy import deepcopy
+    from test_github_ci import RUN, RUN_URL
+
+    api = GitHubFixture()
+    ref = "main-sored3-control"
+    source_repo = {"id": 17, "full_name": REPO, "owner": {"login": "owner"}}
+    api.pr["head"].update(ref=ref, repo=source_repo)
+    run = dict(RUN, head_branch=ref, head_repository=source_repo)
+    other = deepcopy(api.pr)
+    other["head"].update(ref="main", sha=BASE)
+    api.extra_pulls.append(other)
+    receipt = ci.verify(api, run, 17, "main", BASE)
+    assert receipt["sha"] == HEAD and receipt["value"] is None
+    ci.publish(api, receipt, 17, "main", BASE, RUN_URL)
+    assert [(kind, body["state"]) for kind, body in api.writes] == [("status", "failure")]
+    assert api.calls[-1] == ("POST", f"repos/{REPO}/statuses/{HEAD}")

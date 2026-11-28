@@ -80,7 +80,8 @@ class GitHubFixture(ci.GitHub):
         assert method == "GET"
         if suffix.startswith("pulls?"):
             query = parse_qs(urlsplit(suffix).query)
-            assert query["head"] == ["contributor:witness/first"]
+            owner = self.pr["head"]["repo"]["full_name"].split("/")[0]
+            assert query["head"] == [f"{owner}:{self.pr['head']['ref']}"]
             assert query["base"] == ["main"]
             return deepcopy([self.pr, *self.extra_pulls])
         if suffix == "pulls/7":
