@@ -224,6 +224,8 @@ def publish(api, receipt, repo_id, branch, base, url):
     pr = live_pull(api, head, repo_id, branch, allow_merged=True)
     if receipt["value"] is None:
         if pr["state"] == "open":
+            if pr["base"]["sha"] != base or api.head(branch) != base:
+                raise Refused(NEEDS_UPDATE)
             api.status(head.sha, False, url)
             print(f"{CONTEXT}: failure — {FAIL}", flush=True)
         return

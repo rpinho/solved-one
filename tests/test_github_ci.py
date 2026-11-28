@@ -214,6 +214,13 @@ class ForkCI(unittest.TestCase):
             self.publish(receipt)
         self.assertEqual(self.api.writes, [])
 
+    def test_stale_negative_receipt_cannot_replace_a_current_status(self):
+        receipt = self.verify()
+        self.api.branch_head = LATER
+        with self.assertRaisesRegex(ci.Refused, ci.NEEDS_UPDATE):
+            self.publish(receipt)
+        self.assertEqual(self.api.writes, [])
+
     def test_draft_is_not_merged(self):
         receipt = self.accepted_receipt()
         self.api.pr["draft"] = True
