@@ -3,7 +3,7 @@
 
 import argparse
 
-from readme_table import ROOT, records
+from problem_records import ROOT, records
 
 START = "<!-- how-to-submit:start -->"
 END = "<!-- how-to-submit:end -->"

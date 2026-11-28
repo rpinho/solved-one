@@ -4,5 +4,9 @@
   "holder": "Vidit Patankar",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "family": "equal-circles-circle",
+  "params": {
+    "N": 1044
+  }
 }

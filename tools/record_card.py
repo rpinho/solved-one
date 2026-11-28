@@ -7,7 +7,7 @@ import sys
 from textwrap import wrap
 from xml.sax.saxutils import escape
 
-from readme_table import holder_text, records
+from problem_records import holder_text, records
 
 BEAT_IT = "Beat it: github.com/rpinho/solved-one"
 

@@ -4,5 +4,10 @@
   "holder": "Benjamin Meadows",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "family": "spherical-code",
+  "params": {
+    "D": 14,
+    "N": 88
+  }
 }

@@ -4,5 +4,9 @@
   "holder": "Moki & Julio",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "family": "hard-spheres-cube",
+  "params": {
+    "N": 96
+  }
 }

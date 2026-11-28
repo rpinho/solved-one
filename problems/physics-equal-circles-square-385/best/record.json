@@ -4,5 +4,9 @@
   "holder": "Moki & Julio",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "family": "equal-circles-square",
+  "params": {
+    "N": 385
+  }
 }

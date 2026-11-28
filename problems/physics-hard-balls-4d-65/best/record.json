@@ -4,5 +4,9 @@
   "holder": "Benjamin Meadows",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "family": "hard-balls-4d",
+  "params": {
+    "N": 65
+  }
 }

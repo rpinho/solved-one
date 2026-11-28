@@ -1,0 +1,2 @@
+# Source archive hashes cover the exact upstream bytes.
+problems/*/best/source-coordinates.txt -text whitespace=cr-at-eol

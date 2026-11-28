@@ -6,7 +6,9 @@ from pathlib import Path
 import sys
 
 from ci import ROOT, Refused, accepted, check_file, git, problem_info, validate_file
-from readme_table import holder_text, records, table
+from families import group_records, page_path, render_page
+from problem_records import holder_text, records
+from readme_table import table
 
 
 def markdown_table(rows, header):
@@ -63,11 +65,15 @@ def record_updates(path, value):
     active = f"Current best: **{record['value']}** · {holder_text(record)}. [Certificate](best/{file.name})"
     new_statement = replace_block(statement.read_text(), "current", active)
 
-    return dest, {
+    updates = {
         problem / "best" / "record.json": json.dumps(record, ensure_ascii=False, indent=2) + "\n",
         readme: new_readme,
         statement: new_statement,
     }
+    if "family" in record:
+        family = record["family"]
+        updates[page_path(family)] = render_page(family, group_records(index)[family])
+    return dest, updates
 
 
 def promote(path):
@@ -95,8 +101,13 @@ def main():
     try:
         if args.check_tables:
             original = (ROOT / "README.md").read_text()
-            if render_tables(original, records()) != original:
+            index = records()
+            if render_tables(original, index) != original:
                 raise Refused("README tables differ from the problem records")
+            for family, instances in group_records(index).items():
+                page = page_path(family)
+                if not page.is_file() or page.read_text(encoding="utf-8") != render_page(family, instances):
+                    raise Refused(f"family page differs from the problem records: {family}")
         elif args.submission:
             promote(args.submission)
         else:

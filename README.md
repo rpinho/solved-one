@@ -7,7 +7,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 ## Problems
 
 <!-- problems:start -->
-| Problem | Current best | Holder | Link |
+| Problem or family | Current best or instances | Holder or source | Link |
 | --- | --- | --- | --- |
 | Alsinai–Ahmed Hamiltonian detour bound | No counterexample through order 10 | @rpinho (round-2 sweep) | [Problem](problems/alsinai-ahmed-hamiltonian-detour/PROBLEM.md) |
 | Banerjee–Smoot Conjecture 6.1, part 1 | 3000360 | @AmirMakir | [Problem](problems/banerjee-smoot-conj61-part-1/PROBLEM.md) |
@@ -15,18 +15,10 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Cube, pronic and signed octagonal term | No counterexample below 100,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a270469-existence/PROBLEM.md) |
 | deepTools – BigWig rebinning | 3.137× speedup over the pin | @rpinho | [Problem](problems/deeptools-bigwig/PROBLEM.md) |
 | Electrostatics · Thomson problem with 436 charges | E ≤ 90020.6812680730118265144605028870 | Benjamin Meadows | [Problem](problems/physics-thomson-436/PROBLEM.md) |
-| Equal 4-balls · 59 in a four-dimensional ball of radius 1 | r ≥ 0.271059824232099489 | Moki & Julio | [Problem](problems/physics-hard-balls-4d-59/PROBLEM.md) |
-| Equal 4-balls · 64 in a four-dimensional ball of radius 1 | r ≥ 0.266802958303981625 | Moki & Julio | [Problem](problems/physics-hard-balls-4d-64/PROBLEM.md) |
-| Equal 4-balls · 73 in a four-dimensional ball of radius 1 | r ≥ 0.259382997415114656 | Benjamin Meadows | [Problem](problems/physics-hard-balls-4d-73/PROBLEM.md) |
-| Equal circles · 385 in a square of side length 1 | r ≥ 0.026652254542037901 | Moki & Julio | [Problem](problems/physics-equal-circles-square-385/PROBLEM.md) |
-| Equal circles · 485 in a square of side length 1 | r ≥ 0.023922879627533660 | Moki & Julio | [Problem](problems/physics-equal-circles-square-485/PROBLEM.md) |
-| Equal circles · 516 in a square of side length 1 | r ≥ 0.023112888394749787 | Vidit Patankar | [Problem](problems/physics-equal-circles-square-516/PROBLEM.md) |
-| Equal circles · 816 in a circular disk of radius 1 | r ≥ 0.032585911353945390 | Vidit Patankar | [Problem](problems/physics-equal-circles-circle-816/PROBLEM.md) |
-| Equal circles · 919 in a circular disk of radius 1 | r ≥ 0.030748135473570681 | Vidit Patankar | [Problem](problems/physics-equal-circles-circle-919/PROBLEM.md) |
-| Equal circles · 1044 in a circular disk of radius 1 | r ≥ 0.028874463881898816 | Vidit Patankar | [Problem](problems/physics-equal-circles-circle-1044/PROBLEM.md) |
-| Equal spheres · 96 in a cube of side length 1 | r ≥ 0.111656828018485183 | Moki & Julio | [Problem](problems/physics-hard-spheres-cube-96/PROBLEM.md) |
-| Equal spheres · 114 in a cube of side length 1 | r ≥ 0.105640497658590626 | Moki & Julio | [Problem](problems/physics-hard-spheres-cube-114/PROBLEM.md) |
-| Equal spheres · 134 in a cube of side length 1 | r ≥ 0.100317013179241763 | Moki & Julio | [Problem](problems/physics-hard-spheres-cube-134/PROBLEM.md) |
+| Equal balls in a four-dimensional ball | 4 instances | [Packomania](https://www.packomania.com/hsp4/) | [Family](families/hard-balls-4d.md) |
+| Equal circles in a disk | 3 instances | [Packomania](https://www.packomania.com/cci/) | [Family](families/equal-circles-circle.md) |
+| Equal circles in a square | 3 instances | [Packomania](https://www.packomania.com/csq/) | [Family](families/equal-circles-square.md) |
+| Equal spheres in a cube | 4 instances | [Packomania](https://www.packomania.com/scu/) | [Family](families/hard-spheres-cube.md) |
 | Erdős #7, distinct odd covering systems | No odd distinct covering system known | Open (Erdős and Selfridge) | [Problem](problems/erdos-7-odd-cover/PROBLEM.md) |
 | Erdős #36, minimum overlap upper bound | 477745309083403621075297261602751/1254400000000000000000000000000000 | J. P. Samar (candidate) | [Problem](problems/erdos-36-upper/PROBLEM.md) |
 | Erdős #112, k(3,6) lower bound | 73 | Daniel Kirtchakov (candidate) | [Problem](problems/erdos-112-k3-6/PROBLEM.md) |
@@ -43,8 +35,6 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Fourfold quartic, squares and a power of four | No counterexample below 10,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a350012-existence/PROBLEM.md) |
 | Fourth power, cube, square and positive power of two | No counterexample below 2,000,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a280356-existence/PROBLEM.md) |
 | Gaber restricted perfect numbers | No restricted perfect number through 1,000,000 in the candidate probe | Ahmed Gaber and @rpinho (paper and candidate sweep) | [Problem](problems/gaber-restricted-perfect-numbers/PROBLEM.md) |
-| Hard 4-balls · 65 in a unit 4-ball | r ≥ 0.265313011311256702855906 | Benjamin Meadows | [Problem](problems/physics-hard-balls-4d-65/PROBLEM.md) |
-| Hard spheres · 135 in a unit cube | r ≥ 0.100073715194405154397768 | Benjamin Meadows | [Problem](problems/physics-hard-spheres-cube-135/PROBLEM.md) |
 | Harmonic energy · 48 points in dimension 17 | E ≤ 9.2213500385990608942023588862 | Benjamin Meadows | [Problem](problems/physics-harmonic-48-d17/PROBLEM.md) |
 | Independent transversals at twice maximum degree | Sharp cyclic construction and no deficit in 1,200 degree-two samples | Buys, Kang and Ozeki (conjecture), Cames van Batenburg et al. (proof for at most three parts) | [Problem](problems/buys-kang-ozeki-independent-transversals/PROBLEM.md) |
 | Lewis–Won rook placements at order 15 | 202352501701 | Joel Brewster Lewis and Robert Won (family); @rpinho (evaluation) | [Problem](problems/lewis-won-rooks-15/PROBLEM.md) |
@@ -99,9 +89,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Speed up spglib Hall setting searches | 12.138× speedup over the pin | @rpinho | [Problem](problems/spglib-hall/PROBLEM.md) |
 | Speed up stored Cooler pixel queries | 23.118× speedup over the pin | @rpinho | [Problem](problems/cooler-pixels/PROBLEM.md) |
 | Speed up warm PaperQA retrieval | 105.356× speedup over the pin | @rpinho | [Problem](problems/paperqa-retrieval/PROBLEM.md) |
-| Spherical code · 67 points on the unit sphere in R^6 | max cosine ≤ 0.499961868008 | Benjamin Meadows | [Problem](problems/physics-spherical-code-d6-n67/PROBLEM.md) |
-| Spherical code · 76 points on the unit sphere in R^9 | max cosine ≤ 0.329061910361 | Benjamin Meadows | [Problem](problems/physics-spherical-code-d9-n76/PROBLEM.md) |
-| Spherical code · 88 points on the unit sphere in R^14 | max cosine ≤ 0.198559753859 | Benjamin Meadows | [Problem](problems/physics-spherical-code-d14-n88/PROBLEM.md) |
+| Spherical codes | 3 instances | [Cohn's spherical codes](https://spherical-codes.org/) · [Sloane's archive](https://neilsloane.com/packings/) | [Family](families/spherical-code.md) |
 | Square, pronic and cubic term | No counterexample below 100,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a270488-existence/PROBLEM.md) |
 | Supkar–Yaddanapudi chromatic coefficient | 11020 | @rpinho | [Problem](problems/supkar-yaddanapudi-gamma/PROBLEM.md) |
 | Tao C1a – Sidon autocorrelation constant | C1a ≤ 1.5027434868 | Atris Labs | [Problem](problems/c1a-sidon-autocorrelation/PROBLEM.md) |
