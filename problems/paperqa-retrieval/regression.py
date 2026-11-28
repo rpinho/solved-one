@@ -28,3 +28,22 @@ def test_add_clear_and_query():
         assert await store.similarity_search("query", 2, Embedding()) == ([], [])
 
     asyncio.run(check())
+
+
+def test_equal_size_stores_keep_their_own_search_results():
+    async def check():
+        doc = Doc(docname="doc", dockey="doc", citation="A reference")
+        stores = []
+        for vectors in ([[1, 0], [0, 1]], [[0, 1], [1, 0]]):
+            texts = [Text(text=name, name=name, doc=doc, embedding=vector)
+                     for name, vector in zip(("first", "second"), vectors)]
+            store = NumpyVectorStore()
+            await store.add_texts_and_embeddings(texts)
+            stores.append(store)
+
+        for index, expected in [(0, "first"), (1, "second"), (0, "first")]:
+            texts, scores = await stores[index].similarity_search("query", 1, Embedding())
+            assert [text.name for text in texts] == [expected]
+            assert list(scores) == [1.0]
+
+    asyncio.run(check())
