@@ -12,5 +12,12 @@
     2,
     false,
     "growth claim outside reciprocal bound"
+  ],
+  [
+    "collapsed root enclosure",
+    "fidelity-degenerate.json",
+    2,
+    false,
+    "Invalid certificate:"
   ]
 ]

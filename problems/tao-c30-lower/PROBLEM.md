@@ -19,3 +19,7 @@ Bevan, Brignall, Elvey Price and Pantone established 10.27 with the domino and a
 Submit a JSON object with `mean_certificate` and `profile_certificate` fields as in the baseline. The mean certificate encloses the algebraic kernel root and validates the Markov threshold. The profile certificate gives rational frequencies, the saddle bracket and the proposed growth rate. The verifier checks the strict inequalities using dyadic intervals with integer endpoints. The lower bound uses the packet's reduction, conditional on the published BBEP results and the retained portions of Norton v3.
 
 [Table](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/30a.md) · [@rpinho candidate #317](https://github.com/teorth/optimizationproblems/pull/317) · [Derivation and source checker](https://github.com/rpinho/math-certificates/tree/3539b91d83113480f49a4c4705ae0ce43395677d/c30/round1)
+
+## What CI checks
+
+CI checks the numerical hypotheses for the root enclosure, the leaf-count profile and the exponent in the cited two-leaf argument. The implication for permutations avoiding 1324 rests on the combinatorial argument in the linked derivation.
