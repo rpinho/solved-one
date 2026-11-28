@@ -1,0 +1,16 @@
+[
+  [
+    "one sample leaves observational ambiguity",
+    "ambiguous.json",
+    2,
+    false,
+    "the selection admits an alternative tree"
+  ],
+  [
+    "reference submitted as a dual obstruction",
+    "dual-reference.json",
+    2,
+    false,
+    "invalid dual tree"
+  ]
+]

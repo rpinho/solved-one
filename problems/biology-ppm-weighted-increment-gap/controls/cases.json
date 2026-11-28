@@ -1,0 +1,16 @@
+[
+  [
+    "weight below minimum with legal total",
+    "underweight.json",
+    2,
+    false,
+    "weight below 1/20"
+  ],
+  [
+    "positive weights with wrong total",
+    "bad-total.json",
+    2,
+    false,
+    "weights must sum to one"
+  ]
+]

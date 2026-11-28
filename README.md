@@ -12,6 +12,7 @@ This repo has open problems in math and in software: math bounds and conjectures
 | Banerjee–Smoot Conjecture 6.1, part 1 | 3000360 | AmirMakir | [Problem](problems/banerjee-smoot-conj61-part-1/PROBLEM.md) |
 | Banerjee–Smoot Conjecture 6.1, part 2 | 3000400 | AmirMakir | [Problem](problems/banerjee-smoot-conj61-part-2/PROBLEM.md) |
 | deepTools – BigWig rebinning | 3.436× speedup over the pin | @rpinho | [Problem](problems/deeptools-bigwig/PROBLEM.md) |
+| Electrostatics · Thomson problem with 436 charges | E ≤ 90020.6812680730118265144605028870 | Benjamin Meadows | [Problem](problems/physics-thomson-436/PROBLEM.md) |
 | Erdős #36, minimum overlap upper bound | 477745309083403621075297261602751/1254400000000000000000000000000000 | J. P. Samar (candidate) | [Problem](problems/erdos-36-upper/PROBLEM.md) |
 | Erdős #112, k(3,6) lower bound | 73 | 05oz/certify (candidate) | [Problem](problems/erdos-112-k3-6/PROBLEM.md) |
 | Erdős #112, k(7,3) lower bound | 39 | T. S. Orden | [Problem](problems/erdos-112-k7-3/PROBLEM.md) |
@@ -21,6 +22,9 @@ This repo has open problems in math and in software: math bounds and conjectures
 | Erdős #1183, f(20) upper bound | 12 | Ricardo Pinho (exact upper certificate) | [Problem](problems/erdos-1183-f20/PROBLEM.md) |
 | Erdős #1183, f(22) upper bound | 13 | Ricardo Pinho (exact upper certificate) | [Problem](problems/erdos-1183-f22/PROBLEM.md) |
 | Erdős #1183, f(23) upper bound | 14 | Ricardo Pinho (exact upper certificate) | [Problem](problems/erdos-1183-f23/PROBLEM.md) |
+| Hard 4-balls · 65 in a unit 4-ball | r ≥ 0.265313011311256702855906 | Benjamin Meadows | [Problem](problems/physics-hard-balls-4d-65/PROBLEM.md) |
+| Hard spheres · 135 in a unit cube | r ≥ 0.100073715194405154397768 | Benjamin Meadows | [Problem](problems/physics-hard-spheres-cube-135/PROBLEM.md) |
+| Harmonic energy · 48 points in dimension 17 | E ≤ 9.2213500385990608942023588862 | Benjamin Meadows | [Problem](problems/physics-harmonic-48-d17/PROBLEM.md) |
 | Lewis–Won rook placements at order 15 | 202352501701 | Joel Brewster Lewis and Robert Won (family); Ricardo Pinho (evaluation) | [Problem](problems/lewis-won-rooks-15/PROBLEM.md) |
 | Lewis–Won rook placements at order 16 | 4493953750501 | Joel Brewster Lewis and Robert Won (family); Ricardo Pinho (evaluation) | [Problem](problems/lewis-won-rooks-16/PROBLEM.md) |
 | Lewis–Won rook placements at order 17 | 104476798194769 | Ricardo Pinho (AI-checked construction) | [Problem](problems/lewis-won-rooks-17/PROBLEM.md) |
@@ -34,7 +38,13 @@ This repo has open problems in math and in software: math bounds and conjectures
 | Linear code over GF(5), length 129 and dimension 14 | 80 | Ricardo Pinho (candidate) | [Problem](problems/code-gf5-129-14/PROBLEM.md) |
 | Linear code over GF(5), length 130 and dimension 14 | 81 | Ricardo Pinho (candidate) | [Problem](problems/code-gf5-130-14/PROBLEM.md) |
 | MDTraj – residue contact maps | 7.825× speedup over the pin | @rpinho | [Problem](problems/mdtraj-contacts/PROBLEM.md) |
+| Monomial inflation · first zero of deceleration at n=2 | endpoint interval width ≤ 0.0000002517269303440419553158101252797592 | Ricardo Pinho (AI-assisted) | [Problem](problems/physics-monomial-inflation-endpoint-n2/PROBLEM.md) |
+| Monomial inflation · first zero of deceleration at n=20 | endpoint interval width ≤ 0.0000000000000001704439212915110604506984 | Ricardo Pinho (AI-assisted) | [Problem](problems/physics-monomial-inflation-endpoint-n20/PROBLEM.md) |
 | OEIS A270594(ii), omitted integers | 1 | Ricardo Pinho | [Problem](problems/oeis-a270594-ii-omissions/PROBLEM.md) |
+| Perfect phylogeny · frequency error defeating the increment-energy filter | maximum frequency change ≤ 316719/8000000 | Ricardo Pinho (AI-assisted staging) | [Problem](problems/biology-ppm-increment-energy-frequency-error/PROBLEM.md) |
+| Perfect phylogeny · frequency error defeating the total-variation filter | maximum frequency change ≤ 3/128 | Ricardo Pinho (AI-assisted staging) | [Problem](problems/biology-ppm-total-variation-frequency-error/PROBLEM.md) |
+| Perfect phylogeny · minimum identifying sample panel | minimum ≤ 4 samples | Ricardo Pinho (AI-assisted staging) | [Problem](problems/biology-ppm-identifying-samples/PROBLEM.md) |
+| Perfect phylogeny · six-clone weighted increment gap | worst squared-increment gap ≥ 91/30000 | Ricardo Pinho (AI-assisted staging) | [Problem](problems/biology-ppm-weighted-increment-gap/PROBLEM.md) |
 | Regular tetrahedron cylinder covering | 62451728847964268579777/125000000000000000000000 | Ricardo Pinho (candidate) | [Problem](problems/tetrahedron-cylinder-cover/PROBLEM.md) |
 | Rich-neighbour five-colouring | No counterexample through order 20 | @rpinho | [Problem](problems/rich-neighbour/PROBLEM.md) |
 | scikit-bio – alignment column operations | 32.575× speedup over the pin | @rpinho | [Problem](problems/skbio-msa/PROBLEM.md) |

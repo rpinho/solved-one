@@ -1,0 +1,15 @@
+# Electrostatics · Thomson problem with 436 charges
+
+Place 436 unit charges on the unit sphere in three-dimensional Euclidean space. Minimize the sum of 1/d over unordered pairs, where d is straight-line distance through space.
+
+<!-- current:start -->
+Current best: **E ≤ 90020.6812680730118265144605028870** · Benjamin Meadows. [Certificate](best/certificate.json)
+<!-- current:end -->
+
+## Sources and credit
+
+Wayne Deeter's earlier table gives 90020.7160856200. Benjamin Meadows started from Deeter's 437-charge arrangement with one charge removed, then relaxed to a different configuration. His archive lists the subsequent 436-charge entry as pending with the table keeper. I use the archived coordinates and enclose the energy after exact unit normalization. The archived file reports approximately 90020.6812680730118265144604783797152903713480. [Coordinates](https://github.com/TheBenMeadows/packing-records/blob/46ff715485e325fb92413a5eb4458fd54587a1fb/thomson/436.txt) · [Dated record and search credit](https://github.com/TheBenMeadows/packing-records/blob/46ff715485e325fb92413a5eb4458fd54587a1fb/cells.csv) · [Physical context](https://arxiv.org/abs/2611.17776v1)
+
+## Submission
+
+Submit a JSON object with `directions` containing 436 vectors of 3 integers each. Each vector must be nonzero and each integer must have absolute value below 10^50. The vectors are directions. The checker normalizes them mathematically and encloses all pair energies using integer square roots and outward rounding. Coincident directions and pairs too close to separate at the checker's 10^-28 precision are invalid. A candidate's upper endpoint must be below the incumbent's lower endpoint.

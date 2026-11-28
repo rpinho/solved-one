@@ -1,0 +1,16 @@
+[
+  [
+    "incorrect origin expansion",
+    "origin.json",
+    2,
+    false,
+    "incorrect origin expansion"
+  ],
+  [
+    "upper barrier used as lower",
+    "residual.json",
+    2,
+    false,
+    "differential residual sign unproved"
+  ]
+]

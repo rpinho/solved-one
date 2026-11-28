@@ -1,0 +1,16 @@
+[
+  [
+    "centre on container wall",
+    "wall.json",
+    2,
+    false,
+    "centre outside the open container"
+  ],
+  [
+    "coincident pair",
+    "coincident.json",
+    2,
+    false,
+    "coincident centres"
+  ]
+]

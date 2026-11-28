@@ -1,0 +1,16 @@
+[
+  [
+    "sample leaves the abundance simplex",
+    "nonnormalized.json",
+    2,
+    false,
+    "samples must sum to one"
+  ],
+  [
+    "alternate violates the scientific constraint",
+    "constraint.json",
+    2,
+    false,
+    "total variation exceeds 3/2"
+  ]
+]

@@ -1,0 +1,15 @@
+# Hard spheres · 135 in a unit cube
+
+Pack 135 identical hard spheres in the unit cube [0,1]^3. Maximize the common radius. Contact is allowed.
+
+<!-- current:start -->
+Current best: **r ≥ 0.100073715194405154397768** · Benjamin Meadows. [Certificate](best/certificate.json)
+<!-- current:end -->
+
+## Sources and credit
+
+Eckard Specht maintains the Packomania table. Lu Peng held the earlier table entry, about 0.100072456661. Moki & Julio certified a separate refinement near 0.100072456679187018. Benjamin Meadows supplied the newer, larger starting configuration. [Moki & Julio archive](https://github.com/Hashirama1337s/moki-julio-circle-packing/blob/64aa00c815b1dc974e6b054ae506d114b2452e78/MANIFEST.csv) I use Meadows's explicit coordinates. The starting bound is rounded down on the checker grid. [Coordinates](https://github.com/TheBenMeadows/packing-records/blob/46ff715485e325fb92413a5eb4458fd54587a1fb/packomania-scu/scu135.txt) · [Dated table and search credit](https://github.com/TheBenMeadows/packing-records/blob/46ff715485e325fb92413a5eb4458fd54587a1fb/cells.csv)
+
+## Submission
+
+Submit a JSON object with `centres`, a list of 135 points of dimension 3. Encode coordinates as integers in units of 10^-24. The cube uses the corner at the origin. The checker computes the limiting wall distance and half the minimum pair distance using exact integer arithmetic. It rounds the certified radius down to a multiple of 10^-24. The new certified radius must be strictly larger.
