@@ -1,0 +1,22 @@
+{
+  "name": "Linear code over GF(2), length 85 and dimension 9",
+  "value": "39",
+  "holder": "Eric Z. Chen",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "status": "published incumbent",
+  "family": "linear-code-q2",
+  "params": {
+    "q": 2,
+    "n": 85,
+    "k": 9
+  },
+  "source": "https://www.codetables.de/BKLC/BKLC.php?q=2&n=85&k=9",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "39"
+  }
+}

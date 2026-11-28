@@ -1,0 +1,23 @@
+[
+  [
+    "rank deficient generator",
+    "invalid-1.json",
+    2,
+    false,
+    "Invalid certificate: claimed distance"
+  ],
+  [
+    "inflated distance",
+    "invalid-2.json",
+    2,
+    false,
+    "Invalid certificate: claimed distance"
+  ],
+  [
+    "synthetic invalid better",
+    "synthetic-invalid-better.json",
+    2,
+    false,
+    "claimed distance"
+  ]
+]

@@ -1,0 +1,22 @@
+{
+  "name": "Linear code over GF(2), length 82 and dimension 11",
+  "value": "35",
+  "holder": "Axel Kohnert",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "status": "published incumbent",
+  "family": "linear-code-q2",
+  "params": {
+    "q": 2,
+    "n": 82,
+    "k": 11
+  },
+  "source": "https://www.codetables.de/BKLC/BKLC.php?q=2&n=82&k=11",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "35"
+  }
+}
