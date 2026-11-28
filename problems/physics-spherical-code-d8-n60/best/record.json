@@ -1,0 +1,15 @@
+{
+  "name": "Spherical code · 60 points on the unit sphere in R^8",
+  "value": "max cosine ≤ 0.333151357502",
+  "holder": "Ilmari Vahteristo",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "spherical-code",
+  "params": {
+    "D": 8,
+    "N": 60
+  },
+  "source": "https://spherical-codes.org/code/8/60",
+  "data_licence": "CC-BY-4.0 (Vahteristo)"
+}

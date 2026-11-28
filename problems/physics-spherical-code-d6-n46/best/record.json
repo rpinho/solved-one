@@ -1,0 +1,15 @@
+{
+  "name": "Spherical code · 46 points on the unit sphere in R^6",
+  "value": "max cosine ≤ 0.434834721516",
+  "holder": "Ilmari Vahteristo",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "spherical-code",
+  "params": {
+    "D": 6,
+    "N": 46
+  },
+  "source": "https://spherical-codes.org/code/6/46",
+  "data_licence": "CC-BY-4.0 (Vahteristo)"
+}

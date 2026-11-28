@@ -1,0 +1,15 @@
+{
+  "name": "Spherical code · 63 points on the unit sphere in R^15",
+  "value": "max cosine ≤ 0.129675225483",
+  "holder": "Ilmari Vahteristo",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "spherical-code",
+  "params": {
+    "D": 15,
+    "N": 63
+  },
+  "source": "https://spherical-codes.org/code/15/63",
+  "data_licence": "CC-BY-4.0 (Vahteristo)"
+}

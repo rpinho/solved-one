@@ -97,7 +97,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Speed up spglib Hall setting searches | 12.138× speedup over the pin | @rpinho | [Problem](problems/spglib-hall/PROBLEM.md) |
 | Speed up stored Cooler pixel queries | 23.118× speedup over the pin | @rpinho | [Problem](problems/cooler-pixels/PROBLEM.md) |
 | Speed up warm PaperQA retrieval | 105.356× speedup over the pin | @rpinho | [Problem](problems/paperqa-retrieval/PROBLEM.md) |
-| Spherical codes | 3 instances | [Cohn's spherical codes](https://spherical-codes.org/) · [Sloane's archive](https://neilsloane.com/packings/) | [Family](families/spherical-code.md) |
+| Spherical codes | 55 instances | [Cohn's spherical codes](https://spherical-codes.org/) · [Sloane's archive](https://neilsloane.com/packings/) | [Family](families/spherical-code.md) |
 | Square, pronic and cubic term | No counterexample below 100,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a270488-existence/PROBLEM.md) |
 | Supkar–Yaddanapudi chromatic coefficient | 11020 | @rpinho | [Problem](problems/supkar-yaddanapudi-gamma/PROBLEM.md) |
 | Tao C1a – Sidon autocorrelation constant | C1a ≤ 1.5027434868 | Atris Labs | [Problem](problems/c1a-sidon-autocorrelation/PROBLEM.md) |

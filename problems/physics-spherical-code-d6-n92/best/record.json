@@ -1,0 +1,15 @@
+{
+  "name": "Spherical code · 92 points on the unit sphere in R^6",
+  "value": "max cosine ≤ 0.560333303162",
+  "holder": "Benjamin Meadows",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "spherical-code",
+  "params": {
+    "D": 6,
+    "N": 92
+  },
+  "source": "https://spherical-codes.mit.edu/code/6/92",
+  "data_licence": "CC0-1.0 (Meadows)"
+}

@@ -1,0 +1,15 @@
+{
+  "source_url": "https://spherical-codes.org/code/29/62",
+  "table_sha256": "9101718ce9343322c622ddf3b7886c6a8e3e6c7c250b489af0f7e1273967b162",
+  "published_value": "0.038918955727",
+  "references": "Ilmari Vahteristo, New spherical codes by tuning an annealing solver, preprint, 2026, arXiv:2610.19988.",
+  "fetched_utc": "2026-11-28",
+  "holder": "Ilmari Vahteristo",
+  "coordinate_url": "https://zenodo.org/api/records/23270586/files/combined.zip/content",
+  "coordinate_archive": "https://doi.org/10.5281/zenodo.23270586",
+  "coordinate_archive_member": "combined/62x29.txt",
+  "coordinate_sha256": "c437adf2f64a6ff99e0f574a452300d74a0c5b32bcfdf94efb5d205ebb5c9c21",
+  "coordinate_format": "vahteristo",
+  "license": "CC BY 4.0",
+  "batch": "spherical"
+}

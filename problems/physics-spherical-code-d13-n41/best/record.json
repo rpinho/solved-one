@@ -1,0 +1,15 @@
+{
+  "name": "Spherical code · 41 points on the unit sphere in R^13",
+  "value": "max cosine ≤ 0.124055818526",
+  "holder": "Ilmari Vahteristo",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "spherical-code",
+  "params": {
+    "D": 13,
+    "N": 41
+  },
+  "source": "https://spherical-codes.org/code/13/41",
+  "data_licence": "CC-BY-4.0 (Vahteristo)"
+}

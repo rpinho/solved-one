@@ -1,0 +1,15 @@
+{
+  "name": "Spherical code · 57 points on the unit sphere in R^21",
+  "value": "max cosine ≤ 0.066666660446",
+  "holder": "Ilmari Vahteristo",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "spherical-code",
+  "params": {
+    "D": 21,
+    "N": 57
+  },
+  "source": "https://spherical-codes.org/code/21/57",
+  "data_licence": "CC-BY-4.0 (Vahteristo)"
+}

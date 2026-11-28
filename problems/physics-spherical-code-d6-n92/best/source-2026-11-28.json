@@ -1,0 +1,12 @@
+{
+  "source_url": "https://spherical-codes.mit.edu/code/6/92",
+  "table_sha256": "9101718ce9343322c622ddf3b7886c6a8e3e6c7c250b489af0f7e1273967b162",
+  "published_value": "0.560333303162",
+  "references": "Benjamin Meadows, 2026, doi:10.5281/zenodo.23906181.",
+  "fetched_utc": "2026-11-28",
+  "holder": "Benjamin Meadows",
+  "coordinate_url": "https://github.com/TheBenMeadows/packing-records/blob/46ff715485e325fb92413a5eb4458fd54587a1fb/spherical-codes/6-92.txt",
+  "coordinate_sha256": "6407af6a98e65911cf541a72d2fa468bf07020cf00154e3f2f429d3d1c9edf6d",
+  "coordinate_format": "meadows",
+  "batch": "reserve"
+}

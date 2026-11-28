@@ -1,0 +1,15 @@
+{
+  "name": "Spherical code · 64 points on the unit sphere in R^28",
+  "value": "max cosine ≤ 0.045330588014",
+  "holder": "Ilmari Vahteristo",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "spherical-code",
+  "params": {
+    "D": 28,
+    "N": 64
+  },
+  "source": "https://spherical-codes.org/code/28/64",
+  "data_licence": "CC-BY-4.0 (Vahteristo)"
+}

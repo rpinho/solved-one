@@ -1,0 +1,16 @@
+[
+  [
+    "zero direction",
+    "zero.json",
+    2,
+    false,
+    "zero direction"
+  ],
+  [
+    "coincident directions",
+    "coincident.json",
+    2,
+    false,
+    "coincident normalized directions"
+  ]
+]

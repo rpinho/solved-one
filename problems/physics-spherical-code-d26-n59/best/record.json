@@ -1,0 +1,15 @@
+{
+  "name": "Spherical code · 59 points on the unit sphere in R^26",
+  "value": "max cosine ≤ 0.046102308738",
+  "holder": "Ilmari Vahteristo",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "spherical-code",
+  "params": {
+    "D": 26,
+    "N": 59
+  },
+  "source": "https://spherical-codes.org/code/26/59",
+  "data_licence": "CC-BY-4.0 (Vahteristo)"
+}

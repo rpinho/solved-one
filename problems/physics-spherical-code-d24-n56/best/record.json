@@ -1,0 +1,15 @@
+{
+  "name": "Spherical code · 56 points on the unit sphere in R^24",
+  "value": "max cosine ≤ 0.047426030409",
+  "holder": "Ilmari Vahteristo",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "spherical-code",
+  "params": {
+    "D": 24,
+    "N": 56
+  },
+  "source": "https://spherical-codes.org/code/24/56",
+  "data_licence": "CC-BY-4.0 (Vahteristo)"
+}

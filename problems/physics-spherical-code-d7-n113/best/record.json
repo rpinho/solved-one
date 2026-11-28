@@ -1,0 +1,15 @@
+{
+  "name": "Spherical code · 113 points on the unit sphere in R^7",
+  "value": "max cosine ≤ 0.499995039925",
+  "holder": "Benjamin Meadows",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "spherical-code",
+  "params": {
+    "D": 7,
+    "N": 113
+  },
+  "source": "https://spherical-codes.mit.edu/code/7/113",
+  "data_licence": "CC0-1.0 (Meadows)"
+}

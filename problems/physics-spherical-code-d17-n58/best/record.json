@@ -1,0 +1,15 @@
+{
+  "name": "Spherical code · 58 points on the unit sphere in R^17",
+  "value": "max cosine ≤ 0.108405584144",
+  "holder": "Ilmari Vahteristo",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "spherical-code",
+  "params": {
+    "D": 17,
+    "N": 58
+  },
+  "source": "https://spherical-codes.org/code/17/58",
+  "data_licence": "CC-BY-4.0 (Vahteristo)"
+}

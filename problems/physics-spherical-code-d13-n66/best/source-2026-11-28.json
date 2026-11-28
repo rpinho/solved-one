@@ -1,0 +1,15 @@
+{
+  "source_url": "https://spherical-codes.org/code/13/66",
+  "table_sha256": "9101718ce9343322c622ddf3b7886c6a8e3e6c7c250b489af0f7e1273967b162",
+  "published_value": "0.180076545649",
+  "references": "Ilmari Vahteristo, New spherical codes by tuning an annealing solver, preprint, 2026, arXiv:2610.19988.197541⁢x6−1327980⁢x5+842815⁢x4+93800⁢x3−58725⁢x2+500⁢x+625",
+  "fetched_utc": "2026-11-28",
+  "holder": "Ilmari Vahteristo",
+  "coordinate_url": "https://zenodo.org/api/records/23270586/files/combined.zip/content",
+  "coordinate_archive": "https://doi.org/10.5281/zenodo.23270586",
+  "coordinate_archive_member": "combined/66x13.txt",
+  "coordinate_sha256": "bea815b317eca68e0baccbaaa9ac7e7bc608d67873078172bb3fef0f1910b62c",
+  "coordinate_format": "vahteristo",
+  "license": "CC BY 4.0",
+  "batch": "spherical"
+}
