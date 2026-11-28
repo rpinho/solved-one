@@ -1,0 +1,16 @@
+[
+  [
+    "one coefficient sign reversed",
+    "invalid-1.json",
+    2,
+    false,
+    "Invalid certificate"
+  ],
+  [
+    "incorrect common denominator",
+    "invalid-2.json",
+    2,
+    false,
+    "Invalid certificate"
+  ]
+]

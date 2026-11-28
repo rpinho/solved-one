@@ -1,0 +1,16 @@
+[
+  [
+    "represented neighbour listed as missing",
+    "invalid-1.json",
+    2,
+    false,
+    "Invalid certificate"
+  ],
+  [
+    "missing earlier omission",
+    "invalid-2.json",
+    2,
+    false,
+    "Invalid certificate"
+  ]
+]

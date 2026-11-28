@@ -1,0 +1,16 @@
+[
+  [
+    "root enclosure loses uniqueness",
+    "invalid-1.json",
+    2,
+    false,
+    "Invalid certificate"
+  ],
+  [
+    "growth claim exceeds reciprocal",
+    "invalid-2.json",
+    2,
+    false,
+    "Invalid certificate"
+  ]
+]

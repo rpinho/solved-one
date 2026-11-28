@@ -1,0 +1,16 @@
+[
+  [
+    "mass imbalance",
+    "invalid-1.json",
+    2,
+    false,
+    "Invalid certificate"
+  ],
+  [
+    "out-of-box height",
+    "invalid-2.json",
+    2,
+    false,
+    "Invalid certificate"
+  ]
+]

@@ -1,0 +1,16 @@
+[
+  [
+    "false coefficient residue",
+    "invalid-1.json",
+    2,
+    false,
+    "Invalid certificate"
+  ],
+  [
+    "excluded exponent residue class",
+    "invalid-2.json",
+    2,
+    false,
+    "Invalid certificate"
+  ]
+]

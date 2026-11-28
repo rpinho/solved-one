@@ -1,0 +1,18 @@
+{
+  "kind": "monoid",
+  "product": [
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      0
+    ]
+  ],
+  "P_classes": [],
+  "heap_prefix": [],
+  "heap_period": [
+    0
+  ]
+}

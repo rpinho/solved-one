@@ -1,0 +1,16 @@
+[
+  [
+    "rank loss after duplicating a row",
+    "invalid-1.json",
+    2,
+    false,
+    "Invalid certificate"
+  ],
+  [
+    "inflated distance",
+    "invalid-2.json",
+    2,
+    false,
+    "Invalid certificate"
+  ]
+]

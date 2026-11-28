@@ -1,0 +1,13 @@
+# Erdős #112, k(3,6) lower bound
+
+Find a larger oriented graph with neither an independent set of size 3 nor a transitive tournament of size 6. An example on N vertices proves k(3,6) ≥ N+1. The oriented graph has at most one directed edge per unordered pair of vertices. A transitive tournament has a vertex order in which every edge points forward.
+
+<!-- current:start -->
+Current best: **k(3,6) ≥ 73** · 05oz/certify (candidate). [Certificate](best/certificate.json)
+<!-- current:end -->
+
+Erdős and Rado posed the problem. Larson and Mitchell proved k(n,3) ≤ n². Zach Hunter related the values to undirected multicolour Ramsey numbers. T. S. Orden published k(3,6) ≥ 71, k(7,3) ≥ 39 and k(8,3) ≥ 47. The 05oz/certify reconstruction gives k(3,6) ≥ 73 and reproduces the two Orden graphs up to relabelling. [Orden's versioned record](https://doi.org/10.5281/zenodo.24390891) · [Credits and replay](https://github.com/05oz/certify/tree/3b61218c773c717839bc773bacbe7e66c55cef68/k36)
+
+Submit `vertices` at most 150 and `arcs` as ordered pairs of distinct zero-based vertex indices. The checker searches the non-neighbour relation for a clique and the directed out-neighbour relation for a transitive tournament.
+
+[Problem](https://www.erdosproblems.com/112) · [Pinned certificate](https://github.com/05oz/certify/blob/3b61218c773c717839bc773bacbe7e66c55cef68/k36/certificates/k36_N72.json)

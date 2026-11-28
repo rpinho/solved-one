@@ -1,0 +1,16 @@
+[
+  [
+    "repeated selector variable",
+    "invalid-1.json",
+    2,
+    false,
+    "Invalid certificate"
+  ],
+  [
+    "branch shares a selector",
+    "invalid-2.json",
+    2,
+    false,
+    "Invalid certificate"
+  ]
+]

@@ -1,0 +1,16 @@
+[
+  [
+    "incompatible sector constant",
+    "invalid-1.json",
+    2,
+    false,
+    "Invalid certificate"
+  ],
+  [
+    "separation fails at raised q",
+    "invalid-2.json",
+    2,
+    false,
+    "Invalid certificate"
+  ]
+]

@@ -1,0 +1,697 @@
+{
+  "kind": "select",
+  "selectors": [
+    0,
+    0
+  ],
+  "left": {
+    "kind": "select",
+    "selectors": [
+      2,
+      3
+    ],
+    "left": {
+      "kind": "select",
+      "selectors": [
+        4,
+        5
+      ],
+      "left": {
+        "kind": "select",
+        "selectors": [
+          6,
+          7
+        ],
+        "left": {
+          "kind": "select",
+          "selectors": [
+            8,
+            9
+          ],
+          "left": {
+            "kind": "select",
+            "selectors": [
+              10,
+              11
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 12
+            },
+            "right": {
+              "kind": "variable",
+              "index": 13
+            }
+          },
+          "right": {
+            "kind": "select",
+            "selectors": [
+              14,
+              15
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 16
+            },
+            "right": {
+              "kind": "variable",
+              "index": 17
+            }
+          }
+        },
+        "right": {
+          "kind": "select",
+          "selectors": [
+            18,
+            19
+          ],
+          "left": {
+            "kind": "select",
+            "selectors": [
+              20,
+              21
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 22
+            },
+            "right": {
+              "kind": "variable",
+              "index": 23
+            }
+          },
+          "right": {
+            "kind": "select",
+            "selectors": [
+              24,
+              25
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 26
+            },
+            "right": {
+              "kind": "variable",
+              "index": 27
+            }
+          }
+        }
+      },
+      "right": {
+        "kind": "select",
+        "selectors": [
+          28,
+          29
+        ],
+        "left": {
+          "kind": "select",
+          "selectors": [
+            30,
+            31
+          ],
+          "left": {
+            "kind": "select",
+            "selectors": [
+              32,
+              33
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 34
+            },
+            "right": {
+              "kind": "variable",
+              "index": 35
+            }
+          },
+          "right": {
+            "kind": "select",
+            "selectors": [
+              36,
+              37
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 38
+            },
+            "right": {
+              "kind": "variable",
+              "index": 39
+            }
+          }
+        },
+        "right": {
+          "kind": "select",
+          "selectors": [
+            40,
+            41
+          ],
+          "left": {
+            "kind": "select",
+            "selectors": [
+              42,
+              43
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 44
+            },
+            "right": {
+              "kind": "variable",
+              "index": 45
+            }
+          },
+          "right": {
+            "kind": "select",
+            "selectors": [
+              46,
+              47
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 48
+            },
+            "right": {
+              "kind": "variable",
+              "index": 49
+            }
+          }
+        }
+      }
+    },
+    "right": {
+      "kind": "select",
+      "selectors": [
+        50,
+        51
+      ],
+      "left": {
+        "kind": "select",
+        "selectors": [
+          52,
+          53
+        ],
+        "left": {
+          "kind": "select",
+          "selectors": [
+            54,
+            55
+          ],
+          "left": {
+            "kind": "select",
+            "selectors": [
+              56,
+              57
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 58
+            },
+            "right": {
+              "kind": "variable",
+              "index": 59
+            }
+          },
+          "right": {
+            "kind": "select",
+            "selectors": [
+              60,
+              61
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 62
+            },
+            "right": {
+              "kind": "variable",
+              "index": 63
+            }
+          }
+        },
+        "right": {
+          "kind": "select",
+          "selectors": [
+            64,
+            65
+          ],
+          "left": {
+            "kind": "select",
+            "selectors": [
+              66,
+              67
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 68
+            },
+            "right": {
+              "kind": "variable",
+              "index": 69
+            }
+          },
+          "right": {
+            "kind": "select",
+            "selectors": [
+              70,
+              71
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 72
+            },
+            "right": {
+              "kind": "variable",
+              "index": 73
+            }
+          }
+        }
+      },
+      "right": {
+        "kind": "select",
+        "selectors": [
+          74,
+          75
+        ],
+        "left": {
+          "kind": "select",
+          "selectors": [
+            76,
+            77
+          ],
+          "left": {
+            "kind": "select",
+            "selectors": [
+              78,
+              79
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 80
+            },
+            "right": {
+              "kind": "variable",
+              "index": 81
+            }
+          },
+          "right": {
+            "kind": "select",
+            "selectors": [
+              82,
+              83
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 84
+            },
+            "right": {
+              "kind": "variable",
+              "index": 85
+            }
+          }
+        },
+        "right": {
+          "kind": "select",
+          "selectors": [
+            86,
+            87
+          ],
+          "left": {
+            "kind": "select",
+            "selectors": [
+              88,
+              89
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 90
+            },
+            "right": {
+              "kind": "variable",
+              "index": 91
+            }
+          },
+          "right": {
+            "kind": "select",
+            "selectors": [
+              92,
+              93
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 94
+            },
+            "right": {
+              "kind": "variable",
+              "index": 95
+            }
+          }
+        }
+      }
+    }
+  },
+  "right": {
+    "kind": "select",
+    "selectors": [
+      96,
+      97
+    ],
+    "left": {
+      "kind": "select",
+      "selectors": [
+        98,
+        99
+      ],
+      "left": {
+        "kind": "select",
+        "selectors": [
+          100,
+          101
+        ],
+        "left": {
+          "kind": "select",
+          "selectors": [
+            102,
+            103
+          ],
+          "left": {
+            "kind": "select",
+            "selectors": [
+              104,
+              105
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 106
+            },
+            "right": {
+              "kind": "variable",
+              "index": 107
+            }
+          },
+          "right": {
+            "kind": "select",
+            "selectors": [
+              108,
+              109
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 110
+            },
+            "right": {
+              "kind": "variable",
+              "index": 111
+            }
+          }
+        },
+        "right": {
+          "kind": "select",
+          "selectors": [
+            112,
+            113
+          ],
+          "left": {
+            "kind": "select",
+            "selectors": [
+              114,
+              115
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 116
+            },
+            "right": {
+              "kind": "variable",
+              "index": 117
+            }
+          },
+          "right": {
+            "kind": "select",
+            "selectors": [
+              118,
+              119
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 120
+            },
+            "right": {
+              "kind": "variable",
+              "index": 121
+            }
+          }
+        }
+      },
+      "right": {
+        "kind": "select",
+        "selectors": [
+          122,
+          123
+        ],
+        "left": {
+          "kind": "select",
+          "selectors": [
+            124,
+            125
+          ],
+          "left": {
+            "kind": "select",
+            "selectors": [
+              126,
+              127
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 128
+            },
+            "right": {
+              "kind": "variable",
+              "index": 129
+            }
+          },
+          "right": {
+            "kind": "select",
+            "selectors": [
+              130,
+              131
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 132
+            },
+            "right": {
+              "kind": "variable",
+              "index": 133
+            }
+          }
+        },
+        "right": {
+          "kind": "select",
+          "selectors": [
+            134,
+            135
+          ],
+          "left": {
+            "kind": "select",
+            "selectors": [
+              136,
+              137
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 138
+            },
+            "right": {
+              "kind": "variable",
+              "index": 139
+            }
+          },
+          "right": {
+            "kind": "select",
+            "selectors": [
+              140,
+              141
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 142
+            },
+            "right": {
+              "kind": "variable",
+              "index": 143
+            }
+          }
+        }
+      }
+    },
+    "right": {
+      "kind": "select",
+      "selectors": [
+        144,
+        145
+      ],
+      "left": {
+        "kind": "select",
+        "selectors": [
+          146,
+          147
+        ],
+        "left": {
+          "kind": "select",
+          "selectors": [
+            148,
+            149
+          ],
+          "left": {
+            "kind": "select",
+            "selectors": [
+              150,
+              151
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 152
+            },
+            "right": {
+              "kind": "variable",
+              "index": 153
+            }
+          },
+          "right": {
+            "kind": "select",
+            "selectors": [
+              154,
+              155
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 156
+            },
+            "right": {
+              "kind": "variable",
+              "index": 157
+            }
+          }
+        },
+        "right": {
+          "kind": "select",
+          "selectors": [
+            158,
+            159
+          ],
+          "left": {
+            "kind": "select",
+            "selectors": [
+              160,
+              161
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 162
+            },
+            "right": {
+              "kind": "variable",
+              "index": 163
+            }
+          },
+          "right": {
+            "kind": "select",
+            "selectors": [
+              164,
+              165
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 166
+            },
+            "right": {
+              "kind": "variable",
+              "index": 167
+            }
+          }
+        }
+      },
+      "right": {
+        "kind": "select",
+        "selectors": [
+          168,
+          169
+        ],
+        "left": {
+          "kind": "select",
+          "selectors": [
+            170,
+            171
+          ],
+          "left": {
+            "kind": "select",
+            "selectors": [
+              172,
+              173
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 174
+            },
+            "right": {
+              "kind": "variable",
+              "index": 175
+            }
+          },
+          "right": {
+            "kind": "select",
+            "selectors": [
+              176,
+              177
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 178
+            },
+            "right": {
+              "kind": "variable",
+              "index": 179
+            }
+          }
+        },
+        "right": {
+          "kind": "select",
+          "selectors": [
+            180,
+            181
+          ],
+          "left": {
+            "kind": "select",
+            "selectors": [
+              182,
+              183
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 184
+            },
+            "right": {
+              "kind": "variable",
+              "index": 185
+            }
+          },
+          "right": {
+            "kind": "select",
+            "selectors": [
+              186,
+              187
+            ],
+            "left": {
+              "kind": "variable",
+              "index": 188
+            },
+            "right": {
+              "kind": "variable",
+              "index": 189
+            }
+          }
+        }
+      }
+    }
+  }
+}

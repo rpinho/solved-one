@@ -1,0 +1,16 @@
+[
+  [
+    "opposite arc",
+    "invalid-1.json",
+    2,
+    false,
+    "Invalid certificate"
+  ],
+  [
+    "planted independent set",
+    "invalid-2.json",
+    2,
+    false,
+    "Invalid certificate"
+  ]
+]

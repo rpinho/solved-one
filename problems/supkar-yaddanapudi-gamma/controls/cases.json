@@ -1,0 +1,16 @@
+[
+  [
+    "wrong chromatic derivative",
+    "invalid-1.json",
+    2,
+    false,
+    "Invalid certificate"
+  ],
+  [
+    "disconnect after removing two vertices",
+    "invalid-2.json",
+    2,
+    false,
+    "Invalid certificate"
+  ]
+]

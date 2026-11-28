@@ -1,0 +1,43 @@
+{
+  "f": 5,
+  "d": 5,
+  "g": 10,
+  "k": 6,
+  "p": 6,
+  "m": 24,
+  "M": 48,
+  "cutoff": 240,
+  "preperiod_terms": [
+    5,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "period_terms": [
+    20,
+    28,
+    29,
+    35,
+    36,
+    37
+  ],
+  "preperiod_differences": [
+    5,
+    1,
+    1,
+    1,
+    1,
+    6
+  ],
+  "period_differences": [
+    8,
+    1,
+    6,
+    1,
+    1,
+    7
+  ],
+  "formula_value": 7
+}

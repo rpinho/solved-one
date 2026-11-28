@@ -1,0 +1,16 @@
+[
+  [
+    "carry across digit boundary",
+    "invalid-1.json",
+    2,
+    false,
+    "Invalid certificate"
+  ],
+  [
+    "duplicate x−y outcome",
+    "invalid-2.json",
+    2,
+    false,
+    "Invalid certificate"
+  ]
+]

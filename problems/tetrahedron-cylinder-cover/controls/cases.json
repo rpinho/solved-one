@@ -1,0 +1,16 @@
+[
+  [
+    "support without radial constraint",
+    "invalid-1.json",
+    2,
+    false,
+    "Invalid certificate"
+  ],
+  [
+    "broken wedge symmetry",
+    "invalid-2.json",
+    2,
+    false,
+    "Invalid certificate"
+  ]
+]

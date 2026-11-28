@@ -1,0 +1,16 @@
+[
+  [
+    "wrong degree fraction for trees",
+    "invalid-1.json",
+    2,
+    false,
+    "Invalid certificate"
+  ],
+  [
+    "missing case",
+    "invalid-2.json",
+    2,
+    false,
+    "Invalid certificate"
+  ]
+]
