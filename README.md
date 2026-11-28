@@ -13,7 +13,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Banerjee–Smoot Conjecture 6.1, part 1 | 3000360 | AmirMakir | [Problem](problems/banerjee-smoot-conj61-part-1/PROBLEM.md) |
 | Banerjee–Smoot Conjecture 6.1, part 2 | 3000400 | AmirMakir | [Problem](problems/banerjee-smoot-conj61-part-2/PROBLEM.md) |
 | Cube, pronic and signed octagonal term | No counterexample below 100,000,001 | Ricardo Pinho (Sun sweep) | [Problem](problems/oeis-a270469-existence/PROBLEM.md) |
-| deepTools – BigWig rebinning | 3.436× speedup over the pin | @rpinho | [Problem](problems/deeptools-bigwig/PROBLEM.md) |
+| deepTools – BigWig rebinning | 3.468× speedup over the pin | @rpinho | [Problem](problems/deeptools-bigwig/PROBLEM.md) |
 | Electrostatics · Thomson problem with 436 charges | E ≤ 90020.6812680730118265144605028870 | Benjamin Meadows | [Problem](problems/physics-thomson-436/PROBLEM.md) |
 | Erdős #7, distinct odd covering systems | No odd distinct covering system known | Open (Erdős and Selfridge) | [Problem](problems/erdos-7-odd-cover/PROBLEM.md) |
 | Erdős #36, minimum overlap upper bound | 477745309083403621075297261602751/1254400000000000000000000000000000 | J. P. Samar (candidate) | [Problem](problems/erdos-36-upper/PROBLEM.md) |
