@@ -1,0 +1,107 @@
+[
+  {
+    "problem": "covering-design-19-10-6",
+    "transform": "reverse blocks",
+    "reason": "No improvement: not strictly better"
+  },
+  {
+    "problem": "physics-equal-circles-circle-816",
+    "transform": "reverse centres",
+    "reason": "No improvement: the certified radius did not increase"
+  },
+  {
+    "problem": "physics-equal-circles-square-385",
+    "transform": "reverse centres",
+    "reason": "No improvement: the certified radius did not increase"
+  },
+  {
+    "problem": "physics-hard-balls-4d-59",
+    "transform": "reverse centres",
+    "reason": "No improvement: the certified radius did not increase"
+  },
+  {
+    "problem": "physics-hard-spheres-cube-96",
+    "transform": "reverse centres",
+    "reason": "No improvement: the certified radius did not increase"
+  },
+  {
+    "problem": "golomb-ruler-29",
+    "transform": "reflect marks",
+    "reason": "No improvement: not strictly better"
+  },
+  {
+    "problem": "code-gf2-35-10",
+    "transform": "reverse generator",
+    "reason": "No improvement: not strictly better"
+  },
+  {
+    "problem": "code-gf3-23-8",
+    "transform": "reverse generator",
+    "reason": "No improvement: not strictly better"
+  },
+  {
+    "problem": "code-gf4-26-7",
+    "transform": "reverse generator",
+    "reason": "No improvement: not strictly better"
+  },
+  {
+    "problem": "oeis-a096221-n9",
+    "transform": "reverse gaps",
+    "reason": "No improvement: score is not strictly better"
+  },
+  {
+    "problem": "oeis-a227133-n14",
+    "transform": "reverse points",
+    "reason": "No improvement: score is not strictly better"
+  },
+  {
+    "problem": "oeis-a250000-n21",
+    "transform": "reverse armies",
+    "reason": "No improvement: score is not strictly better"
+  },
+  {
+    "problem": "oeis-a276523-n67",
+    "transform": "reverse rectangles",
+    "reason": "No improvement: score is not strictly better"
+  },
+  {
+    "problem": "oeis-a278299-n23",
+    "transform": "reverse cells",
+    "reason": "No improvement: score is not strictly better"
+  },
+  {
+    "problem": "oeis-a279402-n28",
+    "transform": "reverse points",
+    "reason": "No improvement: score is not strictly better"
+  },
+  {
+    "problem": "oeis-a294249-n47",
+    "transform": "translate origins",
+    "reason": "No improvement: score is not strictly better"
+  },
+  {
+    "problem": "oeis-a337747-n15",
+    "transform": "reverse ellipse indices",
+    "reason": "No improvement: score is not strictly better"
+  },
+  {
+    "problem": "oeis-a399138-n7",
+    "transform": "reverse points",
+    "reason": "No improvement: score is not strictly better"
+  },
+  {
+    "problem": "ramsey-lower-6-8",
+    "transform": "relabel graph",
+    "reason": "No improvement"
+  },
+  {
+    "problem": "physics-spherical-code-d10-n42",
+    "transform": "rescale directions",
+    "reason": "No improvement: the certified cosine did not decrease"
+  },
+  {
+    "problem": "vdw-lower-11-3",
+    "transform": "relabel colours",
+    "reason": "No improvement"
+  }
+]
