@@ -19,3 +19,7 @@ Kai Liang printed the tuple. @rpinho's AI agents checked the exact finite sweep 
 Submit a JSON object of kind `pair` with `P` and `N` heap lists in decreasing order, each totaling at most 76 tokens. A prescribed reduction must take one list to the other, and the recurrence checks both outcomes. A proof may be submitted as kind `monoid` with a `product` table of a finite commutative monoid with identity zero, `P_classes` and an eventually periodic heap map given as `heap_prefix` and `heap_period` starting at heap size one. The checker verifies the outcome recurrence on the complete product of attainable position profiles and the two reduction identities. It scores an open row as 0 and either verified resolution as 1.
 
 [Liang v2, Definition 3.4 and p. 27](https://arxiv.org/pdf/2608.13273v2#page=27) · [Packet](https://github.com/rpinho/math-certificates/tree/3539b91d83113480f49a4c4705ae0ce43395677d/games/liang-2608-13273-misere)
+
+## What CI checks
+
+CI checks outcome preservation for Liang's printed tuple (16, 6, 1, 3). Definition 3.4 also calls for lexicographic minimality when identifying the parameters of a game. The submission target here is preservation for the printed tuple.
