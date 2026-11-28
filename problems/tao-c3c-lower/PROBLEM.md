@@ -21,3 +21,7 @@ Submit a positive integer digit `base`, a list of positive multiplicities `count
 [Definition and history](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/3c.md) · [Jaswal's versioned certificate](https://doi.org/10.5281/zenodo.23289305) · [Submission](https://github.com/teorth/optimizationproblems/pull/221)
 
 Certificate data licence: [CC-BY-4.0 (Jaswal)](https://doi.org/10.5281/zenodo.23289305).
+
+## What CI checks
+
+CI checks the carry-free encoding, the five pushforward distributions and the certified entropy ratio. The link to the cardinality exponent uses the entropy-to-cardinality transfer cited on the definition page.

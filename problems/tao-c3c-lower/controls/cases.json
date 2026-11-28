@@ -12,5 +12,12 @@
     2,
     false,
     "invalid support or x-y is not injective"
+  ],
+  [
+    "zero tensor/profile multiplicities",
+    "fidelity-degenerate.json",
+    2,
+    false,
+    "Invalid certificate: invalid digit parameters"
   ]
 ]
