@@ -74,7 +74,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Speed up cell-eval clustering centroids | 43.318× speedup over the pin | @rpinho | [Problem](problems/celleval-centroids/PROBLEM.md) |
 | Speed up dense Cooler contact windows | 14.190× speedup over the pin | @rpinho | [Problem](problems/cooler-dense/PROBLEM.md) |
 | Speed up Inspect Robots HTML reports | 6.076× speedup over the pin | @rpinho | [Problem](problems/inspectrobots-html/PROBLEM.md) |
-| Speed up Inspect Robots video reports | 1.130× speedup over the pin | @rpinho | [Problem](problems/inspectrobots-video/PROBLEM.md) |
+| Speed up Inspect Robots video reports | 1.112× speedup over the pin | @rpinho | [Problem](problems/inspectrobots-video/PROBLEM.md) |
 | Speed up NiBabel TCK writing | 3.434× speedup over the pin | @rpinho | [Problem](problems/nibabel-tck/PROBLEM.md) |
 | Speed up Pairtools streaming selection | 1.474× speedup over the pin | @rpinho | [Problem](problems/pairtools-select/PROBLEM.md) |
 | Speed up partitioned PaperQA retrieval | 12.692× speedup over the pin | @rpinho | [Problem](problems/paperqa-partitioned/PROBLEM.md) |
