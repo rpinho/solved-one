@@ -75,6 +75,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Linear codes over GF(4) | 11 instances | [CodeTables](https://www.codetables.de/BKLC/index.html) | [Family](families/linear-code-q4.md) |
 | Luca–Marques consecutive Fibonacci means | No triple with starting index through 200,000 in the candidate probe | Florian Luca, Diego Marques and @rpinho (question and candidate sweep) | [Problem](problems/luca-marques-fibonacci-means/PROBLEM.md) |
 | Matchstick squares | 17 instances | [The On-Line Encyclopedia of Integer Sequences, A294249](https://oeis.org/A294249). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). | [Family](families/oeis-a294249.md) |
+| Max-Cut · Gset G63 | cut ≥ 27052 | Rikito Ota and Masato Okada | [Problem](problems/physics-maxcut-gset-g63/PROBLEM.md) |
 | MDTraj – residue contact maps | 5.906× speedup over the pin | @rpinho | [Problem](problems/mdtraj-contacts/PROBLEM.md) |
 | Mondrian art puzzle | 19 instances | [The On-Line Encyclopedia of Integer Sequences, A276523](https://oeis.org/A276523). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). | [Family](families/oeis-a276523.md) |
 | Monomial inflation · first zero of deceleration at n=2 | endpoint interval width ≤ 0.0000002517269303440419553158101252797592 | @rpinho (AI-assisted) | [Problem](problems/physics-monomial-inflation-endpoint-n2/PROBLEM.md) |

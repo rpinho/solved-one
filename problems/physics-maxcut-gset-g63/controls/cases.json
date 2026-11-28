@@ -1,0 +1,37 @@
+[
+  [
+    "global side-label swap",
+    "swap-sides.json",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "same exact sides in different JSON formatting",
+    "serialization-tie.json",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "wrong vertex count",
+    "wrong-count.json",
+    2,
+    false,
+    "expected 7000 vertex assignments"
+  ],
+  [
+    "invalid side label",
+    "invalid-side.json",
+    2,
+    false,
+    "expected side integers 0 or 1"
+  ],
+  [
+    "precision-only claimed cut",
+    "claimed-value.json",
+    2,
+    false,
+    "expected only the sides field"
+  ]
+]
