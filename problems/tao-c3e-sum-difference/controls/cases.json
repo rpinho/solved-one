@@ -1,0 +1,16 @@
+[
+  [
+    "repeated entry",
+    "repeated-entry.json",
+    2,
+    false,
+    "set must have 2 to 1000 distinct bounded integers"
+  ],
+  [
+    "multiplicities exceed length",
+    "overflow-count.json",
+    2,
+    false,
+    "symmetric multiplicities must fit"
+  ]
+]

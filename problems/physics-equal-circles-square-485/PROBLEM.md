@@ -1,0 +1,25 @@
+# Equal circles · 485 in a square of side length 1
+
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/physics-equal-circles-square-485/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate physics-equal-circles-square-485 path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
+Pack 485 equal circles in a square of side length 1, with disjoint interiors. Maximize their common radius. Contact is allowed.
+
+<!-- current:start -->
+Current best: **r ≥ 0.023922879627533660** · Moki & Julio. [Certificate](best/certificate.json)
+<!-- current:end -->
+
+## Sources and credit
+
+Eckard Specht's Packomania table lists radius 0.023922879628 (12 decimal places), with credit to reference [36]. The certified value below the heading is rounded down to 18 places from the coordinates. [Table](https://www.packomania.com/csq/)
+
+Coordinates by Moki & Julio under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The certificate converts the published decimal centres to the integer grid. [Moki & Julio archive](https://github.com/Hashirama1337s/moki-julio-circle-packing/blob/64aa00c815b1dc974e6b054ae506d114b2452e78/certificates/csq_part1.zip), member `csq_485.txt`. Raw coordinate SHA-256 `c98e90fabab2940de3dc57553be59c3e0328898ea0b7da6b413319b1e55c490f`.
+
+## Submission
+
+Submit `centres`, a JSON array of 485 points with 2 integer coordinates each, with one unit equal to 10⁻³⁶. The origin is the centre of the container. The checker uses the squared distances between all pairs and the wall clearances to compute a certified radius rounded down to 18 decimal places. The new certified radius must be strictly larger.
