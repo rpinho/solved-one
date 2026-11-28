@@ -147,7 +147,10 @@ def run():
         current = record["value"]
         with args.file.open() as stream:
             proposal = json.load(stream, parse_float=lambda _: None)
-        if proposal.get("kind", "rank") == "lower":
+        require(type(proposal) is dict, "expected a proof object")
+        kind = proposal.get("kind", "rank")
+        require(kind in ("rank", "lower"), "unknown proof kind")
+        if kind == "lower":
             settled = prove_lower(proposal)
             value = f"f({DIMENSION}) = {settled}"
         else:

@@ -12,5 +12,19 @@
     2,
     false,
     "Invalid certificate"
+  ],
+  [
+    "unknown proof kind",
+    "unknown-proof-kind.json",
+    2,
+    false,
+    "unknown proof kind"
+  ],
+  [
+    "empty array",
+    "empty-array.json",
+    2,
+    false,
+    "expected a proof object"
   ]
 ]
