@@ -2,7 +2,7 @@
   "name": "Speed up stored Cooler pixel queries",
   "extension": "patch",
   "active": "rpinho-547.patch",
-  "value": "44.613× speedup over the pin",
+  "value": "13.849× speedup over the pin",
   "holder": "@rpinho",
   "settled": false,
   "improvements": []
