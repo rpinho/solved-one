@@ -104,7 +104,9 @@ def check_file(problem, file, *, baseline=False, native=False, record=None, trus
     timeout = 120 if trusted_control else 60
     software = (problem / "source.json").exists()
     if software:
-        timeout = 540
+        from patch_check import timeout_seconds
+
+        timeout = timeout_seconds(problem) + 35
     env = os.environ.copy()
     env.pop("OPEN_PROBLEMS_NATIVE", None)
     if native:

@@ -30,6 +30,12 @@ class CheckError(Exception):
     pass
 
 
+def timeout_seconds(problem):
+    # The two BigWig commands run together. A full fresh-process replay on
+    # hosted Ubuntu exhausted the standard deadline in a pinned sample.
+    return 625 if problem.name == "deeptools-bigwig" else 505
+
+
 def git(at, *args):
     env = {key: value for key, value in os.environ.items() if not key.startswith("GIT_")}
     env.update(GIT_CONFIG_GLOBAL=os.devnull, GIT_CONFIG_NOSYSTEM="1", GIT_TERMINAL_PROMPT="0")
@@ -279,7 +285,7 @@ def verify(problem, filepath, old_best, native, *, timing_control=False):
     if timing_control and not identical:
         raise CheckError("the timing control requires the active incumbent patch")
     started = monotonic()
-    deadline = started + 505
+    deadline = started + timeout_seconds(problem)
 
     def remaining():
         time_left = deadline - monotonic()
