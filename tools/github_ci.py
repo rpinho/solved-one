@@ -238,7 +238,9 @@ def publish(api, receipt, repo_id, branch, base, url):
     else:
         if api.head(branch) != base:
             raise Refused(NEEDS_UPDATE)
-        live_pull(api, head, repo_id, branch)
+        if live_pull(api, head, repo_id, branch).get("draft"):
+            print("Draft submission is waiting to be marked ready for review.", flush=True)
+            return
         api.status(head.sha, True, url)
         print(f"{CONTEXT}: success — {PASS}", flush=True)
         merged = api.squash(head.number, head.sha)

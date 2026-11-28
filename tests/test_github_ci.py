@@ -214,6 +214,12 @@ class ForkCI(unittest.TestCase):
             self.publish(receipt)
         self.assertEqual(self.api.writes, [])
 
+    def test_draft_is_not_merged(self):
+        receipt = self.accepted_receipt()
+        self.api.pr["draft"] = True
+        self.publish(receipt)
+        self.assertEqual(self.api.writes, [])
+
     def test_squash_onto_different_parent_does_not_write_record(self):
         receipt = self.accepted_receipt()
         self.api.squash_parent = LATER
