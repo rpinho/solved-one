@@ -1,0 +1,12 @@
+--- a/src/cell_eval/_types/_anndata.py
++++ b/src/cell_eval/_types/_anndata.py
+@@ -302,3 +302,9 @@
+     pert_pred: np.ndarray
+     ctrl_real: np.ndarray
+     ctrl_pred: np.ndarray
++
++_original_bulk = PerturbationAnndataPair._bulk_anndata
++def _wrong_bulk(*args, **kwargs):
++    groups, means = _original_bulk(*args, **kwargs)
++    return groups, means + 1
++PerturbationAnndataPair._bulk_anndata = staticmethod(_wrong_bulk)

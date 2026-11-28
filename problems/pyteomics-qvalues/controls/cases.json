@@ -1,0 +1,23 @@
+[
+  [
+    "empty patch",
+    "empty.patch",
+    1,
+    false,
+    "No improvement: empty patch"
+  ],
+  [
+    "output-changing patch",
+    "wrong-output.patch",
+    1,
+    false,
+    "Output differs"
+  ],
+  [
+    "out-of-scope patch",
+    "other-file.patch",
+    2,
+    false,
+    "only modify listed"
+  ]
+]

@@ -1,0 +1,8 @@
+{
+  "name": "Gaber restricted perfect numbers",
+  "value": "No restricted perfect number through 1,000,000 in the candidate probe",
+  "holder": "Ahmed Gaber and Ricardo Pinho (paper and candidate sweep)",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": []
+}

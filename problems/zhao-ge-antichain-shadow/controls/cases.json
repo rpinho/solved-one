@@ -1,0 +1,23 @@
+[
+  [
+    "proper-subset",
+    "proper-subset.json",
+    2,
+    false,
+    "not an antichain"
+  ],
+  [
+    "shattered-pair",
+    "shattered-pair.json",
+    2,
+    false,
+    "VC dimension exceeds d"
+  ],
+  [
+    "strict-inequality",
+    "strict-inequality.json",
+    1,
+    false,
+    "9 sets, 10 shadow sets"
+  ]
+]

@@ -1,0 +1,4 @@
+asciitree==1.0.0
+PyYAML==6.0.4
+hypothesis==6.170.23
+dask[dataframe]==2026.11.0

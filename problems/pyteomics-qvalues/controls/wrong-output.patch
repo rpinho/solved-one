@@ -1,0 +1,10 @@
+--- a/pyteomics/auxiliary/target_decoy.py
++++ b/pyteomics/auxiliary/target_decoy.py
+@@ -989,3 +989,7 @@
+     if formula == 1:
+         return sigmaT / (total - decoy) / ratio
+     return sigmaT / total / ratio
++
++_original_qvalues = _calculate_qvalues
++def _calculate_qvalues(*args, **kwargs):
++    return _original_qvalues(*args, **kwargs) * 1.01

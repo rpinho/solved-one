@@ -1,0 +1,8 @@
+--- a/LICENSE
++++ b/LICENSE
+@@ -174,3 +174,5 @@
+       of your accepting any such warranty or additional liability.
+ 
+    END OF TERMS AND CONDITIONS
++
++Control edit outside the implementation.

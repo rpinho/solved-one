@@ -1,0 +1,12 @@
+--- a/src/paperqa/llms.py
++++ b/src/paperqa/llms.py
+@@ -583,3 +583,9 @@
+ 
+     # Default to LiteLLMEmbeddingModel if no special prefix is found
+     return LiteLLMEmbeddingModel(name=embedding, config=kwargs)
++
++_original_search = NumpyVectorStore.similarity_search
++async def _wrong_search(self, *args, **kwargs):
++    texts, scores = await _original_search(self, *args, **kwargs)
++    return list(reversed(texts)), list(reversed(scores))
++NumpyVectorStore.similarity_search = _wrong_search

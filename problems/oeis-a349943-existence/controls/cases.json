@@ -1,0 +1,23 @@
+[
+  [
+    "below-domain",
+    "below-domain.json",
+    2,
+    false,
+    "n must be an integer"
+  ],
+  [
+    "boolean",
+    "boolean.json",
+    2,
+    false,
+    "n must be an integer"
+  ],
+  [
+    "represented-domain-start",
+    "represented-domain-start.json",
+    1,
+    false,
+    "has a representation"
+  ]
+]

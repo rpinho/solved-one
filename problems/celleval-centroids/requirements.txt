@@ -1,0 +1,4 @@
+cell-eval==0.8.2
+pdex==0.3.0
+scipy==1.18.1
+numpy==2.5.5

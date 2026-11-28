@@ -1,0 +1,15 @@
+# Speed up Perceval strong simulation
+
+Speed up `SimulatedComputer.probs` on a 24-mode photonic circuit. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/Quandela/Perceval/tree/3910d7314c6f2ff935fce0e86dfc90c8ec70fcda). Edit only `perceval/runtime/simulated_computer.py`, `perceval/components/experiment.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/perceval-probabilities/<github-handle>-<n>.patch`.
+
+<!-- current:start -->
+Current best: **7.037× speedup over the pin** · @rpinho. [Patch](best/rpinho-809.patch)
+<!-- current:end -->
+
+I submitted the current patch in [Quandela/Perceval #809](https://github.com/Quandela/Perceval/pull/809). The [patch source](https://github.com/Quandela/Perceval/commit/bd5339eeaec3be7cff8c920892688eb2bc3ab814) was first proposed on 2026-11-18. Credit to the Perceval contributors who wrote and maintained the pinned implementation. The source patch retains the upstream [license](LICENSE).
+
+The benchmark uses a mesh of Mach–Zehnder interferometers with two input photons and the SLOS backend. A second circuit exercises phase noise with a fixed compilation seed. See [the workload](benchmark.py).
+
+CI warms up each version once and takes the median of five timings. The ordered states, every probability bit and all reported performance fractions must match the pin. CI also runs pinned upstream tests. A submission must improve on the current best speedup by more than 5% in the same run.
+
+Run `tools/run_ci_local.sh candidate perceval-probabilities path/to/entry.patch` from the repository root.

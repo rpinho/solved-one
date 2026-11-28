@@ -1,0 +1,8 @@
+paper-qa==2026.8.12
+vcrpy==9.4.2
+fhlmi==1.11.0
+setuptools-scm==9.2.2
+litellm==1.84.1
+packaging==25.0
+coredis==5.7.0
+limits==5.8.0

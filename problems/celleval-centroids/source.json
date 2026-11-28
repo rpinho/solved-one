@@ -1,0 +1,12 @@
+{
+  "pin": "6928cf8bd7a706040ccfd13119e4085726dee64a",
+  "upstream": "ArcInstitute/cell-eval",
+  "paths": [
+    "src/cell_eval/metrics/_anndata.py",
+    "src/cell_eval/utils.py"
+  ],
+  "public_best": {
+    "commit": "509b6fbafa5490212fbd41bacdc3c04aae940bf5",
+    "url": "https://github.com/ArcInstitute/cell-eval/pull/250"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "pin": "3910d7314c6f2ff935fce0e86dfc90c8ec70fcda",
+  "upstream": "Quandela/Perceval",
+  "paths": [
+    "perceval/runtime/simulated_computer.py",
+    "perceval/components/experiment.py"
+  ],
+  "public_best": {
+    "commit": "bd5339eeaec3be7cff8c920892688eb2bc3ab814",
+    "url": "https://github.com/Quandela/Perceval/pull/809"
+  }
+}

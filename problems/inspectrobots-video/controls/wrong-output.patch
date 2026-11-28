@@ -1,0 +1,10 @@
+--- a/src/inspect_robots/_html.py
++++ b/src/inspect_robots/_html.py
+@@ -1846,3 +1846,7 @@
+ </html>
+ """
+     return document
++
++_original_render_html = render_html
++def render_html(*args, **kwargs):
++    return _original_render_html(*args, **kwargs).replace("<title>", "<title>Changed ")

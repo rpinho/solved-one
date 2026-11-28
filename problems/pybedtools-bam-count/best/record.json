@@ -1,0 +1,9 @@
+{
+  "name": "Speed up PyBedTools BAM counts",
+  "extension": "patch",
+  "active": "rpinho-438.patch",
+  "value": "32.222× speedup over the pin",
+  "holder": "@rpinho",
+  "settled": false,
+  "improvements": []
+}

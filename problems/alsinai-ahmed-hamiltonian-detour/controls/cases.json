@@ -1,0 +1,23 @@
+[
+  [
+    "missing-cycle-edge",
+    "missing-cycle-edge.json",
+    2,
+    false,
+    "invalid Hamiltonian cycle"
+  ],
+  [
+    "repeated-set-vertex",
+    "repeated-set-vertex.json",
+    2,
+    false,
+    "repeated set vertex"
+  ],
+  [
+    "equal-distances",
+    "equal-distances.json",
+    1,
+    false,
+    "equal detour distance"
+  ]
+]

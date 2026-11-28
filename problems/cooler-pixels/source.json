@@ -1,0 +1,12 @@
+{
+  "pin": "6a041d9c7a24e6589c156fe5b3054d433c4b3103",
+  "upstream": "open2c/cooler",
+  "paths": [
+    "src/cooler/api.py",
+    "src/cooler/core/_rangequery.py"
+  ],
+  "public_best": {
+    "commit": "9d027d5e14d9701c4a18658843d3471c3e985bab",
+    "url": "https://github.com/open2c/cooler/pull/547"
+  }
+}

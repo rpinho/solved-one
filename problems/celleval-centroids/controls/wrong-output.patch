@@ -1,0 +1,13 @@
+--- a/src/cell_eval/metrics/_anndata.py
++++ b/src/cell_eval/metrics/_anndata.py
+@@ -355,3 +355,10 @@
+             best_score = max(best_score, score)
+ 
+         return float(best_score)
++
++_original_centroid = ClusteringAgreement._centroid_ann
++def _wrong_centroid(*args, **kwargs):
++    centers = _original_centroid(*args, **kwargs).copy()
++    centers.X = centers.X + 1
++    return centers
++ClusteringAgreement._centroid_ann = staticmethod(_wrong_centroid)

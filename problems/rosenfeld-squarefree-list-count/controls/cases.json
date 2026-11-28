@@ -1,0 +1,16 @@
+[
+  [
+    "repeated-symbol",
+    "repeated-symbol.json",
+    2,
+    false,
+    "three distinct symbols"
+  ],
+  [
+    "short-list",
+    "short-list.json",
+    2,
+    false,
+    "exactly three symbols"
+  ]
+]

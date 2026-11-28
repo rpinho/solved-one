@@ -1,0 +1,16 @@
+[
+  [
+    "even-modulus",
+    "even-modulus.json",
+    2,
+    false,
+    "odd and distinct"
+  ],
+  [
+    "repeated-modulus",
+    "repeated-modulus.json",
+    2,
+    false,
+    "odd and distinct"
+  ]
+]

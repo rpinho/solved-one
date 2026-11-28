@@ -1,0 +1,11 @@
+{
+  "pin": "d5daa1f100dce3a7e6d2fb2e6fdfbe9bc6c9c7ed",
+  "upstream": "nipy/nibabel",
+  "paths": [
+    "nibabel/streamlines/tck.py"
+  ],
+  "public_best": {
+    "commit": "924d1c05d731e0e415177164dc1a9ff263d3636f",
+    "url": "https://github.com/nipy/nibabel/pull/1640"
+  }
+}

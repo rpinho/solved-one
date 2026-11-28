@@ -1,0 +1,8 @@
+{
+  "name": "Rosenfeld square-free words from lists",
+  "value": "No deficit through length 7 on a four-symbol alphabet",
+  "holder": "Matthieu Rosenfeld and Ricardo Pinho (paper and candidate sweep)",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": []
+}

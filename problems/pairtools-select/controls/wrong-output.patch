@@ -1,0 +1,10 @@
+--- a/pairtools/cli/select.py
++++ b/pairtools/cli/select.py
+@@ -258,3 +258,7 @@
+ 
+ if __name__ == "__main__":
+     select()
++
++_original_select = select_py
++def select_py(*args, **kwargs):
++    return _original_select(*args, **(kwargs | {"condition": "False"}))

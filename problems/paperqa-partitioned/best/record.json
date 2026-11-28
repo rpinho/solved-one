@@ -1,0 +1,9 @@
+{
+  "name": "Speed up partitioned PaperQA retrieval",
+  "extension": "patch",
+  "active": "rpinho-1375.patch",
+  "value": "12.692× speedup over the pin",
+  "holder": "@rpinho",
+  "settled": false,
+  "improvements": []
+}

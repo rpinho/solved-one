@@ -1,0 +1,9 @@
+{
+  "name": "Speed up NiBabel TCK writing",
+  "extension": "patch",
+  "active": "rpinho-1640.patch",
+  "value": "3.434× speedup over the pin",
+  "holder": "@rpinho",
+  "settled": false,
+  "improvements": []
+}

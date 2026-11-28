@@ -1,0 +1,16 @@
+[
+  [
+    "ordinary-perfect",
+    "ordinary-perfect.json",
+    2,
+    false,
+    "ell must be an integer"
+  ],
+  [
+    "composite-prime",
+    "composite-prime.json",
+    2,
+    false,
+    "distinct and prime"
+  ]
+]

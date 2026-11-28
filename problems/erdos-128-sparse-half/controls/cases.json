@@ -1,0 +1,23 @@
+[
+  [
+    "triangle",
+    "triangle.json",
+    2,
+    false,
+    "contains a triangle"
+  ],
+  [
+    "duplicate-edge",
+    "duplicate-edge.json",
+    2,
+    false,
+    "repeated edge"
+  ],
+  [
+    "odd-five-cycle",
+    "odd-five-cycle.json",
+    1,
+    false,
+    "minimum half density 0"
+  ]
+]

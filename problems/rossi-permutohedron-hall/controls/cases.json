@@ -1,0 +1,23 @@
+[
+  [
+    "wrong-rank",
+    "wrong-rank.json",
+    2,
+    false,
+    "wrong rank"
+  ],
+  [
+    "repeated-mask",
+    "repeated-mask.json",
+    2,
+    false,
+    "repeated mask"
+  ],
+  [
+    "normalized-obstruction",
+    "normalized-obstruction.json",
+    1,
+    false,
+    "924 selected and 114,576 neighbours"
+  ]
+]

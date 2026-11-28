@@ -1,0 +1,73 @@
+diff --git a/src/cell_eval/metrics/_anndata.py b/src/cell_eval/metrics/_anndata.py
+index 3353461..eba0287 100644
+--- a/src/cell_eval/metrics/_anndata.py
++++ b/src/cell_eval/metrics/_anndata.py
+@@ -17,6 +17,7 @@ from sklearn.metrics import (
+ )
+ 
+ from .._types import PerturbationAnndataPair
++from ..utils import _sparse_group_mean
+ 
+ logger = getLogger(__name__)
+ 
+@@ -294,18 +295,16 @@ class ClusteringAgreement:
+         if feats.dtype != np.dtype("float64"):
+             feats = feats.astype(np.float64)
+ 
+-        # Densify if required
+-        if issparse(feats):
+-            feats = feats.toarray()
+-
+         cats = cast(pd.Series, adata.obs[category_key]).values
+-        uniq, inv = np.unique(cats, return_inverse=True)
+-        centroids = np.zeros((uniq.size, feats.shape[1]), dtype=feats.dtype)
+-
+-        for i, cat in enumerate(uniq):
+-            mask = cats == cat
+-            if np.any(mask):
+-                centroids[i] = feats[mask].mean(axis=0)
++        if issparse(feats):
++            uniq, centroids = _sparse_group_mean(feats, np.asarray(cats))
++        else:
++            uniq = np.unique(cats)
++            centroids = np.zeros((uniq.size, feats.shape[1]), dtype=feats.dtype)
++            for i, cat in enumerate(uniq):
++                mask = cats == cat
++                if np.any(mask):
++                    centroids[i] = feats[mask].mean(axis=0)
+ 
+         adc = ad.AnnData(X=centroids)
+         adc.obs[category_key] = uniq
+diff --git a/src/cell_eval/utils.py b/src/cell_eval/utils.py
+index 981faf5..99dab73 100644
+--- a/src/cell_eval/utils.py
++++ b/src/cell_eval/utils.py
+@@ -10,6 +10,28 @@ from scipy.sparse import csc_matrix, csr_matrix
+ logger = logging.getLogger(__name__)
+ 
+ 
++def _sparse_group_mean(
++    matrix: csr_matrix | csc_matrix, groups: np.ndarray
++) -> tuple[np.ndarray, np.ndarray]:
++    """Average sparse rows by group without densifying the per-cell matrix.
++
++    Sums are accumulated in float64; floating input dtypes are kept in the result.
++    """
++    keys, inverse, counts = np.unique(groups, return_inverse=True, return_counts=True)
++    matrix = matrix.tocsr()
++    sums = np.zeros((keys.size, matrix.shape[1]), dtype=np.float64)
++    # Promote to float64 one row block at a time instead of copying all nonzeros.
++    for start in range(0, groups.size, 4096):
++        stop = min(start + 4096, groups.size)
++        membership = csr_matrix(
++            (np.ones(stop - start), (inverse[start:stop], np.arange(stop - start))),
++            shape=(keys.size, stop - start),
++        )
++        sums += (membership @ matrix[start:stop].astype(np.float64)).toarray()
++    dtype = matrix.dtype if np.issubdtype(matrix.dtype, np.floating) else np.float64
++    return keys, (sums / counts[:, None]).astype(dtype, copy=False)
++
++
+ def guess_is_lognorm(
+     adata: ad.AnnData,
+     epsilon: float = 1e-3,

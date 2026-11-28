@@ -1,0 +1,15 @@
+# Speed up Pyteomics q-values
+
+Speed up the finite-sample correction in `auxiliary.qvalues`. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/levitsky/pyteomics/tree/43055cccd5b866f702f2f59ff3166d26a0c57571). Edit only `pyteomics/auxiliary/target_decoy.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/pyteomics-qvalues/<github-handle>-<n>.patch`.
+
+<!-- current:start -->
+Current best: **3.033× speedup over the pin** · @rpinho. [Patch](best/rpinho-243.patch)
+<!-- current:end -->
+
+I submitted the current patch in [levitsky/pyteomics #243](https://github.com/levitsky/pyteomics/pull/243). The [patch source](https://github.com/levitsky/pyteomics/commit/3ee6a1664dc44cc5efdd6e064da712581335b5e6) was first proposed on 2026-11-18. Credit to the pyteomics contributors who wrote and maintained the pinned implementation. The source patch retains the upstream [license](LICENSE) and [notices](NOTICE).
+
+The benchmark ranks 10,000 synthetic target and decoy scores and computes corrected q-values with both documented formulas. See [the workload](benchmark.py).
+
+CI warms up each version once and takes the median of five timings. The ordered score, decoy and q-value records must match the pin in dtype, shape and bytes. CI also runs pinned upstream tests. A submission must improve on the current best speedup by more than 5% in the same run.
+
+Run `tools/run_ci_local.sh candidate pyteomics-qvalues path/to/entry.patch` from the repository root.

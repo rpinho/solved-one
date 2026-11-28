@@ -1,0 +1,12 @@
+{
+  "pin": "677b90858a36305d5092a02ed314b319f0a7eb34",
+  "upstream": "open2c/pairtools",
+  "paths": [
+    "pairtools/cli/select.py",
+    "pairtools/lib/select.py"
+  ],
+  "public_best": {
+    "commit": "e965b9f505a40457c319c639961e143663ac47b3",
+    "url": "https://github.com/open2c/pairtools/pull/289"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "Speed up Perceval strong simulation",
+  "extension": "patch",
+  "active": "rpinho-809.patch",
+  "value": "7.037× speedup over the pin",
+  "holder": "@rpinho",
+  "settled": false,
+  "improvements": []
+}

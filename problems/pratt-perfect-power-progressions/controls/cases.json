@@ -1,0 +1,23 @@
+[
+  [
+    "wrong-cube",
+    "wrong-cube.json",
+    2,
+    false,
+    "does not equal"
+  ],
+  [
+    "nonprimitive",
+    "nonprimitive.json",
+    2,
+    false,
+    "gcd"
+  ],
+  [
+    "allowed-odd-square",
+    "allowed-odd-square.json",
+    1,
+    false,
+    "stated exception"
+  ]
+]

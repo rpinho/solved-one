@@ -1,0 +1,11 @@
+{
+  "pin": "43055cccd5b866f702f2f59ff3166d26a0c57571",
+  "upstream": "levitsky/pyteomics",
+  "paths": [
+    "pyteomics/auxiliary/target_decoy.py"
+  ],
+  "public_best": {
+    "commit": "3ee6a1664dc44cc5efdd6e064da712581335b5e6",
+    "url": "https://github.com/levitsky/pyteomics/pull/243"
+  }
+}

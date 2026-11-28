@@ -1,0 +1,15 @@
+# Speed up dense Cooler contact windows
+
+Speed up dense, unbalanced window queries on a symmetric-upper Cooler contact map. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/open2c/cooler/tree/6a041d9c7a24e6589c156fe5b3054d433c4b3103). Edit only `src/cooler/api.py`, `src/cooler/core/_rangequery.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/cooler-dense/<github-handle>-<n>.patch`.
+
+<!-- current:start -->
+Current best: **16.790× speedup over the pin** · @rpinho. [Patch](best/rpinho-547.patch)
+<!-- current:end -->
+
+I submitted the current patch in [open2c/cooler #547](https://github.com/open2c/cooler/pull/547). The [patch source](https://github.com/open2c/cooler/commit/9d027d5e14d9701c4a18658843d3471c3e985bab) was first proposed on 2026-11-18. Credit to [Nezar Abdennur, Leonid Mirny](https://github.com/open2c/cooler/blob/6a041d9c7a24e6589c156fe5b3054d433c4b3103/README.md) and the Cooler contributors who wrote and maintained the pinned implementation. The source patch retains the upstream [license](LICENSE).
+
+The benchmark creates a 1.5-million-bin Hi-C map with diagonal and off-diagonal contacts. It queries 64 windows and their transposed counterparts. See [the workload](benchmark.py).
+
+CI warms up each version once and takes the median of five timings. Every matrix must match the pin in dtype, shape, order and bytes. CI also runs pinned upstream tests. A submission must improve on the current best speedup by more than 5% in the same run.
+
+Run `tools/run_ci_local.sh candidate cooler-dense path/to/entry.patch` from the repository root.

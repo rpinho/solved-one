@@ -1,0 +1,11 @@
+{
+  "pin": "5245d5d315fdcaf79dcb2a5468fecb650fdc177f",
+  "upstream": "spglib/spglib",
+  "paths": [
+    "src/symmetry.c"
+  ],
+  "public_best": {
+    "commit": "5666016b3c3774b4cdd8e2cc8e5ddd840cf572d0",
+    "url": "https://github.com/spglib/spglib/pull/653"
+  }
+}

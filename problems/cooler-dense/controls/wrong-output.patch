@@ -1,0 +1,15 @@
+--- a/src/cooler/api.py
++++ b/src/cooler/api.py
+@@ -842,3 +842,12 @@
+             arr = arr * np.outer(bias1, bias2)
+ 
+         return arr
++
++_original_matrix = matrix
++def matrix(*args, **kwargs):
++    result = _original_matrix(*args, **kwargs)
++    if isinstance(result, pd.DataFrame):
++        result["count"] = result["count"] * 2
++    else:
++        result = result * 2
++    return result

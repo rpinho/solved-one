@@ -1,0 +1,12 @@
+--- a/nibabel/streamlines/tck.py
++++ b/nibabel/streamlines/tck.py
+@@ -493,3 +493,9 @@
+         info += '\n'
+         info += '\n'.join(f'{k}: {v}' for k, v in hdr.items() if not k.startswith('_'))
+         return info
++
++_original_save = TckFile.save
++def _save_without_points(self, fileobj):
++    copy = TckFile(self.tractogram[:0], self.header.copy())
++    return _original_save(copy, fileobj)
++TckFile.save = _save_without_points

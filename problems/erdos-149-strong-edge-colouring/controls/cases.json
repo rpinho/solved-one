@@ -1,0 +1,30 @@
+[
+  [
+    "self-loop",
+    "self-loop.json",
+    2,
+    false,
+    "loop or repeated"
+  ],
+  [
+    "endpoint-outside",
+    "endpoint-outside.json",
+    2,
+    false,
+    "endpoint"
+  ],
+  [
+    "edge-deletion",
+    "edge-deletion.json",
+    1,
+    false,
+    "colouring exists"
+  ],
+  [
+    "edgeless",
+    "edgeless.json",
+    1,
+    false,
+    "strong 0-colouring exists"
+  ]
+]

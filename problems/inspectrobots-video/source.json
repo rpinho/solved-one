@@ -1,0 +1,11 @@
+{
+  "pin": "772019598e42ccc7921a043dee3a2ea2692020ea",
+  "upstream": "robocurve/inspect-robots",
+  "paths": [
+    "src/inspect_robots/_html.py"
+  ],
+  "public_best": {
+    "commit": "45bf1507aef8ac8a7f0a52cd64b1e94cdca91d09",
+    "url": "https://github.com/robocurve/inspect-robots/pull/622"
+  }
+}

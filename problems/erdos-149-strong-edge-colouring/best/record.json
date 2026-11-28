@@ -1,0 +1,8 @@
+{
+  "name": "Erdős #149, strong edge colouring",
+  "value": "20 colours attained at maximum degree 4",
+  "holder": "Erdős–Nešetřil five-cycle construction",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": []
+}

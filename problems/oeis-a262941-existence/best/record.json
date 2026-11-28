@@ -1,0 +1,8 @@
+{
+  "name": "Quartic, scaled square and positive triangular number",
+  "value": "No counterexample below 200,000,001",
+  "holder": "Ricardo Pinho (Sun sweep)",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": []
+}

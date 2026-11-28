@@ -1,0 +1,23 @@
+[
+  [
+    "repeated-vertex",
+    "repeated-vertex.json",
+    2,
+    false,
+    "must partition"
+  ],
+  [
+    "excess-degree",
+    "excess-degree.json",
+    2,
+    false,
+    "twice the maximum degree"
+  ],
+  [
+    "one-edge-removed",
+    "one-edge-removed.json",
+    1,
+    false,
+    "at least 33 independent transversals"
+  ]
+]

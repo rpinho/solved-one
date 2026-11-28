@@ -1,0 +1,8 @@
+--- a/COPYING
++++ b/COPYING
+@@ -218,3 +218,5 @@
+ 
+ is courtesy of the University of Massachusetts Medical School, also released
+ under the PDDL.
++
++Control edit outside the implementation.

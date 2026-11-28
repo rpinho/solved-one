@@ -1,0 +1,11 @@
+{
+  "pin": "c692d0dfeac4a0296599f7fe21a253a58b7ac12a",
+  "upstream": "Future-House/paper-qa",
+  "paths": [
+    "src/paperqa/llms.py"
+  ],
+  "public_best": {
+    "commit": "89b1955ee59260e22470573325ac3e3ef9e4a9c2",
+    "url": "https://github.com/Future-House/paper-qa/pull/1375"
+  }
+}

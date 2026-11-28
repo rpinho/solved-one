@@ -1,0 +1,11 @@
+--- a/pybedtools/bedtool.py
++++ b/pybedtools/bedtool.py
+@@ -4003,3 +4003,8 @@
+     import doctest
+ 
+     doctest.testmod(optionflags=doctest.ELLIPSIS | doctest.NORMALIZE_WHITESPACE)
++
++_original_count = BedTool.count
++def _undercount(self):
++    return _original_count(self) - 1
++BedTool.count = _undercount

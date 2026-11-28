@@ -1,0 +1,10 @@
+--- a/src/symmetry.c
++++ b/src/symmetry.c
+@@ -898,6 +898,7 @@
+     debug_print("get_lattice_symmetry:\n");
+ 
+     lattice_sym.size = 0;
++    return lattice_sym;
+ 
+     aperiodic_axis = cell->aperiodic_axis;
+ 

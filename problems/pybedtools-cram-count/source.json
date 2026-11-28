@@ -1,0 +1,11 @@
+{
+  "pin": "efb8534c11ca6b45a6cd173ff3b3d1bf754e34a1",
+  "upstream": "daler/pybedtools",
+  "paths": [
+    "pybedtools/bedtool.py"
+  ],
+  "public_best": {
+    "commit": "a9d53c732c765df873e1bbba38363c9cec6460d6",
+    "url": "https://github.com/daler/pybedtools/pull/438"
+  }
+}

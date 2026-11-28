@@ -1,0 +1,13 @@
+--- a/perceval/runtime/simulated_computer.py
++++ b/perceval/runtime/simulated_computer.py
+@@ -379,3 +379,10 @@
+     class_serial_members_write=_save_simulated_computer,
+     class_serial_members_read=_load_simulated_computer,
+ )
++
++_original_probs = SimulatedComputer.probs
++def _wrong_probs(self, *args, **kwargs):
++    result = _original_probs(self, *args, **kwargs)
++    result["global_perf"] *= 0.5
++    return result
++SimulatedComputer.probs = _wrong_probs
