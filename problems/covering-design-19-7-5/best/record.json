@@ -3,7 +3,7 @@
   "value": "703",
   "holder": "Dietmar Pree",
   "extension": "json",
-  "active": null,
+  "active": "certificate.json",
   "improvements": [],
   "family": "covering-design",
   "params": {
@@ -12,8 +12,7 @@
     "t": 5
   },
   "source": "https://doi.org/10.5281/zenodo.24119701",
-  "data_licence": "withheld",
-  "certificate": "withheld",
+  "data_licence": "CC BY 4.0, La Jolla Coverings Repository, Daniel Gordon, https://doi.org/10.5281/zenodo.24119701",
   "objective": {
     "sense": "min",
     "threshold": "703"

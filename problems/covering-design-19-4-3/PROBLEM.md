@@ -13,7 +13,7 @@ contain exactly 4 distinct points. Every 3-element subset of the point set
 must be contained in at least one block. The score is the number of blocks.
 
 <!-- current:start -->
-Current best: **258** · Adolf Muehl and Dietmar Pree. [Source](https://doi.org/10.5281/zenodo.24119701). The incumbent certificate is withheld.
+Current best: **258** · Adolf Muehl and Dietmar Pree. [Certificate](best/certificate.json)
 <!-- current:end -->
 
 ## Certificate
@@ -25,4 +25,4 @@ that their union has size `binom(19,3)`.
 
 ## Source
 
-The La Jolla Coverings Repository archive, maintained by Daniel M. Gordon, credits **Adolf Muehl and Dietmar Pree**. [Version 1.2.1 source bounds and block lists](https://doi.org/10.5281/zenodo.24119701).
+The La Jolla Coverings Repository archive, maintained by Daniel M. Gordon, credits **Adolf Muehl and Dietmar Pree**. [Version 1.2.1 source bounds and block lists](https://doi.org/10.5281/zenodo.24119701). The archived block list is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Certificate attribution](best/ATTRIBUTION.md).
