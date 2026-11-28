@@ -23,12 +23,14 @@ case "$origin" in
     *) echo "Set origin to the GitHub repo or your GitHub fork." >&2; exit 1 ;;
 esac
 remote_repo="${remote_repo%.git}"
-target="$(gh repo view "$remote_repo" --json nameWithOwner,parent --jq '.parent.nameWithOwner // .nameWithOwner')"
+repos="$(gh repo view "$remote_repo" --json nameWithOwner,parent \
+    --jq '[.nameWithOwner, (.parent.nameWithOwner // .nameWithOwner)] | @tsv')"
+IFS=$'\t' read -r remote_repo target <<< "$repos"
 login="$(gh api user --jq .login)"
 [[ "$target" =~ ^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$ ]]
 [[ "$login" =~ ^[A-Za-z0-9]([A-Za-z0-9-]{0,37}[A-Za-z0-9])?$ ]]
-git fetch --no-tags "https://github.com/$target.git" main
-if [[ "$(git rev-parse HEAD)" != "$(git rev-parse FETCH_HEAD)" ]]; then
+upstream_head="$(gh api "repos/$target/git/ref/heads/main" --jq .object.sha)"
+if [[ "$(git rev-parse HEAD)" != "$upstream_head" ]]; then
     echo "Check out the current upstream main commit, then retry." >&2
     exit 1
 fi
@@ -48,5 +50,6 @@ head="$branch"
 if [[ "$remote_repo" != "$target" ]]; then
     head="${remote_repo%%/*}:$branch"
 fi
+printf -v body 'Submission: `%s`. Local verifier passed.' "$destination"
 gh pr create --repo "$target" --base main --head "$head" \
-    --title "Submit $slug witness" --body "Submission: `$destination`. Local verifier passed."
+    --title "Submit $slug witness" --body "$body"
