@@ -66,8 +66,10 @@ def patched_files(source, patch, allowed, work):
     with tempfile.TemporaryDirectory(dir=work) as temp:
         checkout = Path(temp) / "checkout"
         shutil.copytree(source, checkout, symlinks=True)
-        git(checkout, "update-index", "--refresh")
-        git(checkout, "apply", "--index", "--whitespace=error", str(patch))
+        if b"GIT binary patch" in patch.read_bytes().splitlines():
+            raise CheckError("expected a text patch, not a Git binary patch")
+        # Inspect the index before materializing any candidate files.
+        git(checkout, "apply", "--cached", "--whitespace=error", str(patch))
         fields = git(checkout, "diff", "--cached", "--raw", "-z", "--no-renames").split(b"\0")
         edits = list(zip(fields[0:-1:2], fields[1:-1:2]))
         if not edits or any(
@@ -75,7 +77,10 @@ def patched_files(source, patch, allowed, work):
             or path.decode() not in allowed for header, path in edits
         ):
             raise CheckError("patch must only modify listed regular implementation files")
-        return {path: (checkout / path).read_bytes() for path in allowed}
+        contents = {path: git(checkout, "show", f":{path}") for path in allowed}
+        if any(b"\0" in data for data in contents.values()):
+            raise CheckError("patched implementation must be text")
+        return contents
 
 
 def ensure_image(timeout):
