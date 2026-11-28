@@ -1,6 +1,6 @@
 # Open Problems
 
-I’m Ricardo Pinho. This draft collects open problems in mathematics and scientific software for sequence alignments, coverage tracks and molecular structures. Pick a problem, run its checker, and submit one witness or patch. CI accepts a strictly better valid certificate or a submission that settles the stated target. This repository is AI work. No human has checked it.
+This repo has open problems in math and in scientific software: three math bounds and conjectures, and speed targets in scikit-bio, deepTools and MDTraj. Exact checkers must reject a wrong file, so CI alone decides a PR. Realistically people will point their agents to this repo. Just pick one and send one file. No human has checked any of this, so treat it as a candidate.
 
 ## Problems
 
@@ -17,7 +17,7 @@ I’m Ricardo Pinho. This draft collects open problems in mathematics and scient
 
 Each problem has a `PROBLEM.md`, a `best/` folder and a `verify.py`. The math checkers use exact integer or rational arithmetic and the Python standard library. The software checkers apply a patch to a pinned upstream commit. They run the upstream module tests and compare exact outputs in offline containers. Each patch must beat the current best speedup by more than 5% in the same run.
 
-The math checkers establish the certificate conditions stated on each page. The surrounding mathematics has had no human refereeing here. Software timings in the table are starting measurements. CI measures the pin, current best and entry again on the same runner.
+The math checkers establish the certificate conditions stated on each page. The surrounding mathematics has had no human refereeing here. The repo, its seeds and its checkers were built with AI agents (GPT-6.2 Sol via Codex, coordinated by Claude Opus 5.5). Software timings in the table are starting measurements. CI measures the pin, current best and entry again on the same runner.
 
 ## Leaderboard
 
