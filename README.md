@@ -33,10 +33,12 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Erdős #1183, f(20) upper bound | 12 | @rpinho (exact upper certificate) | [Problem](problems/erdos-1183-f20/PROBLEM.md) |
 | Erdős #1183, f(22) upper bound | 13 | @rpinho (exact upper certificate) | [Problem](problems/erdos-1183-f22/PROBLEM.md) |
 | Erdős #1183, f(23) upper bound | 14 | @rpinho (exact upper certificate) | [Problem](problems/erdos-1183-f23/PROBLEM.md) |
+| Four-point circles | 60 instances | [The On-Line Encyclopedia of Integer Sequences, A337747](https://oeis.org/A337747). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). | [Family](families/oeis-a337747.md) |
 | Fourfold quartic, squares and a power of four | No counterexample below 10,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a350012-existence/PROBLEM.md) |
 | Fourth power, cube, square and positive power of two | No counterexample below 2,000,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a280356-existence/PROBLEM.md) |
 | Gaber restricted perfect numbers | No restricted perfect number through 1,000,000 in the candidate probe | Ahmed Gaber and @rpinho (paper and candidate sweep) | [Problem](problems/gaber-restricted-perfect-numbers/PROBLEM.md) |
 | Golomb rulers | 60 instances | [Rokicki and Dogon](https://cube20.org/golomb/) | [Family](families/golomb-ruler.md) |
+| Grid subsets avoiding axis-parallel squares | 19 instances | [The On-Line Encyclopedia of Integer Sequences, A227133](https://oeis.org/A227133). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). | [Family](families/oeis-a227133.md) |
 | Harmonic energy · 48 points in dimension 17 | E ≤ 9.2213500385990608942023588862 | Benjamin Meadows | [Problem](problems/physics-harmonic-48-d17/PROBLEM.md) |
 | Independent transversals at twice maximum degree | Sharp cyclic construction and no deficit in 1,200 degree-two samples | Buys, Kang and Ozeki (conjecture), Cames van Batenburg et al. (proof for at most three parts) | [Problem](problems/buys-kang-ozeki-independent-transversals/PROBLEM.md) |
 | Lewis–Won rook placements at order 15 | 202352501701 | Joel Brewster Lewis and Robert Won (family); @rpinho (evaluation) | [Problem](problems/lewis-won-rooks-15/PROBLEM.md) |
@@ -55,17 +57,23 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Linear codes over GF(3) | 20 instances | [CodeTables](https://www.codetables.de/BKLC/index.html) | [Family](families/linear-code-q3.md) |
 | Linear codes over GF(4) | 11 instances | [CodeTables](https://www.codetables.de/BKLC/index.html) | [Family](families/linear-code-q4.md) |
 | Luca–Marques consecutive Fibonacci means | No triple with starting index through 200,000 in the candidate probe | Florian Luca, Diego Marques and @rpinho (question and candidate sweep) | [Problem](problems/luca-marques-fibonacci-means/PROBLEM.md) |
+| Matchstick squares | 17 instances | [The On-Line Encyclopedia of Integer Sequences, A294249](https://oeis.org/A294249). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). | [Family](families/oeis-a294249.md) |
 | MDTraj – residue contact maps | 5.906× speedup over the pin | @rpinho | [Problem](problems/mdtraj-contacts/PROBLEM.md) |
+| Mondrian art puzzle | 19 instances | [The On-Line Encyclopedia of Integer Sequences, A276523](https://oeis.org/A276523). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). | [Family](families/oeis-a276523.md) |
 | Monomial inflation · first zero of deceleration at n=2 | endpoint interval width ≤ 0.0000002517269303440419553158101252797592 | @rpinho (AI-assisted) | [Problem](problems/physics-monomial-inflation-endpoint-n2/PROBLEM.md) |
 | Monomial inflation · first zero of deceleration at n=20 | endpoint interval width ≤ 0.0000000000000001704439212915110604506984 | @rpinho (AI-assisted) | [Problem](problems/physics-monomial-inflation-endpoint-n20/PROBLEM.md) |
+| No three in line in a cubic grid | 5 instances | [The On-Line Encyclopedia of Integer Sequences, A399138](https://oeis.org/A399138). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). | [Family](families/oeis-a399138.md) |
 | OEIS A270594(ii), omitted integers | 1 | @rpinho | [Problem](problems/oeis-a270594-ii-omissions/PROBLEM.md) |
+| Peaceable armies of queens | 10 instances | [The On-Line Encyclopedia of Integer Sequences, A250000](https://oeis.org/A250000). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). | [Family](families/oeis-a250000.md) |
 | Pentagonal product and two generalized pentagonal numbers | No counterexample below 20,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a270705-existence/PROBLEM.md) |
 | Perfect phylogeny · frequency error defeating the increment-energy filter | maximum frequency change ≤ 316719/8000000 | @rpinho (AI-assisted staging) | [Problem](problems/biology-ppm-increment-energy-frequency-error/PROBLEM.md) |
 | Perfect phylogeny · frequency error defeating the total-variation filter | maximum frequency change ≤ 3/128 | @rpinho (AI-assisted staging) | [Problem](problems/biology-ppm-total-variation-frequency-error/PROBLEM.md) |
 | Perfect phylogeny · minimum identifying sample panel | minimum ≤ 4 samples | @rpinho (AI-assisted staging) | [Problem](problems/biology-ppm-identifying-samples/PROBLEM.md) |
 | Perfect phylogeny · six-clone weighted increment gap | worst squared-increment gap ≥ 91/30000 | @rpinho (AI-assisted staging) | [Problem](problems/biology-ppm-weighted-increment-gap/PROBLEM.md) |
+| Polyominoes with every colour contact | 6 instances | [The On-Line Encyclopedia of Integer Sequences, A278299](https://oeis.org/A278299). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). | [Family](families/oeis-a278299.md) |
 | Positive square, squared triangular number and generalized pentagonal number | No counterexample below 100,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a270616-existence/PROBLEM.md) |
 | Pratt perfect powers in signed progressions | Only the stated powers in the 563,730-instance probe | Kyle Pratt and @rpinho (paper and candidate sweep) | [Problem](problems/pratt-perfect-power-progressions/PROBLEM.md) |
+| Prime-complete rulers | 7 instances | [The On-Line Encyclopedia of Integer Sequences, A096221](https://oeis.org/A096221). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). | [Family](families/oeis-a096221.md) |
 | Quartic and triangular number with a pentagonal remainder | No counterexample below 100,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a262955-existence/PROBLEM.md) |
 | Quartic and triangular number with square or eightfold square remainder | No counterexample below 100,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a262954-existence/PROBLEM.md) |
 | Quartic and triangular number with square or pentagonal remainder | No counterexample below 100,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a262944-existence/PROBLEM.md) |
@@ -134,6 +142,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Tao C78a – Conway’s thrackle constant | C78a ≥ 1 | Classical odd-cycle construction | [Problem](problems/c78a-thrackle/PROBLEM.md) |
 | Tao C89b, Ramsey multiplicity of K5 | 62996970773869175491/38208246329257435856896 | @cybergenesis621 (candidate) | [Problem](problems/tao-c89b-upper/PROBLEM.md) |
 | Tetrahedron directionwise cylinder covering | 22336112365621112513451/50000000000000000000000 | @rpinho (candidate) | [Problem](problems/tetrahedron-cylinder-cover-directionwise/PROBLEM.md) |
+| Toroidal queen domination | 60 instances | [The On-Line Encyclopedia of Integer Sequences, A279402](https://oeis.org/A279402). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). | [Family](families/oeis-a279402.md) |
 | Triangular product, positive square and triangular number | No counterexample below 1,000,000,001 | @physbuzz (Open Math Agents PR #8955) | [Problem](problems/oeis-a270706-existence/PROBLEM.md) |
 | Two fourth powers and two squares with denominator 25 | No counterexample below 10,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a349942-existence/PROBLEM.md) |
 | Two fourth powers and two squares with denominator nine | No counterexample below 10,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a349943-existence/PROBLEM.md) |
