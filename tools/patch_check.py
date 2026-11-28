@@ -143,6 +143,31 @@ def build_pin(source, project, installed, work, image, timeout):
     run(args, image, timeout, binds, build=True)
 
 
+def parse_measurements(raw):
+    try:
+        result = json.loads(raw)
+    except ValueError as exc:
+        raise CheckError("missing or invalid benchmark measurements") from exc
+    if type(result) is not dict or set(result) != {"ns", "hashes", "tests"}:
+        raise CheckError("missing or invalid benchmark measurements")
+    times, digests, suites = result["ns"], result["hashes"], result["tests"]
+    if type(times) is not list or len(times) != 5 or any(type(t) is not int or t <= 0 for t in times):
+        raise CheckError("invalid timing samples")
+    if (type(digests) is not list or len(digests) != 6
+            or any(type(row) is not dict or not row or any(
+                type(h) is not str or not re.fullmatch(r"[0-9a-f]{64}", h) for h in row.values()
+            ) for row in digests)):
+        raise CheckError("invalid output digests")
+    if type(suites) is not dict or not suites:
+        raise CheckError("invalid test measurements")
+    for counts in suites.values():
+        if (type(counts) is not dict or set(counts) != {"count", "exit", "skipped"}
+                or any(type(v) is not int for v in counts.values())
+                or not 0 <= counts["skipped"] <= counts["count"]):
+            raise CheckError("invalid test measurements")
+    return result
+
+
 def benchmark(problem, installed, work, image, timeout):
     if image:
         # Each variant gets only its own installed files and the trusted workload.
@@ -156,15 +181,7 @@ def benchmark(problem, installed, work, image, timeout):
         binds = []
         args = ["run", problem.name, str(problem / "benchmark.py"), str(installed), str(work)]
     proc = run(args, image, timeout, binds)
-    try:
-        result = json.loads(proc.stdout)
-        if (len(result["ns"]) != 5 or any(type(ns) is not int or ns <= 0 for ns in result["ns"])
-                or len(result["hashes"]) != 6
-                or any(not hashes or any(not re.fullmatch(r"[0-9a-f]{64}", h) for h in hashes.values())
-                       for hashes in result["hashes"])):
-            raise ValueError
-    except (KeyError, ValueError, TypeError, AttributeError) as exc:
-        raise CheckError("missing or invalid benchmark measurements") from exc
+    result = parse_measurements(proc.stdout)
     if any(counts["exit"] for counts in result["tests"].values()):
         print(proc.stderr.decode(errors="replace")[-2800:], file=sys.stderr)
     return result
