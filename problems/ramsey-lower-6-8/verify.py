@@ -35,6 +35,9 @@ def contains_clique(graph, target, transitive=False):
 
 
 def verify(params, certificate):
+    if type(certificate) is not dict or certificate.keys() not in (
+            {"vertices", "red_distances"}, {"vertices", "red_rows_hex"}):
+        raise ValueError("expected vertices and exactly one red graph representation")
     n = certificate["vertices"]
     if type(n) is not int or not 2 <= n <= 4096:
         raise ValueError("invalid graph order")

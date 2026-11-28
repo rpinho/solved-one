@@ -19,5 +19,12 @@
     2,
     false,
     "forbidden blue clique"
+  ],
+  [
+    "two graph representations",
+    "ambiguous-graph.json",
+    2,
+    false,
+    "expected vertices and exactly one red graph representation"
   ]
 ]
