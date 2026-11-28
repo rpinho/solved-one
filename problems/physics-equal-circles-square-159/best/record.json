@@ -1,0 +1,19 @@
+{
+  "name": "Equal circles · 159 in a square of side length 1",
+  "value": "r ≥ 0.041114183403621522",
+  "holder": "P.G. Szabó, E. Specht",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "equal-circles-square",
+  "params": {
+    "N": 159
+  },
+  "source": "https://www.packomania.com/csq/#csq159",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.041114183403621522"
+  }
+}

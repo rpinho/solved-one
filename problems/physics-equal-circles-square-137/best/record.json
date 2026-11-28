@@ -1,0 +1,19 @@
+{
+  "name": "Equal circles · 137 in a square of side length 1",
+  "value": "r ≥ 0.044293023545500000",
+  "holder": "P.G. Szabó, E. Specht",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "equal-circles-square",
+  "params": {
+    "N": 137
+  },
+  "source": "https://www.packomania.com/csq/#csq137",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.044293023545500000"
+  }
+}

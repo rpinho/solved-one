@@ -1,0 +1,19 @@
+{
+  "name": "Equal circles · 133 in a square of side length 1",
+  "value": "r ≥ 0.044609641579668271",
+  "holder": "Wenqi Huang, Tao Ye",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "equal-circles-square",
+  "params": {
+    "N": 133
+  },
+  "source": "https://www.packomania.com/csq/#csq133",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.044609641579668271"
+  }
+}

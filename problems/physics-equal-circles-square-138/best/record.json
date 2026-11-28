@@ -1,0 +1,19 @@
+{
+  "name": "Equal circles · 138 in a square of side length 1",
+  "value": "r ≥ 0.044032136192748985",
+  "holder": "Wenqi Huang, Tao Ye",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "equal-circles-square",
+  "params": {
+    "N": 138
+  },
+  "source": "https://www.packomania.com/csq/#csq138",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.044032136192748985"
+  }
+}

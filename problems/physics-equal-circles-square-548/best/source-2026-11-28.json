@@ -1,0 +1,14 @@
+{
+  "source_url": "https://www.packomania.com/csq/#csq548",
+  "table_sha256": "1376f2ae8363062ba7e8dca01a104b1b6ccdd6ff9199d574260821dbde720e8d",
+  "table_updated": "05-Nov-2026",
+  "published_value": "0.022457682636",
+  "references": "[36]",
+  "fetched_utc": "2026-11-28",
+  "holder": "Moki & Julio",
+  "coordinate_url": "https://github.com/Hashirama1337s/moki-julio-circle-packing/blob/64aa00c815b1dc974e6b054ae506d114b2452e78/certificates/csq_part1.zip",
+  "coordinate_sha256": "ec3c1f9e81e42f367a29640d57bc3c264ec9c4428141e24f005e44f4589faded",
+  "coordinate_format": "moki",
+  "batch": "reserve",
+  "coordinate_archive_member": "csq_548.txt"
+}

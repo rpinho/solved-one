@@ -1,0 +1,19 @@
+{
+  "name": "Equal circles · 161 in a square of side length 1",
+  "value": "r ≥ 0.041010347768501000",
+  "holder": "Simon Gravel",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "equal-circles-square",
+  "params": {
+    "N": 161
+  },
+  "source": "https://www.packomania.com/csq/#csq161",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.041010347768501000"
+  }
+}

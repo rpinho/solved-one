@@ -1,0 +1,19 @@
+{
+  "name": "Equal circles · 168 in a square of side length 1",
+  "value": "r ≥ 0.040102400733939113",
+  "holder": "Wenqi Huang, Tao Ye / David W. Cantrell",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "equal-circles-square",
+  "params": {
+    "N": 168
+  },
+  "source": "https://www.packomania.com/csq/#csq168",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.040102400733939113"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Equal circles · 155 in a square of side length 1",
+  "value": "r ≥ 0.041438039286000000",
+  "holder": "Wenqi Huang, Tao Ye / David W. Cantrell",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "equal-circles-square",
+  "params": {
+    "N": 155
+  },
+  "source": "https://www.packomania.com/csq/#csq155",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.041438039286000000"
+  }
+}

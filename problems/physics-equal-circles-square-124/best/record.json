@@ -1,0 +1,19 @@
+{
+  "name": "Equal circles · 124 in a square of side length 1",
+  "value": "r ≥ 0.046099752156500000",
+  "holder": "David W. Cantrell",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "equal-circles-square",
+  "params": {
+    "N": 124
+  },
+  "source": "https://www.packomania.com/csq/#csq124",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.046099752156500000"
+  }
+}

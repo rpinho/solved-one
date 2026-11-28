@@ -1,0 +1,23 @@
+# Equal circles · 123 in a square of side length 1
+
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/physics-equal-circles-square-123/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate physics-equal-circles-square-123 path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
+Pack 123 equal circles in a square of side length 1, with disjoint interiors. Maximize their common radius. Contact is allowed.
+
+<!-- current:start -->
+Current best: **r ≥ 0.046348795248500000** · David W. Cantrell. [Source](https://www.packomania.com/csq/#csq123). The incumbent certificate is withheld.
+<!-- current:end -->
+
+## Sources and credit
+
+Packomania gives radius 0.046348795249 to 12 decimal places and credits David W. Cantrell ([24]). [Table row](https://www.packomania.com/csq/#csq123) · [Original coordinates](https://www.packomania.com/csq/txt/csq123.txt).
+
+## Submission
+
+Submit `centres`, a JSON array of 123 points with 2 integer coordinates each on the 10⁻³⁶ grid. The origin is the centre of the container. The checker uses integer wall and pairwise distance tests to compute a radius rounded down to 18 decimal places. An improvement must have a strictly larger certified radius.

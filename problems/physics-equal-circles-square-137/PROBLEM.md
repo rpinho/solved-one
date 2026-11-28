@@ -1,0 +1,23 @@
+# Equal circles · 137 in a square of side length 1
+
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/physics-equal-circles-square-137/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate physics-equal-circles-square-137 path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
+Pack 137 equal circles in a square of side length 1, with disjoint interiors. Maximize their common radius. Contact is allowed.
+
+<!-- current:start -->
+Current best: **r ≥ 0.044293023545500000** · P.G. Szabó, E. Specht. [Source](https://www.packomania.com/csq/#csq137). The incumbent certificate is withheld.
+<!-- current:end -->
+
+## Sources and credit
+
+Packomania gives radius 0.044293023546 to 12 decimal places and credits P.G. Szabó, E. Specht ([22]). [Table row](https://www.packomania.com/csq/#csq137) · [Original coordinates](https://www.packomania.com/csq/txt/csq137.txt).
+
+## Submission
+
+Submit `centres`, a JSON array of 137 points with 2 integer coordinates each on the 10⁻³⁶ grid. The origin is the centre of the container. The checker uses integer wall and pairwise distance tests to compute a radius rounded down to 18 decimal places. An improvement must have a strictly larger certified radius.

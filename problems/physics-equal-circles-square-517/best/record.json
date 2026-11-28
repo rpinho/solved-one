@@ -1,0 +1,14 @@
+{
+  "name": "Equal circles · 517 in a square of side length 1",
+  "value": "r ≥ 0.023107232216683433",
+  "holder": "Moki & Julio",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "equal-circles-square",
+  "params": {
+    "N": 517
+  },
+  "source": "https://www.packomania.com/csq/#csq517",
+  "data_licence": "CC-BY-4.0 (Moki & Julio)"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Equal circles · 160 in a square of side length 1",
+  "value": "r ≥ 0.041044595830500999",
+  "holder": "David W. Cantrell",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "equal-circles-square",
+  "params": {
+    "N": 160
+  },
+  "source": "https://www.packomania.com/csq/#csq160",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.041044595830500999"
+  }
+}

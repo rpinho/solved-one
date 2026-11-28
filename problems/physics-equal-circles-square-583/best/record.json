@@ -1,0 +1,14 @@
+{
+  "name": "Equal circles · 583 in a square of side length 1",
+  "value": "r ≥ 0.021811312329610547",
+  "holder": "Moki & Julio",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "equal-circles-square",
+  "params": {
+    "N": 583
+  },
+  "source": "https://www.packomania.com/csq/#csq583",
+  "data_licence": "CC-BY-4.0 (Moki & Julio)"
+}

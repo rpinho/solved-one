@@ -1,0 +1,19 @@
+{
+  "name": "Equal circles · 172 in a square of side length 1",
+  "value": "r ≥ 0.039363165908500999",
+  "holder": "Xiangjing Lai, Jin-Kao Hao, Renbin Xiao, Fred Glover",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "equal-circles-square",
+  "params": {
+    "N": 172
+  },
+  "source": "https://www.packomania.com/csq/#csq172",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.039363165908500999"
+  }
+}

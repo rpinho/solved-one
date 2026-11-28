@@ -1,0 +1,19 @@
+{
+  "name": "Equal circles · 147 in a square of side length 1",
+  "value": "r ≥ 0.042446991404500999",
+  "holder": "Wenqi Huang, Tao Ye / David W. Cantrell",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "equal-circles-square",
+  "params": {
+    "N": 147
+  },
+  "source": "https://www.packomania.com/csq/#csq147",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.042446991404500999"
+  }
+}

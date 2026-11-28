@@ -1,0 +1,19 @@
+{
+  "name": "Equal circles · 139 in a square of side length 1",
+  "value": "r ≥ 0.043945742387500000",
+  "holder": "David W. Cantrell",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "equal-circles-square",
+  "params": {
+    "N": 139
+  },
+  "source": "https://www.packomania.com/csq/#csq139",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.043945742387500000"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Equal circles · 163 in a square of side length 1",
+  "value": "r ≥ 0.040681204444619144",
+  "holder": "Eckard Specht",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "equal-circles-square",
+  "params": {
+    "N": 163
+  },
+  "source": "https://www.packomania.com/csq/#csq163",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.040681204444619144"
+  }
+}

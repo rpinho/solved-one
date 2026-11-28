@@ -1,0 +1,14 @@
+{
+  "name": "Equal circles · 539 in a square of side length 1",
+  "value": "r ≥ 0.022686500528127562",
+  "holder": "Moki & Julio",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "equal-circles-square",
+  "params": {
+    "N": 539
+  },
+  "source": "https://www.packomania.com/csq/#csq539",
+  "data_licence": "CC-BY-4.0 (Moki & Julio)"
+}
