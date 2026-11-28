@@ -1,5 +1,13 @@
 # Tao C19a, i.i.d. Berry–Esseen constant
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/c19a-berry-esseen/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate c19a-berry-esseen path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 For independent copies of a mean-zero, variance-one real random variable, let Δn be the Kolmogorov distance between the normalized sum and the standard normal. Improve the lower bound on the least universal constant C in Δn≤C·E|X|³/sqrt(n).
 
 [Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/19a.md)

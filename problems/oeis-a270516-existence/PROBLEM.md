@@ -1,5 +1,13 @@
 # Quartic product, triangular number and signed octagonal term
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/oeis-a270516-existence/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate oeis-a270516-existence path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 The existence clause of part (i) asserts that every nonnegative integer is $x^3(x+1)+y(y+1)/2+z(3z+2)$ with nonnegative integers $x,y$ and an integer $z$. [OEIS A270516, revision #19 May 30 2026 16:40:45 UTC](https://oeis.org/history?seq=A270516) · [b-file dated 08 Feb 2018](https://oeis.org/A270516/b270516.txt)
 
 <!-- current:start -->

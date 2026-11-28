@@ -1,5 +1,13 @@
 # Tao C1d, signed autoconvolution constant
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/c1d-signed-autocorrelation/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate c1d-signed-autocorrelation path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Let f be real-valued and supported on [−1/4,1/4] with nonzero integral. Improve the upper bound on the infimum of the maximum of |f∗f| divided by the square of the integral.
 
 [Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/1d.md)

@@ -1,0 +1,67 @@
+#!/usr/bin/env python3
+"""Generate the submission instructions in each problem page."""
+
+import argparse
+
+from readme_table import ROOT, records
+
+START = "<!-- how-to-submit:start -->"
+END = "<!-- how-to-submit:end -->"
+
+
+def submission_block(slug, extension):
+    return "\n".join((
+        START,
+        "## How to submit",
+        "",
+        f"1. Save your file as `submissions/{slug}/<github-handle>-<n>.{extension}`.",
+        f"2. From the repository root, run `tools/run_ci_local.sh candidate {slug} path/to/entry.{extension}` with your file.",
+        "3. Open a PR with that one file.",
+        END,
+    ))
+
+
+def render_page(text, slug, extension):
+    start_count, end_count = text.count(START), text.count(END)
+    if start_count != end_count or start_count > 1:
+        raise ValueError(f"{slug}: expected at most one complete submission block")
+    if start_count:
+        head, _, rest = text.partition(START)
+        _, end, tail = rest.partition(END)
+        if not end:
+            raise ValueError(f"{slug}: submission block markers are reversed")
+        text = head + tail.removeprefix("\n\n")
+
+    title, _, body = text.partition("\n")
+    if not title.startswith("# "):
+        raise ValueError(f"{slug}: expected the page title on the first line")
+    body = body.lstrip("\n")
+    return f"{title}\n\n{submission_block(slug, extension)}\n\n{body}"
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="report stale pages without writing")
+    args = parser.parse_args()
+    problem_records = records()
+    pages = {page.parent.name: page for page in (ROOT / "problems").glob("*/PROBLEM.md")}
+    if pages.keys() != problem_records.keys():
+        missing = sorted(pages.keys() ^ problem_records.keys())
+        parser.exit(1, "Pages and records differ: " + ", ".join(missing) + "\n")
+
+    stale = []
+    for slug, record in problem_records.items():
+        page = pages[slug]
+        original = page.read_text(encoding="utf-8")
+        rendered = render_page(original, slug, record["extension"])
+        if rendered != original:
+            stale.append(slug)
+            if not args.check:
+                page.write_text(rendered, encoding="utf-8")
+    if args.check and stale:
+        parser.exit(1, "Run python3 tools/problem_pages.py for: " + ", ".join(stale) + "\n")
+    print(f"{len(pages)} problem pages")
+
+
+if __name__ == "__main__":
+    main()

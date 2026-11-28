@@ -1,5 +1,13 @@
 # Erdős #36, minimum overlap upper bound
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/erdos-36-upper/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate erdos-36-upper path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Improve the upper bound on the asymptotic minimum-overlap constant for a partition of {1,…,2N} into two parts of size N. The overlap at a shift is the number of pairs with one element in each part whose difference is that shift. Use Tao's equivalent continuous step-function formulation.
 
 <!-- current:start -->

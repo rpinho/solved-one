@@ -1,5 +1,13 @@
 # Tao C5b, Sidon density in (4,5)-sets
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/c5b-sidon-in-weak-sidon/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate c5b-sidon-in-weak-sidon path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Find a (4,5)-set whose largest Sidon subset has a smaller fraction of its points than the current upper bound. Every four points in a (4,5)-set must determine at least five distinct positive differences.
 
 [Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/5b.md)

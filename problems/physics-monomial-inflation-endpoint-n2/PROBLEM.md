@@ -1,5 +1,13 @@
 # Monomial inflation · first zero of deceleration at n=2
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/physics-monomial-inflation-endpoint-n2/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate physics-monomial-inflation-endpoint-n2 path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Tighten the interval around the first zero-deceleration endpoint on the pure-scalar attractor for a potential proportional to φ^4. Use the variable f of the certificate. If z=r² and v=r f(z), then the endpoint is z=1/2, with H/c^2 = 2^2/(sqrt(2·3^1)·f(1/2)^2) in the source normalization.
 
 <!-- current:start -->

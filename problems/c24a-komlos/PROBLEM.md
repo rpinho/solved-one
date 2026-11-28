@@ -1,5 +1,13 @@
 # Tao C24a, Komlós discrepancy constant
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/c24a-komlos/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate c24a-komlos path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Improve the lower bound on the largest possible sign discrepancy of a square real matrix each of whose columns has Euclidean norm at most one.
 
 [Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/24a.md)

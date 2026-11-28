@@ -1,5 +1,13 @@
 # Tao C89b, Ramsey multiplicity of K5
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/tao-c89b-upper/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate tao-c89b-upper path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Minimise the limiting fraction of five-vertex cliques that are monochromatic in a red/blue colouring of a complete graph.
 
 <!-- current:start -->

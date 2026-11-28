@@ -1,5 +1,13 @@
 # Alsinai–Ahmed Hamiltonian detour bound
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/alsinai-ahmed-hamiltonian-detour/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate alsinai-ahmed-hamiltonian-detour path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 The detour distance between two vertices is the length in edges of a longest simple path between them. A nonempty proper vertex subset is a detour different-distance set if, from each outside vertex, its members have pairwise distinct detour distances. Conjecture 4.1 says every Hamiltonian graph of order n at least 5 has no such set larger than max(2, floor(n/3)). Cycles of order divisible by three attain equality. [arXiv:2611.26653v1](https://arxiv.org/abs/2611.26653v1)
 
 <!-- current:start -->

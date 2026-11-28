@@ -1,5 +1,13 @@
 # Perfect phylogeny · frequency error defeating the increment-energy filter
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/biology-ppm-increment-energy-frequency-error/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate biology-ppm-increment-energy-frequency-error path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Make a different rooted tree pass a total squared-increment cutoff of 6/25, the reference tree's exact value on this example. Sum the squares of successive changes in clone abundance, with no initial-state term. Minimize the largest change in any observed cumulative frequency.
 
 Figure 1 uses four artificial samples. Number the four mutations 0, 1, 2 and 3 in the order shown in the paper. The observed cumulative frequencies by mutation are `[1,1,1,1]`, `[.3,.6,.8,1]`, `[.2,.3,.4,.5]` and `[.1,.1,.1,0]`. Mutation 0 is the root. Each mutation's frequency equals the sum of its clone abundance and the abundances of all its descendants. The reference parent list is `[-1,0,1,0]`.

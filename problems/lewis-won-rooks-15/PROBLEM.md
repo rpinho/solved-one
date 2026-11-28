@@ -1,5 +1,13 @@
 # Lewis–Won rook placements at order 15
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/lewis-won-rooks-15/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate lewis-won-rooks-15 path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 On a 15 by 15 board, shade one cell in every row and every column. Put one rook in each uninterrupted horizontal and vertical run of unshaded cells. The shaded cells block their lines of attack. Maximise the number of such placements over the permutation specifying the shaded cells.
 
 <!-- current:start -->

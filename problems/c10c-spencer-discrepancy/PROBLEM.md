@@ -1,5 +1,13 @@
 # Tao C10c, Spencer discrepancy constant
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/c10c-spencer-discrepancy/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate c10c-spencer-discrepancy path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 For each real square matrix of order n with entries in [-1,1], choose a sign for each column to minimize the largest absolute row sum. The supremum of this minimum divided by sqrt(n) is C10c. Improve its lower bound.
 
 [Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/10c.md)

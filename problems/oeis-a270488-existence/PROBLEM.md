@@ -1,5 +1,13 @@
 # Square, pronic and cubic term
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/oeis-a270488-existence/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate oeis-a270488-existence path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 The existence clause asserts that every nonnegative integer is $x^2+y(y+1)+z(z^2+1)$ with nonnegative integers $x,y,z$. [OEIS A270488, revision #13 May 30 2026 16:40:45 UTC](https://oeis.org/history?seq=A270488) · [b-file dated 08 Feb 2018](https://oeis.org/A270488/b270488.txt)
 
 <!-- current:start -->

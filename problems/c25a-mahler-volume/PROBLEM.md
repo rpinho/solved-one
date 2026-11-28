@@ -1,5 +1,13 @@
 # Tao C25a, symmetric Mahler volume product
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/c25a-mahler-volume/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate c25a-mahler-volume path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 For a centrally symmetric convex body K with interior in dimension n, write K* for its polar about the origin after centering it. Improve the upper bound on the infimum over K and n of (n! volume(K) volume(K*))^(1/n).
 
 [Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/25a.md)

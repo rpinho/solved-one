@@ -1,5 +1,13 @@
 # Speed up PyBedTools CRAM counts
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/pybedtools-cram-count/<github-handle>-<n>.patch`.
+2. From the repository root, run `tools/run_ci_local.sh candidate pybedtools-cram-count path/to/entry.patch` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Speed up `BedTool.count()` on reference-free CRAM files. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/daler/pybedtools/tree/efb8534c11ca6b45a6cd173ff3b3d1bf754e34a1). Edit only `pybedtools/bedtool.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/pybedtools-cram-count/<github-handle>-<n>.patch`.
 
 <!-- current:start -->
@@ -11,5 +19,3 @@ I submitted the current patch in [daler/pybedtools #438](https://github.com/dale
 The benchmark counts 90,000 synthetic CRAM alignments with a mix of SAM flags and checks the same operation on a smaller CRAM and a BED file. See [the workload](benchmark.py).
 
 CI warms up each version once and takes the median of five timings. All three integer counts must match the pin. CI also runs pinned upstream tests. A submission must improve on the current best speedup by more than 5% in the same run.
-
-Run `tools/run_ci_local.sh candidate pybedtools-cram-count path/to/entry.patch` from the repository root.

@@ -1,5 +1,13 @@
 # Speed up dense Cooler contact windows
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/cooler-dense/<github-handle>-<n>.patch`.
+2. From the repository root, run `tools/run_ci_local.sh candidate cooler-dense path/to/entry.patch` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Speed up dense, unbalanced window queries on a symmetric-upper Cooler contact map. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/open2c/cooler/tree/6a041d9c7a24e6589c156fe5b3054d433c4b3103). Edit only `src/cooler/api.py`, `src/cooler/core/_rangequery.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/cooler-dense/<github-handle>-<n>.patch`.
 
 <!-- current:start -->
@@ -11,5 +19,3 @@ I submitted the current patch in [open2c/cooler #547](https://github.com/open2c/
 The benchmark creates a 1.5-million-bin Hi-C map with diagonal and off-diagonal contacts. It queries 64 windows and their transposed counterparts. See [the workload](benchmark.py).
 
 CI warms up each version once and takes the median of five timings. Every matrix must match the pin in dtype, shape, order and bytes. CI also runs pinned upstream tests. A submission must improve on the current best speedup by more than 5% in the same run.
-
-Run `tools/run_ci_local.sh candidate cooler-dense path/to/entry.patch` from the repository root.

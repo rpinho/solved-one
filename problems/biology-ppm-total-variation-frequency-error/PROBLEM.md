@@ -1,5 +1,13 @@
 # Perfect phylogeny · frequency error defeating the total-variation filter
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/biology-ppm-total-variation-frequency-error/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate biology-ppm-total-variation-frequency-error path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Make a different rooted tree pass the paper's total-variation cutoff of 3/2. The total variation is the sum of absolute changes in clone abundance between successive samples. Minimize the largest change in any observed cumulative frequency.
 
 Figure 1 uses four artificial samples. Number the four mutations 0, 1, 2 and 3 in the order shown in the paper. The observed cumulative frequencies by mutation are `[1,1,1,1]`, `[.3,.6,.8,1]`, `[.2,.3,.4,.5]` and `[.1,.1,.1,0]`. Mutation 0 is the root. Each mutation's frequency equals the sum of its clone abundance and the abundances of all its descendants. The reference parent list is `[-1,0,1,0]`.

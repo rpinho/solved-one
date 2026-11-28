@@ -1,5 +1,13 @@
 # Tetrahedron directionwise cylinder covering
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/tetrahedron-cylinder-cover-directionwise/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate tetrahedron-cylinder-cover-directionwise path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Cover a tetrahedron by finitely many cylinders with planar bases. Minimise the sum of the base areas, where each area is divided by the projected area of the tetrahedron perpendicular to that cylinder's axis. This is the directionwise version of the half-area question and is affine-invariant.
 
 <!-- current:start -->

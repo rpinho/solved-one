@@ -1,5 +1,13 @@
 # van Berkel–Bosma period formula
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/van-berkel-bosma-sumfree-5/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate van-berkel-bosma-sumfree-5 path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Start with integers 0 < f < g and repeatedly adjoin the least larger integer that is not a sum of two distinct earlier terms. Conjecture 5 predicts its minimal period length via L_f(d), where d=g−f. Find a smaller counterexample, ordered by f+g.
 
 <!-- current:start -->

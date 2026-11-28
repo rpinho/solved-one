@@ -1,5 +1,13 @@
 # Tao C29a, kissing number in dimension five
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/c29a-kissing-five/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate c29a-kissing-five path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 How many congruent unit balls can touch a central unit ball in five dimensions without overlapping interiors? Improve the lower bound by giving the centers’ directions.
 
 [Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/29a.md)

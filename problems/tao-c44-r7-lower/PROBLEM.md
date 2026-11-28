@@ -1,5 +1,13 @@
 # Tao C44, degree-seven relevant variables
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/tao-c44-r7-lower/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate tao-c44-r7-lower path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Find a Boolean function of real multilinear degree at most seven with more than 190 relevant variables. The pinned small-degree classification gives the candidate upper bound 227.
 
 <!-- current:start -->

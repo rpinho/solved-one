@@ -1,5 +1,13 @@
 # Speed up NiBabel TCK writing
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/nibabel-tck/<github-handle>-<n>.patch`.
+2. From the repository root, run `tools/run_ci_local.sh candidate nibabel-tck path/to/entry.patch` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Speed up `TckFile.save` for an in-memory tractogram in RAS+ millimetres. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/nipy/nibabel/tree/d5daa1f100dce3a7e6d2fb2e6fdfbe9bc6c9c7ed). Edit only `nibabel/streamlines/tck.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/nibabel-tck/<github-handle>-<n>.patch`.
 
 <!-- current:start -->
@@ -11,5 +19,3 @@ I submitted the current patch in [nipy/nibabel #1640](https://github.com/nipy/ni
 The benchmark writes 35,000 generated streamlines of varied lengths and a smaller tractogram with a nonidentity affine. See [the workload](benchmark.py).
 
 CI warms up each version once and takes the median of five timings. Both TCK files must match the pin byte for byte, including their headers and delimiters. CI also runs pinned upstream tests. A submission must improve on the current best speedup by more than 5% in the same run.
-
-Run `tools/run_ci_local.sh candidate nibabel-tck path/to/entry.patch` from the repository root.

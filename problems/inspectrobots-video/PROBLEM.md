@@ -1,5 +1,13 @@
 # Speed up Inspect Robots video reports
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/inspectrobots-video/<github-handle>-<n>.patch`.
+2. From the repository root, run `tools/run_ci_local.sh candidate inspectrobots-video path/to/entry.patch` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Speed up reports that embed actual video from stored camera frames. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/robocurve/inspect-robots/tree/772019598e42ccc7921a043dee3a2ea2692020ea). Edit only `src/inspect_robots/_html.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/inspectrobots-video/<github-handle>-<n>.patch`.
 
 <!-- current:start -->
@@ -11,5 +19,3 @@ I submitted the current patch in [robocurve/inspect-robots #622](https://github.
 The benchmark renders 40 completed trials. It encodes a 180-frame RGB stream per trial with the pinned FFmpeg wheel and requires a video element for each trial. See [the workload](benchmark.py).
 
 CI warms up each version once and takes the median of five timings. The complete UTF-8 report, including the 40 embedded MP4 payloads, must match the pin byte for byte. CI also runs pinned upstream tests. A submission must improve on the current best speedup by more than 5% in the same run.
-
-Run `tools/run_ci_local.sh candidate inspectrobots-video path/to/entry.patch` from the repository root.

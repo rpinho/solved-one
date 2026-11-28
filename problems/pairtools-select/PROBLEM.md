@@ -1,5 +1,13 @@
 # Speed up Pairtools streaming selection
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/pairtools-select/<github-handle>-<n>.patch`.
+2. From the repository root, run `tools/run_ci_local.sh candidate pairtools-select path/to/entry.patch` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Speed up projected .pairs output when a condition discards most rows. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/open2c/pairtools/tree/677b90858a36305d5092a02ed314b319f0a7eb34). Edit only `pairtools/cli/select.py`, `pairtools/lib/select.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/pairtools-select/<github-handle>-<n>.patch`.
 
 <!-- current:start -->
@@ -11,5 +19,3 @@ I submitted the current patch in [open2c/pairtools #289](https://github.com/open
 The benchmark selects long-range uniquely mapped pairs from 240,000 synthetic records and removes two optional trailing columns. See [the workload](benchmark.py).
 
 CI warms up each version once and takes the median of five timings. The full ordered result file, including the projected header, must match the pin byte for byte. CI also runs pinned upstream tests. A submission must improve on the current best speedup by more than 5% in the same run.
-
-Run `tools/run_ci_local.sh candidate pairtools-select path/to/entry.patch` from the repository root.

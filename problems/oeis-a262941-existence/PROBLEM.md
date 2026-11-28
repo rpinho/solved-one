@@ -1,5 +1,13 @@
 # Quartic, scaled square and positive triangular number
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/oeis-a262941-existence/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate oeis-a262941-existence path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Every positive integer is $x^4+2^k y^2+z(z+1)/2$ with integer $x,y$, positive integer $z$, and $k$ equal to 1 or 2. [OEIS A262941, revision #22 May 30 2026 16:40:44 UTC](https://oeis.org/history?seq=A262941) · [b-file dated 08 Feb 2018](https://oeis.org/A262941/b262941.txt)
 
 <!-- current:start -->

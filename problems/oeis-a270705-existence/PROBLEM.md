@@ -1,5 +1,13 @@
 # Pentagonal product and two generalized pentagonal numbers
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/oeis-a270705-existence/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate oeis-a270705-existence path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 The $(a,b,c)=(1,1,1)$ case of part (i) asserts that every nonnegative integer is $x^2P(x)+P(y)+P(z)$ with integers $x,y,z$, where $P(t)=t(3t+1)/2$. [OEIS A270705, revision #20 May 30 2026 16:40:45 UTC](https://oeis.org/history?seq=A270705) · [b-file dated 08 Feb 2018](https://oeis.org/A270705/b270705.txt)
 
 <!-- current:start -->

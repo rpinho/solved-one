@@ -1,5 +1,13 @@
 # Speed up sparse cell-eval pseudobulk aggregation
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/celleval-pseudobulk/<github-handle>-<n>.patch`.
+2. From the repository root, run `tools/run_ci_local.sh candidate celleval-pseudobulk path/to/entry.patch` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Speed up the pseudobulk aggregation used before perturbation metrics in `PerturbationAnndataPair`. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/ArcInstitute/cell-eval/tree/6928cf8bd7a706040ccfd13119e4085726dee64a). Edit only `src/cell_eval/_types/_anndata.py`, `src/cell_eval/utils.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/celleval-pseudobulk/<github-handle>-<n>.patch`.
 
 <!-- current:start -->
@@ -11,5 +19,3 @@ I submitted the current patch in [ArcInstitute/cell-eval #250](https://github.co
 The benchmark groups 12,000 synthetic cells and 2,400 genes into 32 perturbations with CSR and CSC inputs. Counts are integer-valued float32. See [the workload](benchmark.py).
 
 CI warms up each version once and takes the median of five timings. The ordered group names and mean arrays must match the pin. Means match in dtype, shape and bytes. CI also runs pinned upstream tests. A submission must improve on the current best speedup by more than 5% in the same run.
-
-Run `tools/run_ci_local.sh candidate celleval-pseudobulk path/to/entry.patch` from the repository root.

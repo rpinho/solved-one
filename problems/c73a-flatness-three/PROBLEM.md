@@ -1,5 +1,13 @@
 # Tao C73a, flatness constant in three dimensions
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/c73a-flatness-three/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate c73a-flatness-three path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 A full-dimensional convex body is hollow if its interior contains no integer lattice point. Its lattice width is the smallest range of a nonzero integer linear functional on the body. Improve the lower bound on the greatest such width in dimension three.
 
 [Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/73a.md)

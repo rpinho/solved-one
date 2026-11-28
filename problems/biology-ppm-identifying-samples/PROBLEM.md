@@ -1,5 +1,13 @@
 # Perfect phylogeny · minimum identifying sample panel
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/biology-ppm-identifying-samples/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate biology-ppm-identifying-samples path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Find the smallest subset of 16 samples that determines an eight-clone tree. Each column within a sample is a cumulative mutation count. Every clone inherits its ancestors' mutations. All trees have root 0. A rooted tree fits a sample if each mutation's count is at least the sum of its direct children's counts. That condition is equivalent to nonnegative clone counts, and the implied counts sum to the root's total. A selection identifies the reference if the reference is its only fitting rooted labeled tree.
 
 The reference parent list is `[-1, 0, 0, 1, 1, 2, 2, 6]`. The input below has one sample per line, labeled 0 to 15 in order, and mutations in index order.

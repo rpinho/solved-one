@@ -1,5 +1,13 @@
 # Tao C70, reverse Brunn–Minkowski constant
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/tao-c70-lower/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate tao-c70-lower path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Improve the dimension-free lower bound for the reverse Brunn–Minkowski inequality for centrally symmetric convex bodies, after independent volume-preserving relative linear positioning.
 
 <!-- current:start -->

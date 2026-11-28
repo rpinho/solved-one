@@ -1,5 +1,13 @@
 # Tao C1c, Barnard–Steinerberger autocorrelation constant
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/c1c-barnard-steinerberger/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate c1c-barnard-steinerberger path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 For a nonnegative integrable f with positive mass, divide the smallest value of its autocorrelation over shifts in [0,1] by the square of its mass. Improve the lower bound on the supremum of that ratio.
 
 [Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/1c.md)

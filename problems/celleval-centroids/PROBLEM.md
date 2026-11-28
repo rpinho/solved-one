@@ -1,5 +1,13 @@
 # Speed up cell-eval clustering centroids
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/celleval-centroids/<github-handle>-<n>.patch`.
+2. From the repository root, run `tools/run_ci_local.sh candidate celleval-centroids path/to/entry.patch` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Speed up the sparse group centroids built by `ClusteringAgreement` before fitting the two sets of clusters. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/ArcInstitute/cell-eval/tree/6928cf8bd7a706040ccfd13119e4085726dee64a). Edit only `src/cell_eval/metrics/_anndata.py`, `src/cell_eval/utils.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/celleval-centroids/<github-handle>-<n>.patch`.
 
 <!-- current:start -->
@@ -11,5 +19,3 @@ I submitted the current patch in [ArcInstitute/cell-eval #250](https://github.co
 The benchmark uses 24,576 synthetic cells, 3,000 features and 192 guide groups, with CSR counts and a CSC alternative representation. See [the workload](benchmark.py).
 
 CI warms up each version once and takes the median of five timings. Guide labels and the full ordered centroid arrays must match the pin. The arrays match in dtype, shape and bytes. CI also runs pinned upstream tests. A submission must improve on the current best speedup by more than 5% in the same run.
-
-Run `tools/run_ci_local.sh candidate celleval-centroids path/to/entry.patch` from the repository root.

@@ -1,5 +1,13 @@
 # Rich-neighbour five-colouring
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/rich-neighbour/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate rich-neighbour path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Find a counterexample to Conjecture 1 of Kashima, Petruševski, Sedlar and Škrekovski. It asserts that every connected finite loopless subcubic multigraph other than `K4` has a rich-neighbour five-edge-colouring. Degrees count parallel edges separately. In a proper edge-colouring, an edge is rich when all of its adjacent edges have pairwise distinct colours. Every edge that has a neighbour must be adjacent to at least one rich edge. [Paper v1](https://arxiv.org/abs/2611.24297v1)
 
 <!-- current:start -->

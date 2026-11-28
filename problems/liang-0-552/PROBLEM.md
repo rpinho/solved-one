@@ -1,5 +1,13 @@
 # Liang misère octal game 0.552
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/liang-0-552/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate liang-0-552 path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 In misère octal game 0.552, consider positions whose largest heap has size at least 22. If the second heap has size below 4, subtract 6 from the largest heap. Otherwise subtract 3 from both largest heaps. Does the prescribed reduction always preserve the winner under perfect play? A missing second heap has size zero. A player with no legal move wins.
 
 <!-- current:start -->

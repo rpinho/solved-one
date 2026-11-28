@@ -1,5 +1,13 @@
 # Hard spheres · 135 in a unit cube
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/physics-hard-spheres-cube-135/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate physics-hard-spheres-cube-135 path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Pack 135 identical hard spheres in the unit cube [0,1]^3. Maximize the common radius. Contact is allowed.
 
 <!-- current:start -->

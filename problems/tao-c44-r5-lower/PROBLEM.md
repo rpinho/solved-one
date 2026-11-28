@@ -1,5 +1,13 @@
 # Tao C44, degree-5 relevant variables
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/tao-c44-r5-lower/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate tao-c44-r5-lower path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Among Boolean functions of real multilinear degree at most 5, find one that depends on more than 46 variables. The candidate upper bound from the small-degree classification packet is 50.
 
 <!-- current:start -->

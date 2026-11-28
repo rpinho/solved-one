@@ -1,5 +1,13 @@
 # Two weighted squares, cube and power of eight
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/oeis-a280153-existence/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate oeis-a280153-existence path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Part (ii) asserts that every positive integer is $x^2+2y^2+z^3+8^k$ with nonnegative integers $x,y,z,k$. [OEIS A280153, revision #31 Nov 05 2025 15:22:36 UTC](https://oeis.org/history?seq=A280153) · [b-file dated 08 Feb 2018](https://oeis.org/A280153/b280153.txt)
 
 <!-- current:start -->

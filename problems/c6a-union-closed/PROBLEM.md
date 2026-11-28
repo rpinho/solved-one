@@ -1,5 +1,13 @@
 # Tao C6a, union-closed sets
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/c6a-union-closed/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate c6a-union-closed path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 In a finite union-closed family with nonempty union, how small can the largest fraction of sets containing any one element be? Improve the upper bound on that infimum.
 
 [Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/6a.md)

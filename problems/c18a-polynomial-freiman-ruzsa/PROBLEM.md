@@ -1,5 +1,13 @@
 # Tao C18a, Marton’s polynomial Freiman–Ruzsa exponent
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/c18a-polynomial-freiman-ruzsa/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate c18a-polynomial-freiman-ruzsa path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 For A in a finite vector space over F₂ with |A+A|≤K|A|, cover A by cosets of a subspace of order at most |A|. Improve the lower bound on the exponent in the worst-case number K^(C18a+o(1)) of cosets as K grows.
 
 [Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/18a.md)

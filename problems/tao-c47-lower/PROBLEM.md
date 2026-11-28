@@ -1,5 +1,13 @@
 # Tao C47, centred square maximal function
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/tao-c47-lower/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate tao-c47-lower path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Improve the lower bound on the optimal weak (1,1) constant of the centred Hardy–Littlewood maximal function over axis-parallel squares in the plane.
 
 <!-- current:start -->

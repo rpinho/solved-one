@@ -1,5 +1,13 @@
 # Tao C39a, Hadwiger illumination number in three dimensions
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/c39a-illumination-three/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate c39a-illumination-three path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Improve the lower bound on the largest number of directions needed to illuminate the boundary of a three-dimensional convex body. A direction illuminates a point when a small move along it enters the interior.
 
 [Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/39a.md)

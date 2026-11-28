@@ -1,5 +1,13 @@
 # Banerjee–Smoot Conjecture 6.1, part 2
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/banerjee-smoot-conj61-part-2/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate banerjee-smoot-conj61-part-2 path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Let p_a(n) be the coefficient of q^n in the product over positive m of (1+q^m)^a/(1−q^m)^5. For alpha ≥ 1 let delta in [0,11^alpha) satisfy 24 delta ≡ 5−a mod 11^alpha. For the admissible a, Conjecture 6.1 predicted that p_a(11^alpha n+delta) is divisible by 11^ceil(alpha/2) for every n ≥ 0. Improve the counterexample by decreasing alpha, then |a|, then n.
 
 <!-- current:start -->

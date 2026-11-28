@@ -1,5 +1,13 @@
 # Rossi adjacent permutohedron ranks
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/rossi-permutohedron-hall/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate rossi-permutohedron-hall path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Arrange the partitions of an n-element set into ordered nonempty blocks by the number of blocks. Join adjacent ranks by splitting one block into two ordered nonempty blocks, or equivalently by merging consecutive blocks. Conjecture 1.2 says each pair of adjacent ranks has a matching saturating the smaller rank. [arXiv:2611.34537v1](https://arxiv.org/abs/2611.34537v1)
 
 <!-- current:start -->

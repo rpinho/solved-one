@@ -1,5 +1,13 @@
 # Tao C30, 1324-avoiding permutations
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/tao-c30-lower/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate tao-c30-lower path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Improve the lower bound on the exponential growth rate of permutations that avoid the pattern 1324.
 
 <!-- current:start -->

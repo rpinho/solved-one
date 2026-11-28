@@ -1,5 +1,13 @@
 # Tao C20c, KLS inverse Cheeger constant
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/c20c-kls/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate c20c-kls path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Improve the lower bound on the largest inverse Cheeger constant of an isotropic log-concave measure. A measure and a test halfspace witness a lower bound by dividing the smaller side’s probability by its outer boundary measure.
 
 [Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/20c.md)

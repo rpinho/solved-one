@@ -1,5 +1,13 @@
 # Tao C40a, Lehmer’s Mahler measure constant
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/c40a-lehmer-measure/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate c40a-lehmer-measure path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Improve the upper bound on the infimum of Mahler measures strictly above one among nonzero integer polynomials. For a monic polynomial its measure is the product of the moduli of its roots outside the unit disk.
 
 [Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/40a.md)

@@ -1,5 +1,13 @@
 # Speed up Pyteomics FDR filtering
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/pyteomics-filter/<github-handle>-<n>.patch`.
+2. From the repository root, run `tools/run_ci_local.sh candidate pyteomics-filter path/to/entry.patch` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Speed up `auxiliary.filter` when returning a table of matches at a target FDR. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/levitsky/pyteomics/tree/43055cccd5b866f702f2f59ff3166d26a0c57571). Edit only `pyteomics/auxiliary/target_decoy.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/pyteomics-filter/<github-handle>-<n>.patch`.
 
 <!-- current:start -->
@@ -11,5 +19,3 @@ I submitted the current patch in [levitsky/pyteomics #243](https://github.com/le
 The benchmark filters 11,000 synthetic peptide-spectrum matches with tied integer scores, a finite-sample correction and two FDR cutoffs. See [the workload](benchmark.py).
 
 CI warms up each version once and takes the median of five timings. The fields, ordering and bytes of the retained matches must match the pin for each cutoff. CI also runs pinned upstream tests. A submission must improve on the current best speedup by more than 5% in the same run.
-
-Run `tools/run_ci_local.sh candidate pyteomics-filter path/to/entry.patch` from the repository root.

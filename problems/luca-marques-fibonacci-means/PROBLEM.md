@@ -1,5 +1,13 @@
 # Luca–Marques consecutive Fibonacci means
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/luca-marques-fibonacci-means/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate luca-marques-fibonacci-means path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 For $m>0$, let $A_F(m)=(F_1+\cdots+F_m)/m$, where the Fibonacci sequence begins $F_0=0$, $F_1=1$. Can $A_F(n)$, $A_F(n+1)$ and $A_F(n+2)$ all be integers for some positive integer n? [arXiv:2611.32519v1](https://arxiv.org/abs/2611.32519v1)
 
 <!-- current:start -->

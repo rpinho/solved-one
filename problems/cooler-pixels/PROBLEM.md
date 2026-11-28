@@ -1,5 +1,13 @@
 # Speed up stored Cooler pixel queries
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/cooler-pixels/<github-handle>-<n>.patch`.
+2. From the repository root, run `tools/run_ci_local.sh candidate cooler-pixels path/to/entry.patch` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Speed up `Cooler.matrix(as_pixels=True, ignore_index=False)` for stored pixels. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/open2c/cooler/tree/6a041d9c7a24e6589c156fe5b3054d433c4b3103). Edit only `src/cooler/api.py`, `src/cooler/core/_rangequery.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/cooler-pixels/<github-handle>-<n>.patch`.
 
 <!-- current:start -->
@@ -11,5 +19,3 @@ I submitted the current patch in [open2c/cooler #547](https://github.com/open2c/
 The benchmark queries 80 windows from a synthetic sparse, three-chromosome file. The selected path returns only explicitly stored pixels. See [the workload](benchmark.py).
 
 CI warms up each version once and takes the median of five timings. The four ordered arrays for each window, including the original row index, must match the pin in dtype, shape and bytes. CI also runs pinned upstream tests. A submission must improve on the current best speedup by more than 5% in the same run.
-
-Run `tools/run_ci_local.sh candidate cooler-pixels path/to/entry.patch` from the repository root.

@@ -1,5 +1,13 @@
 # Signed quartic plus cubic, square and positive triangular number
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/oeis-a270559-existence/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate oeis-a270559-existence path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Part (i) asserts that every positive integer is $x^4+x^3+y^2+z(z+1)/2$ with a nonzero integer $x$, a nonnegative integer $y$, and a positive integer $z$. [OEIS A270559, revision #9 May 30 2026 16:40:45 UTC](https://oeis.org/history?seq=A270559) · [b-file dated 08 Feb 2018](https://oeis.org/A270559/b270559.txt)
 
 <!-- current:start -->

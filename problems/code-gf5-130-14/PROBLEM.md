@@ -1,5 +1,13 @@
 # Linear code over GF(5), length 130 and dimension 14
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/code-gf5-130-14/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate code-gf5-130-14 path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Find an [130,14] linear code over the field with five elements whose minimum nonzero Hamming weight is larger.
 
 <!-- current:start -->

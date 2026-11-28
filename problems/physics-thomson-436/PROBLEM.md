@@ -1,5 +1,13 @@
 # Electrostatics · Thomson problem with 436 charges
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/physics-thomson-436/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate physics-thomson-436 path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Place 436 unit charges on the unit sphere in three-dimensional Euclidean space. Minimize the sum of 1/d over unordered pairs, where d is straight-line distance through space.
 
 <!-- current:start -->

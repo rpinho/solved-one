@@ -1,5 +1,13 @@
 # Tao C3c, four-slope sum-difference exponent
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/tao-c3c-lower/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate tao-c3c-lower path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Find a larger lower bound for the four-slope exponent. It is the least exponent that bounds the number of x−y values of a finite set of real pairs by the maximum number of values of x, y, x+y and x+2y raised to that exponent.
 
 <!-- current:start -->

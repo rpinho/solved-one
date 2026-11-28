@@ -1,5 +1,13 @@
 # Quartic and triangular number with square or eightfold square remainder
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/oeis-a262954-existence/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate oeis-a262954-existence path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 The existence clause of part (i) asserts that every positive integer is $x^4+y(y+1)/2+r$ with integers $x\ge0$, $y>0$, and $r$ either a square or eight times a square. [OEIS A262954, revision #13 May 30 2026 16:40:44 UTC](https://oeis.org/history?seq=A262954) · [b-file dated 08 Feb 2018](https://oeis.org/A262954/b262954.txt)
 
 <!-- current:start -->

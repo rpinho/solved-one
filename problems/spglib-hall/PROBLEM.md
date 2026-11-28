@@ -1,5 +1,13 @@
 # Speed up spglib Hall setting searches
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/spglib-hall/<github-handle>-<n>.patch`.
+2. From the repository root, run `tools/run_ci_local.sh candidate spglib-hall path/to/entry.patch` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Speed up finding a space-group dataset when a requested Hall setting is incompatible with the cell. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/spglib/spglib/tree/5245d5d315fdcaf79dcb2a5468fecb650fdc177f). Edit only `src/symmetry.c`. Upstream pull requests do not enter this challenge. Name the file `submissions/spglib-hall/<github-handle>-<n>.patch`.
 
 <!-- current:start -->
@@ -11,5 +19,3 @@ I submitted the current patch in [spglib/spglib #653](https://github.com/spglib/
 The benchmark pairs the public [spglib #290](https://github.com/spglib/spglib/issues/290) reproduction with successful compatible and automatic searches. Credit to Atsushi Togo for the original example. See [the workload](benchmark.py).
 
 CI warms up each version once and takes the median of five timings. The complete dataset fields and every array byte must match the pin, including the documented failure for the incompatible setting. CI also runs pinned upstream tests. A submission must improve on the current best speedup by more than 5% in the same run.
-
-Run `tools/run_ci_local.sh candidate spglib-hall path/to/entry.patch` from the repository root.

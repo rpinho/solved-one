@@ -1,5 +1,13 @@
 # Hard 4-balls · 65 in a unit 4-ball
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/physics-hard-balls-4d-65/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate physics-hard-balls-4d-65 path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Pack 65 identical hard 4-balls in the four-dimensional ball of radius one centred at the origin. Maximize the common radius. Contact is allowed.
 
 <!-- current:start -->

@@ -1,5 +1,13 @@
 # Linear code over GF(5), length 74 and dimension 12
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/code-gf5-74-12/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate code-gf5-74-12 path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Find a linear code over GF(5) with length 74 and dimension 12 that has a larger minimum Hamming distance. The minimum distance of a linear code is the minimum weight of its nonzero codewords.
 
 <!-- current:start -->

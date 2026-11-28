@@ -1,5 +1,13 @@
 # Erdős #1182, eventual Ramsey-size threshold
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/erdos-1182-slope/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate erdos-1182-slope path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Let F(n) be the largest edge count m for which every connected n-vertex graph with at most m edges has R(K3,G)=2n−1. Improve the slope in the upper bound F(n) ≤ floor(c·n)−1 for every integer n ≥ 450,000.
 
 <!-- current:start -->

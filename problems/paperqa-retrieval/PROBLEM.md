@@ -1,5 +1,13 @@
 # Speed up warm PaperQA retrieval
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/paperqa-retrieval/<github-handle>-<n>.patch`.
+2. From the repository root, run `tools/run_ci_local.sh candidate paperqa-retrieval path/to/entry.patch` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Speed up the repeated, unpartitioned cosine search used by PaperQA retrieval. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/Future-House/paper-qa/tree/c692d0dfeac4a0296599f7fe21a253a58b7ac12a). Edit only `src/paperqa/llms.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/paperqa-retrieval/<github-handle>-<n>.patch`.
 
 <!-- current:start -->
@@ -11,5 +19,3 @@ I submitted the current patch in [Future-House/paper-qa #1375](https://github.co
 The benchmark sends seven precomputed queries to a warm store of 4,500 synthetic 640-dimensional embeddings. See [the workload](benchmark.py).
 
 CI warms up each version once and takes the median of five timings. Ordered retrieved text IDs and every score bit must match the pin. CI also runs pinned upstream tests. A submission must improve on the current best speedup by more than 5% in the same run.
-
-Run `tools/run_ci_local.sh candidate paperqa-retrieval path/to/entry.patch` from the repository root.

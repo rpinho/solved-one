@@ -1,5 +1,13 @@
 # Tao C75a, metric TSP subtour-LP integrality gap
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/c75a-metric-tsp-gap/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate c75a-metric-tsp-gap path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 For a finite symmetric metric, divide the shortest traveling-salesman tour by the optimum of the degree-two subtour linear program. Improve the lower bound on the supremum of this ratio.
 
 [Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/75a.md)

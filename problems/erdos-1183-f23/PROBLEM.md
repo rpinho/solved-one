@@ -1,5 +1,13 @@
 # Erdős #1183, f(23) upper bound
 
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/erdos-1183-f23/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate erdos-1183-f23 path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
 Two-colour all subsets of a 23-element set. For each colouring take the size of its largest monochromatic family closed under union and intersection. The minimum of those sizes is f(23). The unconditional interval is [13,14]. Determine which endpoint is the value.
 
 <!-- current:start -->
