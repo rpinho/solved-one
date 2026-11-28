@@ -1,6 +1,7 @@
 """Check one added submission in a Git diff, or replay the seed controls."""
 import argparse
 import json
+import math
 import os
 from pathlib import Path
 import re
@@ -75,6 +76,14 @@ def diff_submission(repo, base, head):
 
 
 def check_file(problem, file, *, baseline=False, native=False, record=None, trusted_control=False):
+    if file.suffix == ".json":
+        try:
+            with file.open("rb") as source:
+                data = source.read(MAX_BYTES + 1)
+            validate_content(data)
+            validate_json(data)
+        except Refused as exc:
+            return 2, f"Invalid certificate: {exc}", ""
     if record is None:
         record = json.loads((problem / "best" / "record.json").read_text())
     withheld = record.get("certificate") == "withheld"
@@ -122,7 +131,40 @@ def validate_file(file):
     validate_content(file.read_bytes())
 
 
+def validate_json(data):
+    def unique_keys(pairs):
+        result = {}
+        for key, value in pairs:
+            if key in result:
+                raise Refused("duplicate JSON key")
+            result[key] = value
+        return result
+
+    def finite(token):
+        if not math.isfinite(float(token)):
+            raise Refused("JSON number must be finite")
+        # Each verifier still parses numbers according to its own exact schema.
+
+    def check_depth(value, depth):
+        if isinstance(value, (dict, list)):
+            if depth > 64:
+                raise Refused("JSON nesting exceeds 64")
+            for item in value.values() if isinstance(value, dict) else value:
+                check_depth(item, depth + 1)
+
+    try:
+        value = json.loads(data.decode("utf-8"), object_pairs_hook=unique_keys,
+                           parse_float=finite, parse_constant=finite)
+        check_depth(value, 1)
+    except RecursionError as exc:
+        raise Refused("JSON nesting exceeds 64") from exc
+    except ValueError as exc:
+        raise Refused("malformed JSON") from exc
+
+
 def validate_content(data):
+    if len(data) > MAX_BYTES:
+        raise Refused("submission exceeds 2 MB")
     try:
         data.decode("utf-8")
     except UnicodeDecodeError as exc:
