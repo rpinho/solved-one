@@ -19,3 +19,7 @@ Deep Bhattacharjee and Ushashi Bhattacharya stated exact values through 20. The 
 Submit a JSON rank word, integer upper bound and two base64-encoded gzip proof trees as in the certificate. The trees must exhaust the weighted-poset representation of sublattices for their respective colours. A proof of the upper endpoint uses kind `lower`, with a list `families` of closed families of at least the upper endpoint's size, given as subset masks, and `resolutions`. Each family in order gives two initial clauses, first positive and then negative, with a variable of index 1+mask for each subset. An entry [a,b,pivot] resolves zero-based earlier clause indices a and b at the positive variable pivot. The last clause must be empty.
 
 [Problem](https://www.erdosproblems.com/1183) · [Packet](https://github.com/rpinho/math-certificates/tree/3539b91d83113480f49a4c4705ae0ce43395677d/erdos/1183)
+
+## What CI checks
+
+CI checks the submitted proof trees: they must exhaust the weighted-poset representation of sublattices, and each resolution step is replayed exactly. It does not check that this representation captures every closed family. That equivalence, and the window lemma behind the published endpoints, are premises from the cited manuscripts and are not refereed here.

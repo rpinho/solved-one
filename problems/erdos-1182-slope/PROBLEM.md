@@ -19,3 +19,7 @@ Burr, Erdős, Faudree, Rousseau and Schelp posed the question. Brandt's 84n and 
 Submit the rational `degree9_fraction` and three base64/gzip integer proof trees as in the baseline. In the bidegree-9/10 configuration model the number of degree-nine vertices is twice the ceiling of half the specified fraction times n. The checker validates all feasible leaves of the three profile covers against the finite configuration-model inequalities using rational interval endpoints.
 
 [Official statement](https://www.erdosproblems.com/1182) · [Pinned proof and referee checker](https://github.com/rpinho/math-certificates/tree/3539b91d83113480f49a4c4705ae0ce43395677d/erdos/1182-495)
+
+## What CI checks
+
+CI checks the finite certificate for the bidegree-9/10 configuration model: every leaf of the three profile covers satisfies the model's inequalities in exact rational arithmetic. It does not check the reduction from Erdős #1182 to that model. That reduction is a premise stated in the pinned proof packet, and no human has refereed it. A submission that exploits a flaw in the model would pass CI without improving the Erdős bound.
