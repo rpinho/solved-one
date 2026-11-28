@@ -12,5 +12,12 @@
     2,
     false,
     "identity or commutativity"
+  ],
+  [
+    "zero sized heap in purported position",
+    "zero-size-heap.json",
+    2,
+    false,
+    "expected descending positive heap sizes"
   ]
 ]
