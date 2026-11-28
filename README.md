@@ -12,7 +12,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Alsinai–Ahmed Hamiltonian detour bound | No counterexample through order 10 | @rpinho (round-2 sweep) | [Problem](problems/alsinai-ahmed-hamiltonian-detour/PROBLEM.md) |
 | Banerjee–Smoot Conjecture 6.1, part 1 | 3000360 | @AmirMakir | [Problem](problems/banerjee-smoot-conj61-part-1/PROBLEM.md) |
 | Banerjee–Smoot Conjecture 6.1, part 2 | 3000400 | @AmirMakir | [Problem](problems/banerjee-smoot-conj61-part-2/PROBLEM.md) |
-| Covering designs | 200 instances | [La Jolla Coverings Repository](https://www.dmgordon.org/cover/) | [Family](families/covering-design.md) |
+| Covering designs | 200 instances | [La Jolla Coverings Repository](https://dmgordon.org/covering-designs/) | [Family](families/covering-design.md) |
 | Cube, pronic and signed octagonal term | No counterexample below 100,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a270469-existence/PROBLEM.md) |
 | deepTools – BigWig rebinning | 3.137× speedup over the pin | @rpinho | [Problem](problems/deeptools-bigwig/PROBLEM.md) |
 | Electrostatics · Thomson problem with 436 charges | E ≤ 90020.6812680730118265144605028870 | Benjamin Meadows | [Problem](problems/physics-thomson-436/PROBLEM.md) |

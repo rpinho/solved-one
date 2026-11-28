@@ -112,7 +112,7 @@ FAMILIES = {
     "covering-design": Family(
         "Covering designs",
         "Minimize the number of k-element blocks needed to cover every t-element subset of v points.",
-        "[La Jolla Coverings Repository](https://www.dmgordon.org/cover/)",
+        "[La Jolla Coverings Repository](https://dmgordon.org/covering-designs/)",
         "Daniel M. Gordon maintains the repository.",
         "The La Jolla archive holds the original block lists, which are linked under this repository's data policy. Author-licensed lists carry their licence on the problem page.",
     ),
