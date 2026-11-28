@@ -9,7 +9,7 @@ from ci import ROOT, Refused, accepted, check_file, git, problem_info, validate_
 from families import group_records, page_path, render_page
 from objectives import bound_text, compare_bound
 from problem_records import holder_text, records
-from readme_table import table
+from readme_table import render_readme
 
 
 def markdown_table(rows, header):
@@ -26,7 +26,10 @@ def replace_block(text, block, replacement):
 
 
 def render_tables(text, rows):
-    problems, _ = table(rows)
+    try:
+        text = render_readme(text, rows)
+    except ValueError as exc:
+        raise Refused(str(exc)) from exc
     leaderboard = defaultdict(set)
     for slug, record in rows.items():
         for event in record["improvements"]:
@@ -38,7 +41,7 @@ def render_tables(text, rows):
     if not standings:
         standings = [("—", "No improvements merged here yet")]
     rating = markdown_table(standings, ("Handle", "Problems improved"))
-    return replace_block(replace_block(text, "problems", problems), "leaderboard", rating)
+    return replace_block(text, "leaderboard", rating)
 
 
 def record_updates(path, value):
