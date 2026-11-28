@@ -53,6 +53,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Linear code over GF(5), length 129 and dimension 14 | 80 | @rpinho (candidate) | [Problem](problems/code-gf5-129-14/PROBLEM.md) |
 | Linear code over GF(5), length 130 and dimension 14 | 81 | @rpinho (candidate) | [Problem](problems/code-gf5-130-14/PROBLEM.md) |
 | Linear codes over GF(2) | 60 instances | [CodeTables](https://www.codetables.de/BKLC/index.html) | [Family](families/linear-code-q2.md) |
+| Linear codes over GF(3) | 20 instances | [CodeTables](https://www.codetables.de/BKLC/index.html) | [Family](families/linear-code-q3.md) |
 | Luca–Marques consecutive Fibonacci means | No triple with starting index through 200,000 in the candidate probe | Florian Luca, Diego Marques and @rpinho (question and candidate sweep) | [Problem](problems/luca-marques-fibonacci-means/PROBLEM.md) |
 | Matchstick squares | 17 instances | [The On-Line Encyclopedia of Integer Sequences, A294249](https://oeis.org/A294249). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). | [Family](families/oeis-a294249.md) |
 | MDTraj – residue contact maps | 5.906× speedup over the pin | @rpinho | [Problem](problems/mdtraj-contacts/PROBLEM.md) |

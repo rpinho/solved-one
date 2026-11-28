@@ -1,0 +1,22 @@
+{
+  "name": "Linear code over GF(3), length 38 and dimension 8",
+  "value": "20",
+  "holder": "Axel Kohnert",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "status": "published incumbent",
+  "family": "linear-code-q3",
+  "params": {
+    "q": 3,
+    "n": 38,
+    "k": 8
+  },
+  "source": "https://www.codetables.de/BKLC/BKLC.php?q=3&n=38&k=8",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "20"
+  }
+}

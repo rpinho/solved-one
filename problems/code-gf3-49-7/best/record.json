@@ -1,0 +1,22 @@
+{
+  "name": "Linear code over GF(3), length 49 and dimension 7",
+  "value": "28",
+  "holder": "Magma BKLC contributors (CodeTables, Markus Grassl)",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "status": "published incumbent",
+  "family": "linear-code-q3",
+  "params": {
+    "q": 3,
+    "n": 49,
+    "k": 7
+  },
+  "source": "https://www.codetables.de/BKLC/BKLC.php?q=3&n=49&k=7",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "28"
+  }
+}

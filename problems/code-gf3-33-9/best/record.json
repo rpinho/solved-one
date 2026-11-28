@@ -1,0 +1,22 @@
+{
+  "name": "Linear code over GF(3), length 33 and dimension 9",
+  "value": "16",
+  "holder": "Axel Kohnert and Johannes Zwanzger",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "status": "published incumbent",
+  "family": "linear-code-q3",
+  "params": {
+    "q": 3,
+    "n": 33,
+    "k": 9
+  },
+  "source": "https://www.codetables.de/BKLC/BKLC.php?q=3&n=33&k=9",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "16"
+  }
+}
