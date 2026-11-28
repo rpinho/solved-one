@@ -19,5 +19,12 @@
     2,
     false,
     "does not clear the claim"
+  ],
+  [
+    "inflate ratio by changing only the numerical claim",
+    "fidelity-degenerate.json",
+    2,
+    false,
+    "Invalid certificate: finite tiled lower bound does not clear the claim"
   ]
 ]
