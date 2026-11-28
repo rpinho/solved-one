@@ -289,6 +289,8 @@ def run_controls(native, *, math_only=False, slug=None):
                     passed = code == expected and contains in out
                     if code == 0:
                         receipt = accepted((code, out, err))
+                        if "checked" in receipt:
+                            passed = passed and receipt["value"] == receipt["checked"]
                         if withheld and name == "synthetic worse is valid":
                             passed = passed and compare_bound(record, receipt["value"]) < 0
                     print(f"{'PASS' if passed else 'FAIL'} {problem.name} / {name}"

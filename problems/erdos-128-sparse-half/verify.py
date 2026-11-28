@@ -102,7 +102,7 @@ def main():
             expected = record["value"] if settled else BASELINE
             if data != active or settles != settled or detail != expected:
                 raise ValueError("current certificate disagrees with its checked result")
-            print(json.dumps({"value": record["value"], "checked": detail}))
+            print(json.dumps({"value": detail, "checked": detail}))
             return 0
         if not settles:
             print(f"No improvement: {detail}")
