@@ -221,6 +221,14 @@ class ForkCI(unittest.TestCase):
             self.publish(receipt)
         self.assertEqual(self.api.writes, [])
 
+    def test_draft_is_refused_before_scoring(self):
+        self.api.pr["draft"] = True
+        with patch("builtins.print") as log:
+            receipt = self.verify()
+        self.assertIsNone(receipt["value"])
+        self.assertIn("draft submission must be marked ready for review", str(log.call_args))
+        self.assertFalse(any("/git/blobs/" in path for _, path in self.api.calls))
+
     def test_draft_is_not_merged(self):
         receipt = self.accepted_receipt()
         self.api.pr["draft"] = True

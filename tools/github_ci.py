@@ -164,8 +164,10 @@ def file_entry(api, commit, path):
     return entry
 
 
-def read_submission(api, head, repo_id, branch, base, *, allow_merged=False):
+def read_submission(api, head, repo_id, branch, base, *, allow_merged=False, require_ready=False):
     pr = live_pull(api, head, repo_id, branch, allow_merged=allow_merged)
+    if require_ready and pr.get("draft"):
+        raise Refused("draft submission must be marked ready for review")
     if not pr.get("merged") and (pr["base"]["sha"] != base or api.head(branch) != base):
         raise Refused(NEEDS_UPDATE)
     if pr["changed_files"] != 1:
@@ -206,7 +208,7 @@ def verify(api, run, repo_id, branch, base):
     head = resolve_run(api, run, repo_id, branch)
     receipt = {"number": head.number, "sha": head.sha, "repo_id": head.repo_id, "base": base}
     try:
-        problem, submission = read_submission(api, head, repo_id, branch, base)
+        problem, submission = read_submission(api, head, repo_id, branch, base, require_ready=True)
         value = check_submission(problem, submission.path, submission.content)
     except (Refused, OSError, ValueError) as exc:
         # Quote messages on one line so input-derived text cannot become a runner command.
