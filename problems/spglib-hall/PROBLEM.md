@@ -11,7 +11,7 @@
 Speed up finding a space-group dataset when a requested Hall setting is incompatible with the cell. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/spglib/spglib/tree/5245d5d315fdcaf79dcb2a5468fecb650fdc177f). Edit only `src/symmetry.c`. Upstream pull requests do not enter this challenge. Name the file `submissions/spglib-hall/<github-handle>-<n>.patch`.
 
 <!-- current:start -->
-Current best: **8.116× speedup over the pin** · @rpinho. [Patch](best/rpinho-653.patch)
+Current best: **12.138× speedup over the pin** · @rpinho (recorded on Ubuntu 24.04). [Patch](best/rpinho-653.patch)
 <!-- current:end -->
 
 I submitted the current patch in [spglib/spglib #653](https://github.com/spglib/spglib/pull/653). The [patch source](https://github.com/spglib/spglib/commit/5666016b3c3774b4cdd8e2cc8e5ddd840cf572d0) was first proposed on 2026-11-18. Credit to [Atsushi Togo, Kohei Shinohara, Isao Tanaka](https://arxiv.org/abs/1808.01590v1) and the spglib contributors who wrote and maintained the pinned implementation. The source patch retains the upstream [license](LICENSE).
@@ -19,3 +19,7 @@ I submitted the current patch in [spglib/spglib #653](https://github.com/spglib/
 The benchmark pairs the public [spglib #290](https://github.com/spglib/spglib/issues/290) reproduction with successful compatible and automatic searches. Credit to Atsushi Togo for the original example. See [the workload](benchmark.py).
 
 CI warms up each version once and takes the median of five timings. The complete dataset fields and every array byte must match the pin, including the documented failure for the incompatible setting. CI also runs pinned upstream tests. A submission must improve on the current best speedup by more than 5% in the same run.
+
+## What CI checks
+
+CI measures the stated workload against the pinned implementation and the incumbent on the same runner. Its equivalence checks cover the workload outputs and the named test cases. Behavior on other inputs remains outside this benchmark.
