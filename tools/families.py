@@ -177,6 +177,15 @@ FAMILIES = {
         "Ken A. Dill introduced the hydrophobic–polar model.",
         "The problem pages link to the original figures. An openly licensed tie accompanies 2D100b.",
     ),
+    "treebase-parsimony": Family(
+        "Maximum parsimony on TreeBASE alignments",
+        "Minimize the uniform-cost Fitch score of an unrooted binary tree on the taxa "
+        "of each published alignment.",
+        "[MPBoot Additional file 2](https://doi.org/10.1186/s12862-018-1131-3) · "
+        "[TreeBASE](https://treebase.org/)",
+        "Hoang and colleagues reported the benchmark scores.",
+        "Each problem page credits the alignment deposit and links to its data attribution.",
+    ),
     "golomb-ruler": Family(
         "Golomb rulers",
         "Minimize the span of an integer ruler with N marks and no repeated distances.",

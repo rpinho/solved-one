@@ -1,0 +1,21 @@
+{
+  "name": "Maximum parsimony · TreeBASE M9973",
+  "value": "2374",
+  "holder": "Hoang et al. (MPBoot SPR3, MPBoot SPR6 and intensive-TNT)",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "treebase-parsimony",
+  "params": {
+    "matrix": "M9973",
+    "taxa": 60,
+    "sites": 327,
+    "alphabet": "protein"
+  },
+  "source": "https://doi.org/10.1186/s12862-018-1131-3",
+  "data_licence": "CC BY 2.0 source alignment, Yi Yang, Shinichiro Maruyama, Hiroyuki Sekimoto, Hidetoshi Sakayama and Hisayoshi Nozaki, https://doi.org/10.1186/1756-0500-4-330; independently inferred tree",
+  "objective": {
+    "sense": "min",
+    "threshold": "2374"
+  }
+}

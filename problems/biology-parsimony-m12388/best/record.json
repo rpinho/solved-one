@@ -1,0 +1,21 @@
+{
+  "name": "Maximum parsimony · TreeBASE M12388",
+  "value": "1336",
+  "holder": "Hoang et al. (MPBoot SPR3, MPBoot SPR6 and intensive-TNT)",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "treebase-parsimony",
+  "params": {
+    "matrix": "M12388",
+    "taxa": 324,
+    "sites": 1405,
+    "alphabet": "DNA"
+  },
+  "source": "https://doi.org/10.1186/s12862-018-1131-3",
+  "data_licence": "CC BY 2.0 source alignment, Stuart C. Willis, Jason Macrander, Izeni P. Farias and Guillermo Ortí, https://doi.org/10.1186/1471-2148-12-96; independently inferred tree",
+  "objective": {
+    "sense": "min",
+    "threshold": "1336"
+  }
+}

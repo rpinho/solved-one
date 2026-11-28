@@ -1,0 +1,37 @@
+[
+  [
+    "permuted root children",
+    "reordered.json",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "branch-length precision tie",
+    "branch-precision.json",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "duplicate taxon",
+    "duplicate-taxon.json",
+    2,
+    false,
+    "duplicate taxon alias"
+  ],
+  [
+    "unknown taxon",
+    "unknown-taxon.json",
+    2,
+    false,
+    "unknown taxon alias"
+  ],
+  [
+    "unresolved tree",
+    "nonbinary.json",
+    2,
+    false,
+    "tree must be unrooted binary"
+  ]
+]
