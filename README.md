@@ -84,7 +84,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Speed up Pyteomics FDR filtering | 2.199× speedup over the pin | @rpinho | [Problem](problems/pyteomics-filter/PROBLEM.md) |
 | Speed up Pyteomics q-values | 2.052× speedup over the pin | @rpinho | [Problem](problems/pyteomics-qvalues/PROBLEM.md) |
 | Speed up sparse cell-eval pseudobulk aggregation | 13.063× speedup over the pin | @rpinho | [Problem](problems/celleval-pseudobulk/PROBLEM.md) |
-| Speed up spglib Hall setting searches | 8.116× speedup over the pin | @rpinho | [Problem](problems/spglib-hall/PROBLEM.md) |
+| Speed up spglib Hall setting searches | 11.539× speedup over the pin | @rpinho | [Problem](problems/spglib-hall/PROBLEM.md) |
 | Speed up stored Cooler pixel queries | 13.849× speedup over the pin | @rpinho | [Problem](problems/cooler-pixels/PROBLEM.md) |
 | Speed up warm PaperQA retrieval | 53.711× speedup over the pin | @rpinho | [Problem](problems/paperqa-retrieval/PROBLEM.md) |
 | Square, pronic and cubic term | No counterexample below 100,000,001 | Ricardo Pinho (Sun sweep) | [Problem](problems/oeis-a270488-existence/PROBLEM.md) |
