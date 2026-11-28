@@ -83,7 +83,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Speed up PyBedTools CRAM counts | 8.174× speedup over the pin | @rpinho | [Problem](problems/pybedtools-cram-count/PROBLEM.md) |
 | Speed up Pyteomics FDR filtering | 3.218× speedup over the pin | @rpinho | [Problem](problems/pyteomics-filter/PROBLEM.md) |
 | Speed up Pyteomics q-values | 3.033× speedup over the pin | @rpinho | [Problem](problems/pyteomics-qvalues/PROBLEM.md) |
-| Speed up sparse cell-eval pseudobulk aggregation | 12.210× speedup over the pin | @rpinho | [Problem](problems/celleval-pseudobulk/PROBLEM.md) |
+| Speed up sparse cell-eval pseudobulk aggregation | 13.063× speedup over the pin | @rpinho | [Problem](problems/celleval-pseudobulk/PROBLEM.md) |
 | Speed up spglib Hall setting searches | 8.116× speedup over the pin | @rpinho | [Problem](problems/spglib-hall/PROBLEM.md) |
 | Speed up stored Cooler pixel queries | 44.613× speedup over the pin | @rpinho | [Problem](problems/cooler-pixels/PROBLEM.md) |
 | Speed up warm PaperQA retrieval | 78.685× speedup over the pin | @rpinho | [Problem](problems/paperqa-retrieval/PROBLEM.md) |
