@@ -29,6 +29,11 @@ from math import isqrt
 SCALE = 1 << 280
 
 
+def check_condition(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
 class Interval:
     __slots__ = ("lo", "hi")
 
@@ -171,18 +176,18 @@ class Jet:
     __rmul__=__mul__
     def inv(self):
         x,u,w,m=self.c
-        assert x>0 or x<0, 'uncertified denominator'
+        check_condition(x>0 or x<0, 'uncertified denominator')
         return Jet(1/x,-u/x**2,-w/x**2,2*u*w/x**3-m/x**2)
     def __truediv__(self,o):return self*self.j(o).inv()
     def __rtruediv__(self,o):return self.j(o)*self.inv()
     def __pow__(self,n):
-        assert isinstance(n,int) and n>=0
+        check_condition(isinstance(n,int) and n>=0, 'expected nonnegative integer exponent')
         out=Jet(1)
         for _ in range(n):out=out*self
         return out
     def sqrt(self):
         x,u,w,m=self.c
-        assert x>0, 'uncertified analytic square-root branch'
+        check_condition(x>0, 'uncertified analytic square-root branch')
         y=x.sqrt()
         return Jet(y,u/(2*y),w/(2*y),m/(2*y)-u*w/(4*y**3))
 
@@ -194,7 +199,7 @@ def A(v):
     p1=-v+Z*(1+2*v+v**2)+Z**2*(1+v)*D0
     p0=v-Z*(1+v)*D0
     disc=p1**2-4*p2*p0
-    assert disc.c[0]>0
+    check_condition(disc.c[0]>0, 'discriminant must be positive')
     return -2*p0/(p1+disc.sqrt())
 def g(x):return Z**2*x**2/(1-Z*x)
 def ka(v):return 1-3*Z-Z*v-Z/v
@@ -212,28 +217,28 @@ def kernel(u,v):return ka(v)-RR(A(v),FF(u,v))
 def verify_mean(c):
     global Z,D0
     Z=a('4/27');D0=a('27/16')
-    assert 3*F(4,27)*F(2187,16)*F(4,9)==27
-    assert F(c['markov_threshold'])==F(1,10)
+    check_condition(3*F(4,27)*F(2187,16)*F(4,9)==27, 'inconsistent normalization constants')
+    check_condition(F(c['markov_threshold'])==F(1,10), 'incorrect Markov threshold')
     lo,hi=map(F,[c['root_lower'],c['root_upper']])
-    assert F(1,3)<lo<hi<F(2,5)
+    check_condition(F(1,3)<lo<hi<F(2,5), 'root interval outside the required range')
     r=Interval(lo, hi)
-    assert kernel(Jet(0),Jet(a(lo))).c[0]<0
-    assert kernel(Jet(0),Jet(a(hi))).c[0]>0
+    check_condition(kernel(Jet(0),Jet(a(lo))).c[0]<0, 'lower root endpoint has the wrong sign')
+    check_condition(kernel(Jet(0),Jet(a(hi))).c[0]>0, 'upper root endpoint has the wrong sign')
     kv=kernel(Jet(0,1),Jet(r,0,1))
-    assert kv.c[2]>0
+    check_condition(kv.c[2]>0, 'quadratic kernel coefficient must be positive')
     ru=-kv.c[1]/kv.c[2]
     root=Jet(r,ru)
     u=Jet(0,1)
     # Corrected Rouché normalization proves selection of the formal root.
     vmax=Z*(1+16*Z)
-    assert vmax<a('1/2')
+    check_condition(vmax<a('1/2'), 'kernel parameter exceeds one half')
     CA=A(Jet(vmax)).c[0]
     CF=FF(Jet(1),Jet(vmax)).c[0]
-    assert Z*CA<1 and Z*CF<1
+    check_condition(Z*CA<1 and Z*CF<1, 'series bound outside convergence range')
     CR=(CA+CF-Z*CA*CF)/((1-Z*CA)*(1-Z*CF))
     rouche=(1+16*Z)*(3+Z*(1+16*Z)+CR*Z)
-    assert rouche<16
-    assert abs(r-Z)<16*Z**2
+    check_condition(rouche<16, 'Rouche bound must be below 16')
+    check_condition(abs(r-Z)<16*Z**2, 'root enclosure exceeds the quadratic error bound')
     v1,_=roots(u)
     s0=v1*g(A(v1))/(Z*(1+v1))
     t0=root*g(FF(u,root))/(Z*(1+root))
@@ -247,7 +252,7 @@ def verify_mean(c):
     P=W*(S*R+T*V)/(Z*(1+W))
     mu1=4*P.c[2]/27
     mu2=4*P.c[3]/27
-    assert mu2>0 and mu2<a(c['markov_threshold']), str(mu2)
+    check_condition(mu2>0 and mu2<a(c['markov_threshold']), 'second moment outside the Markov bound')
 
 
 class Dual:
@@ -277,7 +282,7 @@ class Dual:
     def __rtruediv__(self,other):
         return self.coerce(other)/self
     def __pow__(self, n):
-        assert isinstance(n,int) and n >= 0
+        check_condition(isinstance(n,int) and n >= 0, 'expected nonnegative integer exponent')
         if n==0:return Dual(1)
         return Dual(self.x**n,n*self.x**(n-1)*self.d)
 
@@ -303,34 +308,34 @@ def evaluate(data):
     c, mc = data['profile_certificate'], data['mean_certificate']
     verify_mean(mc)
     alpha,beta,cap,aup,ain,binp=map(F,[c[k] for k in ['alpha','beta','two_leaf_cap','leaf_upper_input','leaf_lower_input','empty_lower_input']])
-    assert 0<alpha<ain<F(5,9)<aup<1, 'invalid leaf density inputs'
-    assert 0<beta<binp<F(5,27)
-    assert F(mc['markov_threshold'])+2*(aup-alpha)<cap
+    check_condition(0<alpha<ain<F(5,9)<aup<1, 'invalid leaf density inputs')
+    check_condition(0<beta<binp<F(5,27), 'invalid empty-leaf density inputs')
+    check_condition(F(mc['markov_threshold'])+2*(aup-alpha)<cap, 'two-leaf cap is too small')
     f={0:beta,1:(3-4*alpha-3*beta-cap)/2,2:cap,3:(2*alpha+beta-1-cap)/2}
-    assert all(x>0 for x in f.values())
-    assert c['profile']=={str(j):str(x) for j,x in f.items()}
-    assert sum(f.values())==1-alpha
-    assert sum(j*x for j,x in f.items())==alpha
+    check_condition(all(x>0 for x in f.values()), 'profile masses must be positive')
+    check_condition(c['profile']=={str(j):str(x) for j,x in f.items()}, 'submitted profile disagrees with derived masses')
+    check_condition(sum(f.values())==1-alpha, 'profile mass sum disagrees with leaf density')
+    check_condition(sum(j*x for j,x in f.items())==alpha, 'profile first moment disagrees with leaf density')
     z,k,q0,q1,q2,lam=map(F,[c[t] for t in ['z','kappa','q0','q1','q2','lambda']])
-    assert 0<lam and z*lam<=1
-    assert 0<z<F(1,4) and k>0 and 0<q1<q0<q2
+    check_condition(0<lam and z*lam<=1, 'growth claim outside reciprocal bound')
+    check_condition(0<z<F(1,4) and k>0 and 0<q1<q0<q2, 'invalid saddle parameters')
     Z,K=ball(z),ball(k)
     s=(1-4*Z).sqrt();Q=(1-s)/2
-    assert ball(q2)*Q<1
+    check_condition(ball(q2)*Q<1, 'upper saddle input outside convergence range')
     def B(q):
         h=functions(Z,q)
         h[1]=h[0]+Dual(Z)*Dual(q,1)*h[0]**2/s
-        assert all(x.x>0 for x in h.values())
+        check_condition(all(x.x>0 for x in h.values()), 'generating function must be positive')
         val=-K*q.log()+sum(ball(f[j])*h[j].x.log() for j in f)
         slope=-K+sum(ball(f[j])*q*h[j].d/h[j].x for j in f)
         return val,slope
     b1,d1=B(ball(q1));b2,d2=B(ball(q2))
-    assert d1<0 and d2>0
+    check_condition(d1<0 and d2>0, 'saddle derivative signs do not bracket a root')
     b,d=B(ball(q0))
     rad=abs((ball(q1)/ball(q0)).log())+abs((ball(q2)/ball(q0)).log())
     lower=b-abs(d)*rad
     phi=2*(27*Z/4).log()+2*lower-K*Q.log()
-    assert phi>0, 'nonpositive target exponent'
+    check_condition(phi>0, 'nonpositive target exponent')
     return lam
 
 
