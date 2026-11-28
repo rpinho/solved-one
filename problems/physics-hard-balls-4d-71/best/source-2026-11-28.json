@@ -1,0 +1,14 @@
+{
+  "source_url": "https://www.packomania.com/hsp4/",
+  "table_sha256": "1ea13a7cb2917674e106c6737336dbb21729c1b50f2554969ca54b3a25012135",
+  "table_updated": "09-Nov-2026",
+  "published_value": "0.260669830145",
+  "references": "[3]",
+  "fetched_utc": "2026-11-28",
+  "holder": "Moki & Julio",
+  "coordinate_url": "https://github.com/Hashirama1337s/moki-julio-circle-packing/blob/64aa00c815b1dc974e6b054ae506d114b2452e78/certificates/hsp4.zip",
+  "coordinate_sha256": "db5f630da09eba795b0c9a405dec257637af8e40a3599a3c8958cf01920d5cdf",
+  "coordinate_format": "moki",
+  "batch": "reserve",
+  "coordinate_archive_member": "hsp4_71.txt"
+}

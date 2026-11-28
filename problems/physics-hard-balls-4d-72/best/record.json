@@ -1,0 +1,14 @@
+{
+  "name": "Equal 4-balls · 72 in a four-dimensional ball of radius 1",
+  "value": "r ≥ 0.260132434475852599",
+  "holder": "Moki & Julio",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "hard-balls-4d",
+  "params": {
+    "N": 72
+  },
+  "source": "https://www.packomania.com/hsp4/",
+  "data_licence": "CC-BY-4.0 (Moki & Julio)"
+}
