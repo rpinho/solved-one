@@ -4,13 +4,13 @@
     "invalid-1.json",
     2,
     false,
-    "Invalid certificate"
+    "Not a valid permutation of 1..17"
   ],
   [
     "incorrect rook count",
     "invalid-2.json",
     2,
     false,
-    "Invalid certificate"
+    "incorrect rook count"
   ]
 ]

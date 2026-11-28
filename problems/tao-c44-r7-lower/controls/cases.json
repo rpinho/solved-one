@@ -4,13 +4,13 @@
     "invalid-1.json",
     2,
     false,
-    "Invalid certificate"
+    "selector variables must differ"
   ],
   [
     "branch shares a selector",
     "invalid-2.json",
     2,
     false,
-    "Invalid certificate"
+    "selector requires disjoint nonconstant branches"
   ]
 ]

@@ -4,14 +4,14 @@
     "invalid-1.json",
     2,
     false,
-    "Invalid certificate"
+    "tree binding"
   ],
   [
     "false smaller bound",
     "invalid-2.json",
     2,
     false,
-    "Invalid certificate"
+    "tree binding"
   ],
   [
     "unknown proof kind",

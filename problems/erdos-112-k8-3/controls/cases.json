@@ -4,13 +4,13 @@
     "invalid-1.json",
     2,
     false,
-    "Invalid certificate"
+    "loop, duplicate or opposite arc"
   ],
   [
     "planted independent set",
     "invalid-2.json",
     2,
     false,
-    "Invalid certificate"
+    "independent set is present"
   ]
 ]

@@ -4,14 +4,14 @@
     "invalid-1.json",
     2,
     false,
-    "Invalid certificate"
+    "overlapping offsets"
   ],
   [
     "amplitude exceeds a probability",
     "invalid-2.json",
     2,
     false,
-    "Invalid certificate"
+    "invalid weight or lift"
   ],
   [
     "synthetic invalid better",

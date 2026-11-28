@@ -4,13 +4,13 @@
     "invalid-1.json",
     2,
     false,
-    "Invalid certificate"
+    "Fourier polynomial does not square to one"
   ],
   [
     "incorrect common denominator",
     "invalid-2.json",
     2,
     false,
-    "Invalid certificate"
+    "Fourier polynomial does not square to one"
   ]
 ]

@@ -4,13 +4,13 @@
     "invalid-1.json",
     2,
     false,
-    "Invalid certificate"
+    "quadratic kernel coefficient must be positive"
   ],
   [
     "growth claim exceeds reciprocal",
     "invalid-2.json",
     2,
     false,
-    "Invalid certificate"
+    "growth claim outside reciprocal bound"
   ]
 ]

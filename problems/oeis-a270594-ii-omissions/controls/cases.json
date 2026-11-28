@@ -4,13 +4,13 @@
     "invalid-1.json",
     2,
     false,
-    "Invalid certificate"
+    "these are not exactly the omissions through the cutoff"
   ],
   [
     "missing earlier omission",
     "invalid-2.json",
     2,
     false,
-    "Invalid certificate"
+    "these are not exactly the omissions through the cutoff"
   ]
 ]

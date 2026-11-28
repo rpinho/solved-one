@@ -4,13 +4,13 @@
     "invalid-1.json",
     2,
     false,
-    "Invalid certificate"
+    "carry-free digit range fails"
   ],
   [
     "duplicate x−y outcome",
     "invalid-2.json",
     2,
     false,
-    "Invalid certificate"
+    "invalid support or x-y is not injective"
   ]
 ]

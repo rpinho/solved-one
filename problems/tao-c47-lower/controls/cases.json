@@ -4,14 +4,14 @@
     "invalid-1.json",
     2,
     false,
-    "Invalid certificate"
+    "rectangle outside its witness square"
   ],
   [
     "negative atom mass",
     "invalid-2.json",
     2,
     false,
-    "Invalid certificate"
+    "invalid atom domain or duplicate atom"
   ],
   [
     "synthetic invalid better",

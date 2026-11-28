@@ -4,13 +4,13 @@
     "invalid-1.json",
     2,
     false,
-    "Invalid certificate"
+    "invalid dual multiplier at pair 0,0"
   ],
   [
     "broken wedge symmetry",
     "invalid-2.json",
     2,
     false,
-    "Invalid certificate"
+    "lower wedge origin or axis normalization"
   ]
 ]

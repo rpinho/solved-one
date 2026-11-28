@@ -4,13 +4,13 @@
     "invalid-1.json",
     2,
     false,
-    "Invalid certificate"
+    "derivative or sign claim fails"
   ],
   [
     "disconnect after removing two vertices",
     "invalid-2.json",
     2,
     false,
-    "Invalid certificate"
+    "not 3-connected"
   ]
 ]

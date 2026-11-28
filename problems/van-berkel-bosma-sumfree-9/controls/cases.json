@@ -4,13 +4,13 @@
     "invalid-1.json",
     2,
     false,
-    "Invalid certificate"
+    "does not contradict the unambiguous printed formula"
   ],
   [
     "altered periodic word",
     "invalid-2.json",
     2,
     false,
-    "Invalid certificate"
+    "gap annotation"
   ]
 ]

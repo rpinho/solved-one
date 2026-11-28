@@ -4,14 +4,14 @@
     "invalid-1.json",
     2,
     false,
-    "Invalid certificate"
+    "asymptotic claim does not match the certified limit"
   ],
   [
     "nonintegral geometry parity",
     "invalid-2.json",
     2,
     false,
-    "Invalid certificate"
+    "invalid dimensions or normalized cube side"
   ],
   [
     "Unicode rational digits",
