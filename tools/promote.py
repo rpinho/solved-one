@@ -7,6 +7,7 @@ import sys
 
 from ci import ROOT, Refused, accepted, check_file, git, problem_info, validate_file
 from families import group_records, page_path, render_page
+from objectives import bound_text, compare_bound
 from problem_records import holder_text, records
 from readme_table import table
 
@@ -47,6 +48,17 @@ def record_updates(path, value):
     dest = problem / "best" / file.name
     if dest.exists():
         raise Refused("that submission number has already been used")
+
+    withheld = record.get("certificate") == "withheld"
+    if withheld:
+        if compare_bound(record, value["value"]) <= 0:
+            raise Refused("No improvement: not strictly better")
+    if "objective" in record:
+        sense = record["objective"]["sense"]
+        record["objective"]["threshold"] = bound_text(value["value"], sense)
+    if withheld or "data_licence" in record:
+        record["certificate"] = "submitted"
+        record["data_licence"] = "own"
 
     if "key" in value:
         record["rows"][value["key"]] = {"file": file.name, "holder": holder}

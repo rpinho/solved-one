@@ -1,0 +1,38 @@
+from pathlib import Path
+import sys
+
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+from objectives import compare_bound
+
+
+def test_maximize_radius_with_exact_decimal_comparison():
+    threshold = "0.123456789012345678"
+    record = {"value": f"r ≥ {threshold}", "objective": {"sense": "max", "threshold": threshold}}
+    assert compare_bound(record, "r ≥ 0.123456789012345679") == 1
+    assert compare_bound(record, "r ≥ 0.1234567890123456780") == 0
+    assert compare_bound(record, "r ≥ 0.123456789012345677") == -1
+
+
+def test_minimize_energy_with_equivalent_rational_and_decimal():
+    record = {"value": "E ≤ 0.125", "objective": {"sense": "min", "threshold": "1/8"}}
+    assert compare_bound(record, "0.125") == 0
+    assert compare_bound(record, "E ≤ 1/9") == 1
+    assert compare_bound(record, "E ≤ 1/7") == -1
+
+
+def test_reject_stale_threshold_and_wrong_bound_direction():
+    record = {"value": "7", "objective": {"sense": "max", "threshold": "8"}}
+    with pytest.raises(ValueError, match="disagrees"):
+        compare_bound(record, "9")
+    record["objective"]["threshold"] = "7"
+    with pytest.raises(ValueError, match="wrong direction"):
+        compare_bound(record, "r ≤ 9")
+
+
+@pytest.mark.parametrize("malformed", [0.125, "1/0", "1/2 trailing", "NaN"])
+def test_reject_non_exact_receipts(malformed):
+    record = {"value": "1", "objective": {"sense": "min", "threshold": "1"}}
+    with pytest.raises(ValueError):
+        compare_bound(record, malformed)

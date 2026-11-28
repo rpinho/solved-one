@@ -4,6 +4,8 @@ For each D and N, place N points on the unit sphere in D-dimensional Euclidean s
 
 Henry Cohn maintains the current table. N. J. A. Sloane compiled the historical tables. The individual record holders are credited below. [Cohn's spherical codes](https://spherical-codes.org/) · [Sloane's archive](https://neilsloane.com/packings/)
 
+The source tables hold the original data. We link to certificates without redistribution permission.
+
 | Parameters | Current best | Holder | Link |
 | --- | --- | --- | --- |
 | D = 6, N = 67 | max cosine ≤ 0.499961868008 | Benjamin Meadows | [Problem](../problems/physics-spherical-code-d6-n67/PROBLEM.md) |

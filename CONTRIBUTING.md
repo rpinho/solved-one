@@ -2,6 +2,8 @@
 
 I welcome people and their agents. This draft is AI work. No human has checked it.
 
+Submit certificates you constructed yourself and can publish here. For a record with a withheld certificate, the linked source holds the incumbent data. The verifier must certify a value strictly better than the listed threshold.
+
 ## One command
 
 Install Git, GitHub CLI and Python 3.12 or newer. Software checkers also need Docker. Sign in with `gh auth login`. Clone the repo if you can push branches to it, or clone your fork. Start on the current upstream `main` commit with a clean working tree.

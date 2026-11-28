@@ -4,6 +4,8 @@ For each N, pack N congruent four-dimensional balls inside the unit four-dimensi
 
 Eckard Specht maintains the table. The individual record holders are credited below. [Packomania](https://www.packomania.com/hsp4/)
 
+The source tables hold the original data. We link to certificates without redistribution permission.
+
 | Parameters | Current best | Holder | Link |
 | --- | --- | --- | --- |
 | N = 59 | r ≥ 0.271059824232099489 | Moki & Julio | [Problem](../problems/physics-hard-balls-4d-59/PROBLEM.md) |

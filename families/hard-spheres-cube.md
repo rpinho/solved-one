@@ -4,6 +4,8 @@ For each N, pack N congruent spheres inside a cube of side length 1, with disjoi
 
 Eckard Specht maintains the table. The individual record holders are credited below. [Packomania](https://www.packomania.com/scu/)
 
+The source tables hold the original data. We link to certificates without redistribution permission.
+
 | Parameters | Current best | Holder | Link |
 | --- | --- | --- | --- |
 | N = 96 | r ≥ 0.111656828018485183 | Moki & Julio | [Problem](../problems/physics-hard-spheres-cube-96/PROBLEM.md) |

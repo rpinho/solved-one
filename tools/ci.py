@@ -10,6 +10,8 @@ import subprocess
 import sys
 import tempfile
 
+from objectives import compare_bound
+
 ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / ".solved-one-work"
 MAX_BYTES = 2_000_000
@@ -72,14 +74,22 @@ def diff_submission(repo, base, head):
     return path
 
 
-def check_file(problem, file, *, baseline=False, native=False):
-    timeout = 540 if (problem / "source.json").exists() else 60
+def check_file(problem, file, *, baseline=False, native=False, record=None, trusted_control=False):
+    if record is None:
+        record = json.loads((problem / "best" / "record.json").read_text())
+    withheld = record.get("certificate") == "withheld"
+    if withheld and record["active"] is not None:
+        raise Refused("a withheld record must have a null active certificate")
+    # Exact math fixtures can exceed a submission's deadline on a shared host.
+    timeout = 120 if trusted_control else 60
+    if (problem / "source.json").exists():
+        timeout = 540
     env = os.environ.copy()
     env.pop("OPEN_PROBLEMS_NATIVE", None)
     if native:
         env["OPEN_PROBLEMS_NATIVE"] = "1"
     command = [sys.executable, "-I", "-B", str(problem / "verify.py")]
-    if baseline:
+    if baseline or withheld:
         command.append("--baseline")
     command.append(str(file.resolve()))
     with subprocess.Popen(
@@ -98,7 +108,12 @@ def check_file(problem, file, *, baseline=False, native=False):
             if isinstance(exc, KeyboardInterrupt):
                 raise
             raise Refused(f"verifier stopped before finishing ({timeout}s limit)") from exc
-    return process.returncode, out.strip(), err.strip()
+    result = process.returncode, out.strip(), err.strip()
+    if withheld and not baseline and process.returncode == 0:
+        value = accepted(result)["value"]
+        if compare_bound(record, value) <= 0:
+            return 1, "No improvement: not strictly better", ""
+    return result
 
 
 def validate_file(file):
@@ -197,28 +212,41 @@ def run_controls(native):
         record = json.loads((problem / "best" / "record.json").read_text())
         with tempfile.TemporaryDirectory(prefix="control-", dir=WORK) as temp:
             work = Path(temp)
-            active = problem / "best" / record["active"]
-            copy = work / active.name
-            shutil.copyfile(active, copy)
-            software = (problem / "source.json").is_file()
-            label = "current best against unchanged pin" if software else "baseline"
-            refusal = "No improvement: not strictly better" if software else "No improvement"
-            cases = [(label, active, 0, True, ""), ("duplicate", copy, 1, False, refusal)] + [
+            withheld = record.get("certificate") == "withheld"
+            if withheld:
+                worse = problem / "controls" / "synthetic-worse.json"
+                primary = [
+                    ("synthetic worse is valid", worse, 0, True, ""),
+                    ("synthetic worse", worse, 1, False, "No improvement"),
+                ]
+            else:
+                active = problem / "best" / record["active"]
+                copy = work / active.name
+                shutil.copyfile(active, copy)
+                software = (problem / "source.json").is_file()
+                label = "current best against unchanged pin" if software else "baseline"
+                refusal = "No improvement: not strictly better" if software else "No improvement"
+                primary = [(label, active, 0, True, ""), ("duplicate", copy, 1, False, refusal)]
+            cases = primary + [
                 (name, problem / "controls" / file, code, baseline, match)
                 for name, file, code, baseline, match in cases
             ]
             for name, file, expected, baseline, contains in cases:
                 try:
                     validate_file(file)
-                    code, out, err = check_file(problem, file, baseline=baseline, native=native)
+                    code, out, err = check_file(
+                        problem, file, baseline=baseline, native=native, record=record, trusted_control=True,
+                    )
                     passed = code == expected and contains in out
                     if code == 0:
-                        accepted((code, out, err))
+                        receipt = accepted((code, out, err))
+                        if withheld and name == "synthetic worse is valid":
+                            passed = passed and compare_bound(record, receipt["value"]) < 0
                     print(f"{'PASS' if passed else 'FAIL'} {problem.name} / {name}"
                           f" · exit {code} · {out}", flush=True)
                     if not passed and err:
                         print(err, file=sys.stderr, flush=True)
-                except (Refused, OSError) as exc:
+                except (Refused, OSError, ValueError) as exc:
                     passed = False
                     print(f"FAIL {problem.name} / {name} · {exc}", flush=True)
                 if not passed:

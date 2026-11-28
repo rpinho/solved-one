@@ -14,6 +14,7 @@ class Family:
     statement: str
     source: str
     credit: str
+    data: str = "The source tables hold the original data. We link to certificates without redistribution permission."
 
 
 FAMILIES = {
@@ -108,7 +109,41 @@ FAMILIES = {
         '[The On-Line Encyclopedia of Integer Sequences, A399138](https://oeis.org/A399138). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).',
         'Aleksei Kudriashov published the bounds and witnesses attached to A399138.',
     ),
+    "covering-design": Family(
+        "Covering designs",
+        "Minimize the number of k-element blocks needed to cover every t-element subset of v points.",
+        "[La Jolla Coverings Repository](https://www.dmgordon.org/cover/)",
+        "Daniel M. Gordon maintains the repository.",
+        "The La Jolla archive holds the original block lists, which are linked under this repository's data policy. Author-licensed lists carry their licence on the problem page.",
+    ),
+    "golomb-ruler": Family(
+        "Golomb rulers",
+        "Minimize the span of an integer ruler with N marks and no repeated distances.",
+        "[Rokicki and Dogon](https://cube20.org/golomb/)",
+        "Tomas Rokicki and Gil Dogon publish the lengths and marks.",
+    ),
+    "ramsey-lower": Family(
+        "Two-colour Ramsey lower bounds",
+        "Maximize the order of a red-blue complete graph with no blue K_s or red K_t.",
+        "[Small Ramsey Numbers](https://doi.org/10.37236/21) · [Leaps in Bounds](https://leapsinbounds.org/)",
+        "Individual records identify the collection and original construction.",
+    ),
+    "vdw-lower": Family(
+        "Van der Waerden lower bounds",
+        "Maximize the length of an r-coloured interval with no monochromatic k-term arithmetic progression.",
+        "[Monroe](https://doi.org/10.61091/jcmcc128-19) · [Leaps in Bounds](https://leapsinbounds.org/)",
+        "Individual records credit the authors of the explicit colourings.",
+    ),
 }
+
+for q in (2, 3, 4):
+    FAMILIES[f"linear-code-q{q}"] = Family(
+        f"Linear codes over GF({q})",
+        "Maximize minimum Hamming distance at the specified length n and dimension k.",
+        "[CodeTables](https://www.codetables.de/BKLC/index.html)",
+        "Markus Grassl maintains CodeTables. Individual records credit the constructors.",
+        "CodeTables holds the source bounds and constructions. We link to those constructions because redistribution permission was not established.",
+    )
 
 
 def group_records(problem_records):
@@ -135,6 +170,8 @@ def render_page(family, instances):
         metadata.statement,
         "",
         f"{metadata.credit} The individual record holders are credited below. {metadata.source}",
+        "",
+        metadata.data,
         "",
         "| Parameters | Current best | Holder | Link |",
         "| --- | --- | --- | --- |",
