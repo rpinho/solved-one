@@ -69,3 +69,23 @@ def test_active_sunflower_comparison_preserves_sub_display_improvement():
     new = verifier["root"]([count] * 4)
     assert verifier["compare"](new, old) == 1
     assert verifier["lower_decimal"](old) == verifier["lower_decimal"](new)
+
+
+@pytest.mark.parametrize("source", sorted((Path(__file__).parent / "fixtures/withheld").glob("*.json")),
+                         ids=lambda p: p.stem)
+def test_published_lower_bound_at_scoring_precision(source):
+    import json
+    from fractions import Fraction
+
+    reference = json.loads(source.read_text())
+    path = Path(__file__).resolve().parents[1] / "problems" / source.stem / "best/record.json"
+    record = json.loads(path.read_text())
+    # Once a submitted witness replaces the seed its bound may be stronger.
+    scale = 10**reference["places"]
+    raw = Fraction(reference["published_lower"]) * scale
+    seed = Fraction(raw.numerator // raw.denominator, scale)
+    assert compare_bound(record, str(seed)) <= 0
+    if record.get("certificate") == "withheld":
+        assert compare_bound(record, str(seed)) == 0
+        assert compare_bound(record, str(seed + Fraction(1, scale))) == 1
+    assert compare_bound(record, reference["old_headline"]) < 0

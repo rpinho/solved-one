@@ -1,6 +1,6 @@
 {
   "name": "Tao C1c – Barnard–Steinerberger autocorrelation constant",
-  "value": "C1c ≥ 0.410378195",
+  "value": "C1c ≥ 0.410378195722515456620",
   "holder": "@SeanSagait",
   "extension": "json",
   "active": null,
@@ -10,6 +10,6 @@
   "data_licence": "withheld",
   "objective": {
     "sense": "max",
-    "threshold": "0.410378195"
+    "threshold": "0.410378195722515456620"
   }
 }

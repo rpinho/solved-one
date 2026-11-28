@@ -106,7 +106,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Square, pronic and cubic term | No counterexample below 100,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a270488-existence/PROBLEM.md) |
 | Supkar–Yaddanapudi chromatic coefficient | 11020 | @rpinho | [Problem](problems/supkar-yaddanapudi-gamma/PROBLEM.md) |
 | Tao C1a – Sidon autocorrelation constant | C1a ≤ 1.5027434868 | Atris Labs | [Problem](problems/c1a-sidon-autocorrelation/PROBLEM.md) |
-| Tao C1c – Barnard–Steinerberger autocorrelation constant | C1c ≥ 0.410378195 | @SeanSagait | [Problem](problems/c1c-barnard-steinerberger/PROBLEM.md) |
+| Tao C1c – Barnard–Steinerberger autocorrelation constant | C1c ≥ 0.410378195722515456620 | @SeanSagait | [Problem](problems/c1c-barnard-steinerberger/PROBLEM.md) |
 | Tao C1d – signed autoconvolution constant | C1d ≤ 1.4513061918499* | Arhan Canli | [Problem](problems/c1d-signed-autocorrelation/PROBLEM.md) |
 | Tao C3b – Kakeya-type sum-difference exponent | C3b ≥ 1.77898884 | Mosaic Intelligence | [Problem](problems/c3b-kakeya-sum-difference/PROBLEM.md) |
 | Tao C3c, four-slope sum-difference exponent | 1674894211307116228764343737060957167779440390811/1000000000000000000000000000000000000000000000000 | Manvir Jaswal | [Problem](problems/tao-c3c-lower/PROBLEM.md) |

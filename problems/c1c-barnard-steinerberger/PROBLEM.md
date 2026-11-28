@@ -13,12 +13,14 @@ For a nonnegative integrable f with positive mass, divide the smallest value of 
 [Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/1c.md)
 
 <!-- current:start -->
-Current best: **C1c ≥ 0.410378195** · @SeanSagait. [Source](https://github.com/SeanSagait/c1c-autocorrelation-certificate/blob/308005a40a6df640b4f2124ef7d812522b792f42/pwcert_p20_dps40_S120.json). The incumbent certificate is withheld.
+Current best: **C1c ≥ 0.410378195722515456620** · @SeanSagait. [Source](https://github.com/SeanSagait/c1c-autocorrelation-certificate/blob/308005a40a6df640b4f2124ef7d812522b792f42/pwcert_p20_dps40_S120.json). The incumbent certificate is withheld.
 <!-- current:end -->
 
 ## Sources and credit
 
 I rebuilt the piecewise-polynomial witness from the spike and coefficients in the pinned artifact. The scorer checks the source’s stated threshold T minus its rational margin. Earlier lower-bound constructions are credited in the table to Barnard–Steinerberger, rozetyp, Dennis Koshta, Kristian Julsgaard, Arhan Canli and the Esc2026 contributor listed in the pinned table. Canli independently replayed the piecewise-polynomial record. [@SeanSagait data at 308005a](https://github.com/SeanSagait/c1c-autocorrelation-certificate/blob/308005a40a6df640b4f2124ef7d812522b792f42/pwcert_p20_dps40_S120.json)
+
+The threshold uses the first 21 decimal places of the lower bound from the exact source certificate, rounded down at the submission checker’s precision. [Published claim](https://github.com/SeanSagait/c1c-autocorrelation-certificate/blob/308005a40a6df640b4f2124ef7d812522b792f42/README.md#claim)
 
 ## Submission
 
