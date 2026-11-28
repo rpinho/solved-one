@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title description">
+  <title id="title">Erdős #7, distinct odd covering systems · Solved One</title>
+  <desc id="description">Erdős #7, distinct odd covering systems. Current best: No odd distinct covering system known. Holder: Open (Erdős and Selfridge). Beat it: github.com/rpinho/solved-one</desc>
+  <rect width="1200" height="675" fill="#f5f3eb"/>
+  <path d="M0 0H1200V10H0Z" fill="#287367"/>
+  <g font-family="Helvetica, Arial, sans-serif">
+    <text x="72" y="69" font-size="27" font-weight="700" fill="#275f56">Solved One</text>
+    <path d="M72 94H1128" stroke="#c4d2c5"/>
+    <g fill="#162f29" font-size="48" font-weight="700">
+    <text x="72" y="153">Erdős #7, distinct odd covering</text>
+    <text x="72" y="204">systems</text>
+    </g>
+    <rect x="72" y="278" width="1056" height="208" rx="16" fill="#162f29"/>
+    <text x="108" y="323" font-size="23" font-weight="700" fill="#b3d7c9">Current best</text>
+    <g font-family="Menlo, Consolas, monospace" fill="#bcf1d7" font-size="41" font-weight="700">
+    <text x="108" y="413">No odd distinct covering system known</text>
+    </g>
+    <text x="72" y="532" font-size="21" font-weight="700" fill="#275f56">Holder</text>
+    <g fill="#162f29" font-size="28" font-weight="700">
+    <text x="72" y="569">Open (Erdős and Selfridge)</text>
+    </g>
+    <text x="72" y="642" font-size="24" fill="#275f56">Beat it: github.com/rpinho/solved-one</text>
+  </g>
+</svg>
