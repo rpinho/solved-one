@@ -12,6 +12,7 @@ import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / ".solved-one-work"
+MAX_BYTES = 2_000_000
 COMMIT = re.compile(r"[0-9a-f]{40}")
 LOGIN = r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?"
 SUBMISSION = re.compile(
@@ -101,9 +102,12 @@ def check_file(problem, file, *, baseline=False, native=False):
 
 
 def validate_file(file):
-    if file.is_symlink() or not file.is_file() or file.stat().st_size > 2_000_000:
+    if file.is_symlink() or not file.is_file() or file.stat().st_size > MAX_BYTES:
         raise Refused("expected a regular submission of at most 2 MB")
-    data = file.read_bytes()
+    validate_content(file.read_bytes())
+
+
+def validate_content(data):
     try:
         data.decode("utf-8")
     except UnicodeDecodeError as exc:
@@ -125,22 +129,32 @@ def accepted(result):
     return receipt
 
 
-def check_pr(base, head, author):
-    if git(ROOT, "rev-parse", "HEAD").decode().strip() != base or git(ROOT, "status", "--porcelain"):
-        raise Refused("run PR checks from a clean checkout of the trusted base")
-    path = diff_submission(ROOT, base, head)
+def submission_problem(path, author, base):
     problem, _ = problem_info(path, author)
     if (problem / "best" / Path(path).name).exists():
         raise Refused("that submission number has already been used")
     if git(ROOT, "ls-tree", "-r", "-z", base, "--", f"submissions/{problem.name}/"):
         raise Refused("a merged submission for this problem is waiting to be recorded")
-    if int(git(ROOT, "cat-file", "-s", f"{head}:{path}")) > 2_000_000:
-        raise Refused("submission exceeds 2 MB")
+    return problem
+
+
+def check_submission(problem, path, content):
+    validate_content(content)
+    WORK.mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(prefix="submission-", dir=WORK) as temp:
         file = Path(temp) / Path(path).name
-        file.write_bytes(git(ROOT, "show", f"{head}:{path}"))
-        validate_file(file)
-        receipt = accepted(check_file(problem, file))
+        file.write_bytes(content)
+        return accepted(check_file(problem, file))
+
+
+def check_pr(base, head, author):
+    if git(ROOT, "rev-parse", "HEAD").decode().strip() != base or git(ROOT, "status", "--porcelain"):
+        raise Refused("run PR checks from a clean checkout of the trusted base")
+    path = diff_submission(ROOT, base, head)
+    problem = submission_problem(path, author, base)
+    if int(git(ROOT, "cat-file", "-s", f"{head}:{path}")) > MAX_BYTES:
+        raise Refused("submission exceeds 2 MB")
+    receipt = check_submission(problem, path, git(ROOT, "show", f"{head}:{path}"))
     print(f"PASS {path} · {receipt['value']}")
 
 
