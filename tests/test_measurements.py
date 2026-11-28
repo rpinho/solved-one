@@ -5,6 +5,7 @@ import sys
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+import patch_check
 from patch_check import CheckError, parse_measurements
 
 
@@ -32,3 +33,34 @@ def test_invalid_measurement(field, bad, reason):
     data[field] = bad
     with pytest.raises(CheckError, match=reason):
         parse_measurements(json.dumps(data))
+
+
+@pytest.mark.parametrize(("submission_ns", "expected"), [
+    (99_999_999, 0),
+    (100_000_000, 1),
+    (100_000_001, 1),
+])
+def test_one_nanosecond_at_strict_five_percent_margin(submission_ns, expected, tmp_path, monkeypatch, capsys):
+    # Exercise the release decision with two deterministic timer readings.
+    problem = patch_check.ROOT / "problems" / "deeptools-bigwig"
+    record = json.loads((problem / "best/record.json").read_text())
+    patch = problem / "best" / record["active"]
+    monkeypatch.setattr(patch_check, "WORK", tmp_path)
+    monkeypatch.setattr(patch_check, "upstream", lambda *_: tmp_path)
+    monkeypatch.setattr(patch_check, "patched_files", lambda *_: {})
+    monkeypatch.setattr(patch_check, "build_pin", lambda *_: None)
+    times = iter([105_000_000, submission_ns])
+
+    def measurements(*_):
+        result = sample()
+        result["tests"]["regression"] = result["tests"]["upstream"].copy()
+        result["ns"] = [next(times)] * 5
+        return result
+
+    monkeypatch.setattr(patch_check, "benchmark", measurements)
+    assert patch_check.verify(problem, patch, old_best=True, native=True) == expected
+    output = capsys.readouterr().out
+    if expected == 1:
+        prefix, _, output = output.partition(" · ")
+        assert prefix == "No improvement: not strictly better"
+    assert json.loads(output)["value"] == "1.050× speedup over the pin"
