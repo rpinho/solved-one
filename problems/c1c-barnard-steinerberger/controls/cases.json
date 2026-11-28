@@ -19,5 +19,19 @@
     2,
     false,
     "autocorrelation is below"
+  ],
+  [
+    "endpoint grid exceeds declared bit limit",
+    "endpoint-grid-over-budget.json",
+    2,
+    false,
+    "endpoint denominator too large"
+  ],
+  [
+    "coefficient LCM exceeds declared bit limit",
+    "coefficient-lcm-over-budget.json",
+    2,
+    false,
+    "coefficient denominator too large"
   ]
 ]

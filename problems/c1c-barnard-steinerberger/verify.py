@@ -59,6 +59,14 @@ DIRECTION = 1
 from math import comb, lcm
 
 
+def bounded_lcm(denominators, bits, message):
+    common = 1
+    for denominator in denominators:
+        common = lcm(common, denominator)
+        require(common.bit_length() <= bits, message)
+    return common
+
+
 def coefficient(v):
     require((type(v) is int and v.bit_length() <= 100) or
             (type(v) is str and 1 <= len(v) <= 1000), "coefficient size out of range")
@@ -155,13 +163,13 @@ def score(doc):
         require(type(coeffs) is list and 1 <= len(coeffs) <= 21, "degree exceeds 20")
         parsed.append((lo,hi,list(map(coefficient,coeffs))))
         end = hi
-    grid = lcm(*(x.denominator for lo,hi,_ in parsed for x in (lo,hi)))
-    require(grid.bit_length() <= 160, "endpoint denominator too large")
+    grid = bounded_lcm((x.denominator for lo,hi,_ in parsed for x in (lo,hi)),
+                       160, "endpoint denominator too large")
     powers = [grid**i for i in range(21)]
     parsed = [(int(lo*grid),int(hi*grid),[c/powers[i] for i,c in enumerate(poly)])
               for lo,hi,poly in parsed]
-    denom = lcm(*(c.denominator for _,_,poly in parsed for c in poly))
-    require(denom.bit_length() <= 4400, "coefficient denominator too large")
+    denom = bounded_lcm((c.denominator for _,_,poly in parsed for c in poly),
+                        4400, "coefficient denominator too large")
     pieces = [(lo,hi,[int(c*denom) for c in poly]) for lo,hi,poly in parsed]
     integral = 0
     for lo,hi,poly in pieces:
