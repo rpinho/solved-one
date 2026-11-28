@@ -1,0 +1,17 @@
+# Tao C10c, Spencer discrepancy constant
+
+For each real square matrix of order n with entries in [-1,1], choose a sign for each column to minimize the largest absolute row sum. The supremum of this minimum divided by sqrt(n) is C10c. Improve its lower bound.
+
+[Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/10c.md)
+
+<!-- current:start -->
+Current best: **C10c ≥ 5/sqrt(8)** · Y. H.. [Certificate](best/certificate.json)
+<!-- current:end -->
+
+## Sources and credit
+
+I rebuilt the eight rows from the perfect Hamming-code witness printed in the pinned table. Earlier listed lower bounds are the trivial order-one example, Bandeira’s order-two example, Sebastian Griego’s order-six certificate, Chuhan Xie’s order-nine certificate, and Youhua Li’s order-seventeen certificate. The pinned page identifies their full references.
+
+## Submission
+
+Submit `matrix`, a square array of order 1 to 16. Entries are integers or fraction strings such as `-3/7`. The common denominator is limited to 4,096 bits. The checker enumerates every signing up to global reversal and compares the squared normalized discrepancies exactly.

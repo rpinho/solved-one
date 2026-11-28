@@ -1,0 +1,17 @@
+# Tao C27a, chromatic number of the plane
+
+The unit-distance graph on the plane joins points at distance one. Improve the lower bound on its chromatic number by giving a finite unit-distance graph that needs more colors.
+
+[Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/27a.md)
+
+<!-- current:start -->
+Current best: **C27a ≥ 5** · Aubrey de Grey, with Heule’s 529-vertex witness. [Certificate](best/certificate.json)
+<!-- current:end -->
+
+## Sources and credit
+
+I used Heule’s coordinates and edges and rebuilt the three symmetry-breaking unit clauses following Zhang’s public reproduction. The three pinned vertices form a unit triangle, so the colors can be renamed to realize the pins. The checker verifies the trimmed proof by unit propagation. The table credits Moser–Moser and the earlier classical constructions for lower bounds of three and four, de Grey for five, and Exoo–Ismailescu for an independent proof. Open PR #407 cites a Lean-formalized lower bound of six. [de Grey, arXiv v1](https://arxiv.org/abs/1804.02385v1) · [Heule data](https://github.com/MarijnHeule/CNP-SAT/tree/bb414955a6ef5f49f7df2b245b1e778aa67c068a) · [Open #407](https://github.com/teorth/optimizationproblems/pull/407)
+
+## Submission
+
+Submit `radicands` (distinct small primes), a positive common `denominator`, two coordinates per entry in `vertices`, and zero-based `edges`. A coordinate lists coefficients on square roots of products of the radicands in bit-mask order. Give `colors` (the number ruled out), a symmetry-breaking `clique`, and `proof` as base85 of an XZ-compressed textual reverse-unit-propagation refutation with optional clause deletions. The checker reconstructs the coloring clauses, verifies each edge length, and tests the proof through the empty clause.

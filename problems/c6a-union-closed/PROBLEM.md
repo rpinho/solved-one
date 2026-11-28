@@ -1,0 +1,17 @@
+# Tao C6a, union-closed sets
+
+In a finite union-closed family with nonempty union, how small can the largest fraction of sets containing any one element be? Improve the upper bound on that infimum.
+
+[Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/6a.md)
+
+<!-- current:start -->
+Current best: **C6a ≤ 1/2** · Folklore, matching Frankl’s conjecture. [Certificate](best/certificate.json)
+<!-- current:end -->
+
+## Sources and credit
+
+The full power set of a one-element set gives the table’s upper bound. The conjecture is attributed to Péter Frankl (the 1976 conjecture, cited in his 1995 survey). The pinned table lists lower-bound work by Gilmer, Alweiss–Huang–Sellke, Chase–Lovett, Pebody, Sawin, Cambie, Yu and Liu.
+
+## Submission
+
+Submit a JSON object with a `sets` array of distinct nonnegative bit masks on at most 200 elements. Use at most 2,500 sets. The checker recomputes union closure and all element frequencies. The largest frequency must be below the incumbent’s exact fraction.

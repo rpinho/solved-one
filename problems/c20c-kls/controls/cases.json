@@ -1,0 +1,1 @@
+[["zero normal","zero-normal.json",2,false,"normal must be nonzero"],["outside cut","outside-cut.json",2,false,"cut must split positive volume"]]

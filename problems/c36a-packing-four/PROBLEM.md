@@ -1,0 +1,17 @@
+# Tao C36a, sphere packing density in four dimensions
+
+Improve the lower bound on the best density of equal-radius sphere packings in four dimensions. The D4 lattice provides the table’s construction.
+
+[Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/36a.md)
+
+<!-- current:start -->
+Current best: **C36a ≥ pi^2/16** · Classical D4 lattice, recorded by de Laat, Oliveira Filho and Vallentin. [Certificate](best/certificate.json)
+<!-- current:end -->
+
+## Sources and credit
+
+I rebuilt a D4 basis and used its integer Gram matrix. The pinned table credits the center-density record to de Laat–Oliveira Filho–Vallentin and includes upper bounds from Cohn–Elkies and subsequent work.
+
+## Submission
+
+Submit a positive definite rational four-by-four `gram` matrix, `shifts` (1 to 24 distinct four-vectors with basis coordinates in [0,1)), and positive `radius_squared`. A copy of the ball is placed at each shift in every period. The checker enumerates all lattice offsets that could overlap, then compares densities after squaring and cancelling pi^4. Ill-conditioned inputs whose derived offset search exceeds the stated budget are outside the format.

@@ -1,0 +1,17 @@
+# Tao C39a, Hadwiger illumination number in three dimensions
+
+Improve the lower bound on the largest number of directions needed to illuminate the boundary of a three-dimensional convex body. A direction illuminates a point when a small move along it enters the interior.
+
+[Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/39a.md)
+
+<!-- current:start -->
+Current best: **C39a ≥ 8** · Classical cube construction. [Certificate](best/certificate.json)
+<!-- current:end -->
+
+## Sources and credit
+
+I rebuilt the cube. Opposing face normals make each pair of distinct vertices incompatible. The pinned Adler–Balko–Pikhurko table reference records this lower bound and credits Prymak and Papadoperakis for prior upper bounds.
+
+## Submission
+
+Submit bounded-polytope data using `planes` as [nx,ny,nz,b] for inequalities n·x≤b, with b positive. The checker may intersect with a box strictly containing the listed `vertices`. Give a claimed `colors` lower bound and `obstructions` with two to four vertex indices and positive `terms` [active plane index, multiplier]. The weighted normals must sum to zero. A direction cannot illuminate an entire obstructed subset. The checker exhausts partitions to show fewer directions cannot suffice.

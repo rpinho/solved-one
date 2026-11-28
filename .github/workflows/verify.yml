@@ -30,7 +30,7 @@ jobs:
         run: |
           [[ "$HEAD_SHA" =~ ^[0-9a-f]{40}$ ]]
           gh api --method POST "repos/$GITHUB_REPOSITORY/statuses/$HEAD_SHA" \
-            -f state=pending -f context="open-problems / verify" \
+            -f state=pending -f context="solved-one / verify" \
             -f target_url="$RUN_URL" -f description="Checking the submission" >/dev/null
 
       - name: Check out the trusted base
@@ -71,5 +71,5 @@ jobs:
           printf '## Submission verdict\n\n%s\n' "$verdict" >> "$GITHUB_STEP_SUMMARY"
           [[ "$HEAD_SHA" =~ ^[0-9a-f]{40}$ ]]
           gh api --method POST "repos/$GITHUB_REPOSITORY/statuses/$HEAD_SHA" \
-            -f state="$state" -f context="open-problems / verify" \
+            -f state="$state" -f context="solved-one / verify" \
             -f target_url="$RUN_URL" -f description="$verdict" >/dev/null

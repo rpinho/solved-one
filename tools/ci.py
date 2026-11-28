@@ -11,7 +11,7 @@ import sys
 import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
-WORK = ROOT / ".open-problems-work"
+WORK = ROOT / ".solved-one-work"
 COMMIT = re.compile(r"[0-9a-f]{40}")
 LOGIN = r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?"
 SUBMISSION = re.compile(

@@ -40,4 +40,4 @@ python3 tools/promote.py submissions/<slug>/<github-handle>-<n>.<ext>
 
 This rechecks the file, moves it into `best/`, and updates the problem page, README and credits. I commit those updates. Until then, the next PR for that problem waits for the record to catch up.
 
-Before enabling merges, require the **open-problems / verify** commit status from GitHub Actions and require branches to be up to date with `main`. Keep the base workflow and problem checkers on the protected branch. Enable auto-merge if available and wanted. This local draft has no GitHub repository settings.
+Before enabling merges, require the **solved-one / verify** commit status from GitHub Actions and require branches to be up to date with `main`. Keep the base workflow and problem checkers on the protected branch. Enable auto-merge if available and wanted. This local draft has no GitHub repository settings.

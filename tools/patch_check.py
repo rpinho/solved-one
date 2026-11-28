@@ -15,7 +15,7 @@ from time import monotonic
 import uuid
 
 ROOT = Path(__file__).resolve().parents[1]
-WORK = ROOT / ".open-problems-work"
+WORK = ROOT / ".solved-one-work"
 RUNNER = ROOT / "tools" / "benchmark_suite.py"
 PIN = re.compile(r"[0-9a-f]{40}")
 REPO = re.compile(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+")
@@ -81,7 +81,7 @@ def patched_files(source, patch, allowed, work):
 def ensure_image(timeout):
     tools = ROOT / "tools"
     config = (tools / "Dockerfile").read_bytes() + (tools / "software-requirements.txt").read_bytes()
-    image = "open-problems-checker:" + hashlib.sha256(config).hexdigest()[:16]
+    image = "solved-one-checker:" + hashlib.sha256(config).hexdigest()[:16]
     status = subprocess.run(["docker", "image", "inspect", image], capture_output=True, timeout=10)
     if status.returncode == 0:
         return image
@@ -100,7 +100,7 @@ def mount(source, target, *, writable=False):
 
 
 def run(command, image, timeout, binds=(), *, build=False):
-    name = f"open-problems-benchmark-{uuid.uuid4().hex}"
+    name = f"solved-one-benchmark-{uuid.uuid4().hex}"
     if image:
         user = f"{os.getuid()}:{os.getgid()}" if build else "65534:65534"
         command = [
