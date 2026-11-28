@@ -46,10 +46,12 @@ cp -- "$source_file" "$destination"
 git add -- "$destination"
 git commit -m "Submit $slug witness" -- "$destination"
 git push -u origin "$branch"
-head="$branch"
-if [[ "$remote_repo" != "$target" ]]; then
-    head="${remote_repo%%/*}:$branch"
-fi
 printf -v body 'Submission: `%s`. Local verifier passed.' "$destination"
-gh pr create --repo "$target" --base main --head "$head" \
-    --title "Submit $slug witness" --body "$body"
+if [[ "$remote_repo" != "$target" ]]; then
+    gh api --method POST "repos/$target/pulls" \
+        -f base=main -f head="${remote_repo%%/*}:$branch" -f head_repo="${remote_repo#*/}" \
+        -f title="Submit $slug witness" -f body="$body" --jq .html_url
+else
+    gh pr create --repo "$target" --base main --head "$branch" \
+        --title "Submit $slug witness" --body "$body"
+fi
