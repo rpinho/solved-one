@@ -1,0 +1,57 @@
+name: Verifier controls
+
+on: push
+
+permissions:
+  contents: read
+
+jobs:
+  controls:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Test intake, objectives and regression fixtures
+        run: |
+          python3 -m venv "$RUNNER_TEMP/test-env"
+          "$RUNNER_TEMP/test-env/bin/pip" install pytest==8.3.5
+          "$RUNNER_TEMP/test-env/bin/python" -B -m pytest -q
+      - name: Replay mathematical incumbents and controls
+        run: python3 -B tools/ci.py controls --math
+  software:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        problem:
+          - celleval-centroids
+          - celleval-pseudobulk
+          - cooler-dense
+          - cooler-pixels
+          - deeptools-bigwig
+          - inspectrobots-html
+          - inspectrobots-video
+          - mdtraj-contacts
+          - nibabel-tck
+          - pairtools-select
+          - paperqa-partitioned
+          - paperqa-retrieval
+          - perceval-probabilities
+          - pybedtools-bam-count
+          - pybedtools-cram-count
+          - pyteomics-filter
+          - pyteomics-qvalues
+          - skbio-msa
+          - spglib-hall
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Replay Docker fixtures
+        env:
+          PROBLEM: ${{ matrix.problem }}
+        run: python3 -B tools/ci.py controls --problem "$PROBLEM"

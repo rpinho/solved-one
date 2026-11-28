@@ -205,9 +205,16 @@ def control_diff(work):
         raise Refused("fake PR touching a second path was accepted")
 
 
-def run_controls(native):
+def run_controls(native, *, math_only=False, slug=None):
     failures = []
-    for problem in sorted((ROOT / "problems").iterdir()):
+    problems = sorted((ROOT / "problems").iterdir())
+    if slug:
+        problems = [problem for problem in problems if problem.name == slug]
+        if not problems:
+            raise Refused("unknown control target")
+    for problem in problems:
+        if math_only and (problem / "source.json").is_file():
+            continue
         cases = json.loads((problem / "controls" / "cases.json").read_text())
         record = json.loads((problem / "best" / "record.json").read_text())
         with tempfile.TemporaryDirectory(prefix="control-", dir=WORK) as temp:
@@ -266,6 +273,9 @@ def main():
     sub = parser.add_subparsers(dest="mode")
     controls = sub.add_parser("controls")
     controls.add_argument("--native-controls", action="store_true")
+    selection = controls.add_mutually_exclusive_group()
+    selection.add_argument("--math", action="store_true", help="run all non-software controls")
+    selection.add_argument("--problem", help="run controls for one problem")
     pr = sub.add_parser("pr")
     pr.add_argument("--base", required=True)
     pr.add_argument("--head", required=True)
@@ -284,7 +294,8 @@ def main():
             validate_file(args.file)
             print(accepted(check_file(problem, args.file))["value"])
         else:
-            run_controls(getattr(args, "native_controls", False))
+            run_controls(getattr(args, "native_controls", False),
+                         math_only=getattr(args, "math", False), slug=getattr(args, "problem", None))
     except (Refused, OSError, subprocess.TimeoutExpired, ValueError) as exc:
         print(f"REJECTED: {exc}", file=sys.stderr)
         return 1
