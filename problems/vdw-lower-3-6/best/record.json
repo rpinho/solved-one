@@ -1,0 +1,21 @@
+{
+  "name": "Van der Waerden lower bound W(3,6)",
+  "value": "11192",
+  "holder": "John R. Rabung and Mark Lotts",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "status": "published incumbent",
+  "family": "vdw-lower",
+  "params": {
+    "r": 3,
+    "k": 6
+  },
+  "source": "https://github.com/daniel-munro/leaps-in-bounds/blob/c563a3eaae9e1b26f07db508a6b2f9857cc3872f/certificates/van-der-waerden/van-der-waerden-3-6-lower-11192.yml",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "11192"
+  }
+}

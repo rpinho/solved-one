@@ -1,0 +1,23 @@
+[
+  [
+    "monochromatic progression",
+    "invalid-1.json",
+    2,
+    false,
+    "Invalid certificate: monochromatic arithmetic progression"
+  ],
+  [
+    "invalid colour",
+    "invalid-2.json",
+    2,
+    false,
+    "Invalid certificate: invalid colour string"
+  ],
+  [
+    "synthetic invalid better",
+    "synthetic-invalid-better.json",
+    2,
+    false,
+    "monochromatic arithmetic progression"
+  ]
+]

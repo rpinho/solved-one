@@ -1,0 +1,21 @@
+# Van der Waerden lower bound W(6,5)
+
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/vdw-lower-6-5/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate vdw-lower-6-5 path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
+Find a longer interval from 1 through N with an 6-colouring that avoids monochromatic arithmetic progressions of length 5 and positive common difference. Such a colouring proves W(6,5) ≥ N+1.
+
+<!-- current:start -->
+Current best: **115262** · Luca Amaru (Synopsys). [Source](https://github.com/daniel-munro/leaps-in-bounds/blob/c563a3eaae9e1b26f07db508a6b2f9857cc3872f/certificates/van-der-waerden/van-der-waerden-6-5-lower-115262.yml). The incumbent certificate is withheld.
+<!-- current:end -->
+
+Supply JSON with colors, an ordered string with one symbol per position from 012345. The first character is the colour of 1.
+
+Published by Leaps in Bounds on 2026-11-24, crediting Luca Amaru and Synopsys.
+
+[Published source](https://github.com/daniel-munro/leaps-in-bounds/blob/c563a3eaae9e1b26f07db508a6b2f9857cc3872f/certificates/van-der-waerden/van-der-waerden-6-5-lower-115262.yml)

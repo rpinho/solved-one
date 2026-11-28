@@ -141,6 +141,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Two-colour Ramsey lower bounds | 31 instances | [Small Ramsey Numbers](https://doi.org/10.37236/21) · [Leaps in Bounds](https://leapsinbounds.org/) | [Family](families/ramsey-lower.md) |
 | van Berkel–Bosma period formula | 15 | van Berkel and Bosma (tabulated value); @rpinho (refutation) | [Problem](problems/van-berkel-bosma-sumfree-5/PROBLEM.md) |
 | van Berkel–Bosma preperiod formula | 15 | @rpinho (small explicit witness) | [Problem](problems/van-berkel-bosma-sumfree-9/PROBLEM.md) |
+| Van der Waerden lower bounds | 20 instances | [Monroe](https://doi.org/10.61091/jcmcc128-19) · [Leaps in Bounds](https://leapsinbounds.org/) | [Family](families/vdw-lower.md) |
 | Zhao–Ge antichain shadow | No counterexample through ground-set size 7 | @rpinho (round-2 sweep) | [Problem](problems/zhao-ge-antichain-shadow/PROBLEM.md) |
 <!-- problems:end -->
 

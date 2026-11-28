@@ -1,0 +1,16 @@
+{
+  "name": "Van der Waerden lower bound W(11,3)",
+  "value": "1194",
+  "holder": "Younes Mouhib",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "status": "published incumbent",
+  "family": "vdw-lower",
+  "params": {
+    "r": 11,
+    "k": 3
+  },
+  "source": "https://github.com/ysmouhib/hj-vdw-reproducibility/blob/13822604a0366274e486d4e139bbbb30015e3a83/certificates/vdw/W_11_3_N1193.json",
+  "data_licence": "MIT (Mouhib)"
+}

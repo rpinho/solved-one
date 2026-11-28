@@ -1,0 +1,23 @@
+# Van der Waerden lower bound W(11,3)
+
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/vdw-lower-11-3/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate vdw-lower-11-3 path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
+Find a longer interval from 1 through N with an 11-colouring that avoids monochromatic arithmetic progressions of length 3 and positive common difference. Such a colouring proves W(11,3) ≥ N+1.
+
+<!-- current:start -->
+Current best: **1194** · Younes Mouhib. [Certificate](best/certificate.json)
+<!-- current:end -->
+
+Supply JSON with colors, an ordered string with one symbol per position from 0123456789a. The first character is the colour of 1.
+
+Published in arXiv:2611.22205. The source letters have been converted to single ordered alphanumeric colour symbols.
+
+[Published source](https://github.com/ysmouhib/hj-vdw-reproducibility/blob/13822604a0366274e486d4e139bbbb30015e3a83/certificates/vdw/W_11_3_N1193.json)
+
+[Author licence](https://github.com/ysmouhib/hj-vdw-reproducibility/blob/13822604a0366274e486d4e139bbbb30015e3a83/LICENSE). Converted to the Solved One colour string.
