@@ -48,7 +48,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Linear code over GF(5), length 129 and dimension 14 | 80 | Ricardo Pinho (candidate) | [Problem](problems/code-gf5-129-14/PROBLEM.md) |
 | Linear code over GF(5), length 130 and dimension 14 | 81 | Ricardo Pinho (candidate) | [Problem](problems/code-gf5-130-14/PROBLEM.md) |
 | Luca–Marques consecutive Fibonacci means | No triple with starting index through 200,000 in the candidate probe | Florian Luca, Diego Marques and Ricardo Pinho (question and candidate sweep) | [Problem](problems/luca-marques-fibonacci-means/PROBLEM.md) |
-| MDTraj – residue contact maps | 7.825× speedup over the pin | @rpinho | [Problem](problems/mdtraj-contacts/PROBLEM.md) |
+| MDTraj – residue contact maps | 8.133× speedup over the pin | @rpinho | [Problem](problems/mdtraj-contacts/PROBLEM.md) |
 | Monomial inflation · first zero of deceleration at n=2 | endpoint interval width ≤ 0.0000002517269303440419553158101252797592 | Ricardo Pinho (AI-assisted) | [Problem](problems/physics-monomial-inflation-endpoint-n2/PROBLEM.md) |
 | Monomial inflation · first zero of deceleration at n=20 | endpoint interval width ≤ 0.0000000000000001704439212915110604506984 | Ricardo Pinho (AI-assisted) | [Problem](problems/physics-monomial-inflation-endpoint-n20/PROBLEM.md) |
 | OEIS A270594(ii), omitted integers | 1 | Ricardo Pinho | [Problem](problems/oeis-a270594-ii-omissions/PROBLEM.md) |
