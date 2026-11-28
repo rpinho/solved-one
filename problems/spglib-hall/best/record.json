@@ -2,7 +2,7 @@
   "name": "Speed up spglib Hall setting searches",
   "extension": "patch",
   "active": "rpinho-653.patch",
-  "value": "11.539× speedup over the pin",
+  "value": "12.138× speedup over the pin",
   "holder": "@rpinho",
   "settled": false,
   "improvements": []

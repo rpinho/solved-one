@@ -13,7 +13,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Banerjee–Smoot Conjecture 6.1, part 1 | 3000360 | AmirMakir | [Problem](problems/banerjee-smoot-conj61-part-1/PROBLEM.md) |
 | Banerjee–Smoot Conjecture 6.1, part 2 | 3000400 | AmirMakir | [Problem](problems/banerjee-smoot-conj61-part-2/PROBLEM.md) |
 | Cube, pronic and signed octagonal term | No counterexample below 100,000,001 | Ricardo Pinho (Sun sweep) | [Problem](problems/oeis-a270469-existence/PROBLEM.md) |
-| deepTools – BigWig rebinning | 3.468× speedup over the pin | @rpinho | [Problem](problems/deeptools-bigwig/PROBLEM.md) |
+| deepTools – BigWig rebinning | 3.137× speedup over the pin | @rpinho | [Problem](problems/deeptools-bigwig/PROBLEM.md) |
 | Electrostatics · Thomson problem with 436 charges | E ≤ 90020.6812680730118265144605028870 | Benjamin Meadows | [Problem](problems/physics-thomson-436/PROBLEM.md) |
 | Erdős #7, distinct odd covering systems | No odd distinct covering system known | Open (Erdős and Selfridge) | [Problem](problems/erdos-7-odd-cover/PROBLEM.md) |
 | Erdős #36, minimum overlap upper bound | 477745309083403621075297261602751/1254400000000000000000000000000000 | J. P. Samar (candidate) | [Problem](problems/erdos-36-upper/PROBLEM.md) |
@@ -48,7 +48,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Linear code over GF(5), length 129 and dimension 14 | 80 | Ricardo Pinho (candidate) | [Problem](problems/code-gf5-129-14/PROBLEM.md) |
 | Linear code over GF(5), length 130 and dimension 14 | 81 | Ricardo Pinho (candidate) | [Problem](problems/code-gf5-130-14/PROBLEM.md) |
 | Luca–Marques consecutive Fibonacci means | No triple with starting index through 200,000 in the candidate probe | Florian Luca, Diego Marques and Ricardo Pinho (question and candidate sweep) | [Problem](problems/luca-marques-fibonacci-means/PROBLEM.md) |
-| MDTraj – residue contact maps | 8.133× speedup over the pin | @rpinho | [Problem](problems/mdtraj-contacts/PROBLEM.md) |
+| MDTraj – residue contact maps | 5.906× speedup over the pin | @rpinho | [Problem](problems/mdtraj-contacts/PROBLEM.md) |
 | Monomial inflation · first zero of deceleration at n=2 | endpoint interval width ≤ 0.0000002517269303440419553158101252797592 | Ricardo Pinho (AI-assisted) | [Problem](problems/physics-monomial-inflation-endpoint-n2/PROBLEM.md) |
 | Monomial inflation · first zero of deceleration at n=20 | endpoint interval width ≤ 0.0000000000000001704439212915110604506984 | Ricardo Pinho (AI-assisted) | [Problem](problems/physics-monomial-inflation-endpoint-n20/PROBLEM.md) |
 | OEIS A270594(ii), omitted integers | 1 | Ricardo Pinho | [Problem](problems/oeis-a270594-ii-omissions/PROBLEM.md) |
@@ -69,24 +69,24 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Rich-neighbour five-colouring | No counterexample through order 20 | @rpinho | [Problem](problems/rich-neighbour/PROBLEM.md) |
 | Rosenfeld square-free words from lists | No deficit through length 7 on a four-symbol alphabet | Matthieu Rosenfeld and Ricardo Pinho (paper and candidate sweep) | [Problem](problems/rosenfeld-squarefree-list-count/PROBLEM.md) |
 | Rossi adjacent permutohedron ranks | No ordinary Hall deficit through order 32 | Giovanni Rossi and Ricardo Pinho (paper and round-2 sweep) | [Problem](problems/rossi-permutohedron-hall/PROBLEM.md) |
-| scikit-bio – alignment column operations | 26.889× speedup over the pin | @rpinho | [Problem](problems/skbio-msa/PROBLEM.md) |
+| scikit-bio – alignment column operations | 31.987× speedup over the pin | @rpinho | [Problem](problems/skbio-msa/PROBLEM.md) |
 | Signed quartic plus cubic, square and positive triangular number | No counterexample below 100,000,001 | Ricardo Pinho (Sun sweep) | [Problem](problems/oeis-a270559-existence/PROBLEM.md) |
-| Speed up cell-eval clustering centroids | 43.318× speedup over the pin | @rpinho | [Problem](problems/celleval-centroids/PROBLEM.md) |
-| Speed up dense Cooler contact windows | 14.190× speedup over the pin | @rpinho | [Problem](problems/cooler-dense/PROBLEM.md) |
-| Speed up Inspect Robots HTML reports | 6.076× speedup over the pin | @rpinho | [Problem](problems/inspectrobots-html/PROBLEM.md) |
-| Speed up Inspect Robots video reports | 1.112× speedup over the pin | @rpinho | [Problem](problems/inspectrobots-video/PROBLEM.md) |
-| Speed up NiBabel TCK writing | 3.779× speedup over the pin | @rpinho | [Problem](problems/nibabel-tck/PROBLEM.md) |
-| Speed up Pairtools streaming selection | 1.654× speedup over the pin | @rpinho | [Problem](problems/pairtools-select/PROBLEM.md) |
-| Speed up partitioned PaperQA retrieval | 25.054× speedup over the pin | @rpinho | [Problem](problems/paperqa-partitioned/PROBLEM.md) |
-| Speed up Perceval strong simulation | 3.433× speedup over the pin | @rpinho | [Problem](problems/perceval-probabilities/PROBLEM.md) |
-| Speed up PyBedTools BAM counts | 29.755× speedup over the pin | @rpinho | [Problem](problems/pybedtools-bam-count/PROBLEM.md) |
-| Speed up PyBedTools CRAM counts | 13.758× speedup over the pin | @rpinho | [Problem](problems/pybedtools-cram-count/PROBLEM.md) |
-| Speed up Pyteomics FDR filtering | 2.199× speedup over the pin | @rpinho | [Problem](problems/pyteomics-filter/PROBLEM.md) |
-| Speed up Pyteomics q-values | 2.052× speedup over the pin | @rpinho | [Problem](problems/pyteomics-qvalues/PROBLEM.md) |
-| Speed up sparse cell-eval pseudobulk aggregation | 13.063× speedup over the pin | @rpinho | [Problem](problems/celleval-pseudobulk/PROBLEM.md) |
-| Speed up spglib Hall setting searches | 11.539× speedup over the pin | @rpinho | [Problem](problems/spglib-hall/PROBLEM.md) |
-| Speed up stored Cooler pixel queries | 13.849× speedup over the pin | @rpinho | [Problem](problems/cooler-pixels/PROBLEM.md) |
-| Speed up warm PaperQA retrieval | 53.711× speedup over the pin | @rpinho | [Problem](problems/paperqa-retrieval/PROBLEM.md) |
+| Speed up cell-eval clustering centroids | 29.365× speedup over the pin | @rpinho | [Problem](problems/celleval-centroids/PROBLEM.md) |
+| Speed up dense Cooler contact windows | 11.659× speedup over the pin | @rpinho | [Problem](problems/cooler-dense/PROBLEM.md) |
+| Speed up Inspect Robots HTML reports | 9.028× speedup over the pin | @rpinho | [Problem](problems/inspectrobots-html/PROBLEM.md) |
+| Speed up Inspect Robots video reports | 1.114× speedup over the pin | @rpinho | [Problem](problems/inspectrobots-video/PROBLEM.md) |
+| Speed up NiBabel TCK writing | 3.530× speedup over the pin | @rpinho | [Problem](problems/nibabel-tck/PROBLEM.md) |
+| Speed up Pairtools streaming selection | 1.616× speedup over the pin | @rpinho | [Problem](problems/pairtools-select/PROBLEM.md) |
+| Speed up partitioned PaperQA retrieval | 16.274× speedup over the pin | @rpinho | [Problem](problems/paperqa-partitioned/PROBLEM.md) |
+| Speed up Perceval strong simulation | 3.943× speedup over the pin | @rpinho | [Problem](problems/perceval-probabilities/PROBLEM.md) |
+| Speed up PyBedTools BAM counts | 29.630× speedup over the pin | @rpinho | [Problem](problems/pybedtools-bam-count/PROBLEM.md) |
+| Speed up PyBedTools CRAM counts | 12.847× speedup over the pin | @rpinho | [Problem](problems/pybedtools-cram-count/PROBLEM.md) |
+| Speed up Pyteomics FDR filtering | 2.006× speedup over the pin | @rpinho | [Problem](problems/pyteomics-filter/PROBLEM.md) |
+| Speed up Pyteomics q-values | 1.987× speedup over the pin | @rpinho | [Problem](problems/pyteomics-qvalues/PROBLEM.md) |
+| Speed up sparse cell-eval pseudobulk aggregation | 14.070× speedup over the pin | @rpinho | [Problem](problems/celleval-pseudobulk/PROBLEM.md) |
+| Speed up spglib Hall setting searches | 12.138× speedup over the pin | @rpinho | [Problem](problems/spglib-hall/PROBLEM.md) |
+| Speed up stored Cooler pixel queries | 23.118× speedup over the pin | @rpinho | [Problem](problems/cooler-pixels/PROBLEM.md) |
+| Speed up warm PaperQA retrieval | 105.356× speedup over the pin | @rpinho | [Problem](problems/paperqa-retrieval/PROBLEM.md) |
 | Square, pronic and cubic term | No counterexample below 100,000,001 | Ricardo Pinho (Sun sweep) | [Problem](problems/oeis-a270488-existence/PROBLEM.md) |
 | Supkar–Yaddanapudi chromatic coefficient | 11020 | Ricardo Pinho | [Problem](problems/supkar-yaddanapudi-gamma/PROBLEM.md) |
 | Tao C1a – Sidon autocorrelation constant | C1a ≤ 1.5027434868 | Atris Labs | [Problem](problems/c1a-sidon-autocorrelation/PROBLEM.md) |
@@ -136,7 +136,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 
 Each problem has a `PROBLEM.md`, a `best/` folder and a `verify.py`. The math checkers use exact integer or rational arithmetic and the Python standard library. The software checkers apply a patch to a pinned upstream commit. They run the upstream module tests and compare exact outputs in offline containers. Each patch must beat the current best speedup by more than 5% in the same run. Send speed patches here, in Solved One. Upstream pull requests don't enter this repo's records, and the upstream maintainers don't review entries.
 
-The math checkers establish the certificate conditions stated on each page. The surrounding mathematics has had no human refereeing here. The repo, its seeds and its checkers were built with AI agents (GPT-6.2 Sol via Codex, coordinated by Claude Opus 5.5). Software timings in the table are starting measurements. CI measures the pin, current best and entry again on the same runner.
+The math checkers establish the certificate conditions stated on each page. The surrounding mathematics has had no human refereeing here. The repo, its seeds and its checkers were built with AI agents (GPT-6.2 Sol via Codex, coordinated by Claude Opus 5.5). Software ratios in the table are five-run medians on GitHub's ubuntu-24.04 runner, the image CI uses, and they move from run to run. CI measures the pin, current best and entry again on the same runner.
 
 ## Leaderboard
 

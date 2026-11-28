@@ -2,7 +2,7 @@
   "name": "Speed up cell-eval clustering centroids",
   "extension": "patch",
   "active": "rpinho-250.patch",
-  "value": "43.318× speedup over the pin",
+  "value": "29.365× speedup over the pin",
   "holder": "@rpinho",
   "settled": false,
   "improvements": []

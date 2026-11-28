@@ -2,7 +2,7 @@
   "name": "Speed up PyBedTools CRAM counts",
   "extension": "patch",
   "active": "rpinho-438.patch",
-  "value": "13.758× speedup over the pin",
+  "value": "12.847× speedup over the pin",
   "holder": "@rpinho",
   "settled": false,
   "improvements": []

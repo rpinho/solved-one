@@ -2,7 +2,7 @@
   "name": "Speed up Pairtools streaming selection",
   "extension": "patch",
   "active": "rpinho-289.patch",
-  "value": "1.654× speedup over the pin",
+  "value": "1.616× speedup over the pin",
   "holder": "@rpinho",
   "settled": false,
   "improvements": []

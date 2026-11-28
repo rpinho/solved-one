@@ -2,7 +2,7 @@
   "name": "Speed up Pyteomics FDR filtering",
   "extension": "patch",
   "active": "rpinho-243.patch",
-  "value": "2.199× speedup over the pin",
+  "value": "2.006× speedup over the pin",
   "holder": "@rpinho",
   "settled": false,
   "improvements": []
