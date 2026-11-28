@@ -13,6 +13,7 @@ import sys
 import tempfile
 
 from objectives import compare_bound
+from process_output import OutputLimit, bounded_output
 
 ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / ".solved-one-work"
@@ -112,21 +113,31 @@ def check_file(problem, file, *, baseline=False, native=False, record=None, trus
     command.append(str(file.resolve()))
     with subprocess.Popen(
         command, cwd=ROOT, env=env, stdin=subprocess.DEVNULL,
-        stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, start_new_session=True,
+        stdout=subprocess.PIPE, stderr=subprocess.PIPE, start_new_session=True,
         preexec_fn=limit_math_memory if sys.platform == "linux" and not software else None,
     ) as process:
         try:
-            out, err = process.communicate(timeout=timeout)
-        except (subprocess.TimeoutExpired, KeyboardInterrupt) as exc:
-            os.killpg(process.pid, signal.SIGINT)
+            stdout, stderr = bounded_output(process, timeout)
+        except (OutputLimit, subprocess.TimeoutExpired, KeyboardInterrupt) as exc:
+            # Give the Docker supervisor a chance to remove its named container.
+            if software:
+                os.killpg(process.pid, signal.SIGINT)
+                try:
+                    process.wait(timeout=15)
+                except subprocess.TimeoutExpired:
+                    pass
             try:
-                process.communicate(timeout=15)
-            except subprocess.TimeoutExpired:
                 os.killpg(process.pid, signal.SIGKILL)
-                process.communicate()
+            except ProcessLookupError:
+                pass
+            process.wait()
             if isinstance(exc, KeyboardInterrupt):
                 raise
+            if isinstance(exc, OutputLimit):
+                raise Refused(str(exc)) from exc
             raise Refused(f"verifier stopped before finishing ({timeout}s limit)") from exc
+    out = stdout.decode("utf-8", errors="replace")
+    err = stderr.decode("utf-8", errors="replace")
     if not software and process.returncode and err.strip().splitlines()[-1:] == ["MemoryError"]:
         return 2, "Invalid or unchecked certificate: verifier ran out of memory", ""
     result = process.returncode, out.strip(), err.strip()

@@ -31,3 +31,19 @@ def test_allocation_failure_refuses_certificate(tmp_path):
     assert result == (2, "Invalid or unchecked certificate: verifier ran out of memory", "")
     with pytest.raises(ci.Refused, match="verifier ran out of memory"):
         ci.accepted(result)
+
+
+def test_output_budget_on_both_pipes(tmp_path, monkeypatch):
+    from process_output import bounded_output
+    monkeypatch.setattr(ci, "bounded_output", lambda p, t: bounded_output(p, t, limit=8))
+    program = "import sys\nsys.stdout.write('1234')\nsys.stderr.write('5678')"
+    assert run_fixture(tmp_path, program) == (0, "1234", "5678")
+    with pytest.raises(ci.Refused, match="verifier output exceeds 8 bytes"):
+        run_fixture(tmp_path, program + "\nsys.stdout.write('9')")
+
+
+def test_expired_deadline_cannot_return_a_value(tmp_path, monkeypatch):
+    from process_output import bounded_output
+    monkeypatch.setattr(ci, "bounded_output", lambda p, t: bounded_output(p, 0))
+    with pytest.raises(ci.Refused, match="verifier stopped before finishing"):
+        run_fixture(tmp_path, 'print(\'{"value":"ordinary receipt"}\')')

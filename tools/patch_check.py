@@ -14,6 +14,8 @@ import tempfile
 from time import monotonic
 import uuid
 
+from process_output import OutputLimit, bounded_output
+
 ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / ".solved-one-work"
 RUNNER = ROOT / "tools" / "benchmark_suite.py"
@@ -121,8 +123,8 @@ def run(command, image, timeout, binds=(), *, build=False):
     with subprocess.Popen(command, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
                           start_new_session=not image) as worker:
         try:
-            stdout, stderr = worker.communicate(timeout=timeout)
-        except (subprocess.TimeoutExpired, KeyboardInterrupt):
+            stdout, stderr = bounded_output(worker, timeout)
+        except (OutputLimit, subprocess.TimeoutExpired, KeyboardInterrupt):
             if image:
                 subprocess.run(["docker", "rm", "-f", name], capture_output=True, timeout=10)
             else:
@@ -131,7 +133,7 @@ def run(command, image, timeout, binds=(), *, build=False):
                 except ProcessLookupError:
                     pass
             worker.kill()
-            worker.communicate()
+            worker.wait()
             raise
     if worker.returncode:
         raise CheckError("build or benchmark failed: " + stderr.decode(errors="replace")[-3500:])
