@@ -1,0 +1,870 @@
+[
+  [
+    "alsinai-ahmed-hamiltonian-detour",
+    "alsinai-ahmed-hamiltonian-detour",
+    "problems/alsinai-ahmed-hamiltonian-detour/controls/equal-distances.json",
+    1,
+    "equal detour distance"
+  ],
+  [
+    "banerjee-smoot-conj61-part-1",
+    "banerjee-smoot-conj61-part-1",
+    "problems/banerjee-smoot-conj61-part-1/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "banerjee-smoot-conj61-part-2",
+    "banerjee-smoot-conj61-part-2",
+    "problems/banerjee-smoot-conj61-part-2/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "biology-ppm-identifying-samples",
+    "biology-ppm-identifying-samples",
+    "problems/biology-ppm-identifying-samples/controls/dual-reference.json",
+    2,
+    "invalid dual tree"
+  ],
+  [
+    "biology-ppm-increment-energy-frequency-error",
+    "biology-ppm-increment-energy-frequency-error",
+    "problems/biology-ppm-increment-energy-frequency-error/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "biology-ppm-total-variation-frequency-error",
+    "biology-ppm-total-variation-frequency-error",
+    "problems/biology-ppm-total-variation-frequency-error/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "biology-ppm-weighted-increment-gap",
+    "biology-ppm-weighted-increment-gap",
+    "problems/biology-ppm-weighted-increment-gap/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "buys-kang-ozeki-independent-transversals",
+    "buys-kang-ozeki-independent-transversals",
+    "problems/buys-kang-ozeki-independent-transversals/controls/excess-degree.json",
+    2,
+    "twice the maximum degree"
+  ],
+  [
+    "c10c-spencer-discrepancy",
+    "c10c-spencer-discrepancy",
+    "problems/c10c-spencer-discrepancy/controls/wide-row.json",
+    2,
+    "matrix must be square"
+  ],
+  [
+    "c18a-polynomial-freiman-ruzsa",
+    "c18a-polynomial-freiman-ruzsa",
+    "problems/c18a-polynomial-freiman-ruzsa/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "c19a-berry-esseen",
+    "c19a-berry-esseen",
+    "problems/c19a-berry-esseen/controls/bad-probability.json",
+    2,
+    "must sum to one"
+  ],
+  [
+    "c1a-sidon-autocorrelation",
+    "c1a-sidon-autocorrelation",
+    "problems/c1a-sidon-autocorrelation/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "c1c-barnard-steinerberger",
+    "c1c-barnard-steinerberger",
+    "problems/c1c-barnard-steinerberger/controls/synthetic-invalid-better.json",
+    2,
+    "autocorrelation is below"
+  ],
+  [
+    "c1d-signed-autocorrelation",
+    "c1d-signed-autocorrelation",
+    "problems/c1d-signed-autocorrelation/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "c20b-isotropic-constant",
+    "c20b-isotropic-constant",
+    "problems/c20b-isotropic-constant/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "c20c-kls",
+    "c20c-kls",
+    "problems/c20c-kls/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "c24a-komlos",
+    "c24a-komlos",
+    "problems/c24a-komlos/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "c25a-mahler-volume",
+    "c25a-mahler-volume",
+    "problems/c25a-mahler-volume/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "c27a-plane-chromatic",
+    "c27a-plane-chromatic",
+    "problems/c27a-plane-chromatic/controls/collapsed-vertices.json",
+    2,
+    "duplicate vertex"
+  ],
+  [
+    "c27b-biplanar-chromatic",
+    "c27b-biplanar-chromatic",
+    "problems/c27b-biplanar-chromatic/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "c29a-kissing-five",
+    "c29a-kissing-five",
+    "problems/c29a-kissing-five/controls/repeated-point.json",
+    2,
+    "repeated point"
+  ],
+  [
+    "c36a-packing-four",
+    "c36a-packing-four",
+    "problems/c36a-packing-four/controls/repeated-shift.json",
+    2,
+    "repeated shift"
+  ],
+  [
+    "c39a-illumination-three",
+    "c39a-illumination-three",
+    "problems/c39a-illumination-three/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "c3b-kakeya-sum-difference",
+    "c3b-kakeya-sum-difference",
+    "problems/c3b-kakeya-sum-difference/controls/duplicate-atom.json",
+    2,
+    "duplicate atom"
+  ],
+  [
+    "c40a-lehmer-measure",
+    "c40a-lehmer-measure",
+    "problems/c40a-lehmer-measure/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "c49-sunflower",
+    "c49-sunflower",
+    "problems/c49-sunflower/controls/overlap.json",
+    2,
+    "overlap"
+  ],
+  [
+    "c51a-erdos-maximum-term",
+    "c51a-erdos-maximum-term",
+    "problems/c51a-erdos-maximum-term/controls/angle-outside-range.json",
+    2,
+    "angle outside"
+  ],
+  [
+    "c53a-davenport-rank-three",
+    "c53a-davenport-rank-three",
+    "problems/c53a-davenport-rank-three/controls/repeated-basis-vector.json",
+    2,
+    "nonempty zero sum"
+  ],
+  [
+    "c58a-zaremba",
+    "c58a-zaremba",
+    "problems/c58a-zaremba/controls/string-denominator.json",
+    2,
+    "integer out of range"
+  ],
+  [
+    "c5b-sidon-in-weak-sidon",
+    "c5b-sidon-in-weak-sidon",
+    "problems/c5b-sidon-in-weak-sidon/controls/synthetic-invalid-better.json",
+    2,
+    "unexpected certificate fields"
+  ],
+  [
+    "c6a-union-closed",
+    "c6a-union-closed",
+    "problems/c6a-union-closed/controls/missing-union.json",
+    2,
+    "not union-closed"
+  ],
+  [
+    "c73a-flatness-three",
+    "c73a-flatness-three",
+    "problems/c73a-flatness-three/controls/repeated-point.json",
+    2,
+    "duplicate vertex"
+  ],
+  [
+    "c75a-metric-tsp-gap",
+    "c75a-metric-tsp-gap",
+    "problems/c75a-metric-tsp-gap/controls/bad-fractional-degree.json",
+    2,
+    "degree is not two"
+  ],
+  [
+    "c78a-thrackle",
+    "c78a-thrackle",
+    "problems/c78a-thrackle/controls/loop.json",
+    2,
+    "loop edge"
+  ],
+  [
+    "code-gf5-128-14",
+    "code-gf5-128-14",
+    "problems/code-gf5-128-14/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "code-gf5-129-14",
+    "code-gf5-129-14",
+    "problems/code-gf5-129-14/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "code-gf5-130-14",
+    "code-gf5-130-14",
+    "problems/code-gf5-130-14/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "code-gf5-74-12",
+    "code-gf5-74-12",
+    "problems/code-gf5-74-12/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "covering-design",
+    "covering-design-20-9-8",
+    "problems/covering-design-20-9-8/controls/synthetic-worse.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "equal-circles-circle",
+    "physics-equal-circles-circle-1108",
+    "problems/physics-equal-circles-circle-1108/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "equal-circles-square",
+    "physics-equal-circles-square-584",
+    "problems/physics-equal-circles-square-584/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "erdos-112-k3-6",
+    "erdos-112-k3-6",
+    "problems/erdos-112-k3-6/controls/invalid-1.json",
+    2,
+    "loop, duplicate or opposite arc"
+  ],
+  [
+    "erdos-112-k7-3",
+    "erdos-112-k7-3",
+    "problems/erdos-112-k7-3/controls/invalid-1.json",
+    2,
+    "loop, duplicate or opposite arc"
+  ],
+  [
+    "erdos-112-k8-3",
+    "erdos-112-k8-3",
+    "problems/erdos-112-k8-3/controls/invalid-1.json",
+    2,
+    "loop, duplicate or opposite arc"
+  ],
+  [
+    "erdos-1182-slope",
+    "erdos-1182-slope",
+    "problems/erdos-1182-slope/controls/invalid-1.json",
+    2,
+    "header c_num"
+  ],
+  [
+    "erdos-1183-f20",
+    "erdos-1183-f20",
+    "problems/erdos-1183-f20/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "erdos-1183-f22",
+    "erdos-1183-f22",
+    "problems/erdos-1183-f22/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "erdos-1183-f23",
+    "erdos-1183-f23",
+    "problems/erdos-1183-f23/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "erdos-128-sparse-half",
+    "erdos-128-sparse-half",
+    "problems/erdos-128-sparse-half/controls/duplicate-edge.json",
+    2,
+    "repeated edge"
+  ],
+  [
+    "erdos-137-powerful-product",
+    "erdos-137-powerful-product",
+    "problems/erdos-137-powerful-product/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "erdos-142",
+    "erdos-142",
+    "problems/erdos-142/controls/duplicate-point.json",
+    2,
+    "duplicate point"
+  ],
+  [
+    "erdos-149-strong-edge-colouring",
+    "erdos-149-strong-edge-colouring",
+    "problems/erdos-149-strong-edge-colouring/controls/endpoint-outside.json",
+    2,
+    "endpoint"
+  ],
+  [
+    "erdos-36-upper",
+    "erdos-36-upper",
+    "problems/erdos-36-upper/controls/invalid-2.json",
+    2,
+    "invalid step-function values"
+  ],
+  [
+    "erdos-7-odd-cover",
+    "erdos-7-odd-cover",
+    "problems/erdos-7-odd-cover/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "gaber-restricted-perfect-numbers",
+    "gaber-restricted-perfect-numbers",
+    "problems/gaber-restricted-perfect-numbers/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "golomb-ruler",
+    "golomb-ruler-88",
+    "problems/golomb-ruler-88/controls/synthetic-worse.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "hard-balls-4d",
+    "physics-hard-balls-4d-73",
+    "problems/physics-hard-balls-4d-73/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "hard-spheres-cube",
+    "physics-hard-spheres-cube-134",
+    "problems/physics-hard-spheres-cube-134/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "lewis-won-rooks-15",
+    "lewis-won-rooks-15",
+    "problems/lewis-won-rooks-15/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "lewis-won-rooks-16",
+    "lewis-won-rooks-16",
+    "problems/lewis-won-rooks-16/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "lewis-won-rooks-17",
+    "lewis-won-rooks-17",
+    "problems/lewis-won-rooks-17/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "lewis-won-rooks-18",
+    "lewis-won-rooks-18",
+    "problems/lewis-won-rooks-18/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "liang-0-552",
+    "liang-0-552",
+    "problems/liang-0-552/controls/invalid-2.json",
+    2,
+    "identity or commutativity"
+  ],
+  [
+    "liang-0-553",
+    "liang-0-553",
+    "problems/liang-0-553/controls/invalid-2.json",
+    2,
+    "identity or commutativity"
+  ],
+  [
+    "liang-0-734",
+    "liang-0-734",
+    "problems/liang-0-734/controls/invalid-2.json",
+    2,
+    "identity or commutativity"
+  ],
+  [
+    "liang-0-735",
+    "liang-0-735",
+    "problems/liang-0-735/controls/invalid-2.json",
+    2,
+    "identity or commutativity"
+  ],
+  [
+    "linear-code-q2",
+    "code-gf2-119-11",
+    "problems/code-gf2-119-11/controls/synthetic-invalid-better.json",
+    2,
+    "claimed distance"
+  ],
+  [
+    "linear-code-q3",
+    "code-gf3-49-9",
+    "problems/code-gf3-49-9/controls/synthetic-invalid-better.json",
+    2,
+    "claimed distance"
+  ],
+  [
+    "linear-code-q4",
+    "code-gf4-35-8",
+    "problems/code-gf4-35-8/controls/synthetic-invalid-better.json",
+    2,
+    "claimed distance"
+  ],
+  [
+    "luca-marques-fibonacci-means",
+    "luca-marques-fibonacci-means",
+    "problems/luca-marques-fibonacci-means/controls/boolean-start.json",
+    2,
+    "n must be an integer"
+  ],
+  [
+    "oeis-a096221",
+    "oeis-a096221-n15",
+    "problems/oeis-a096221-n15/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "oeis-a227133",
+    "oeis-a227133-n32",
+    "problems/oeis-a227133-n32/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "oeis-a250000",
+    "oeis-a250000-n30",
+    "problems/oeis-a250000-n30/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "oeis-a262941-existence",
+    "oeis-a262941-existence",
+    "problems/oeis-a262941-existence/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "oeis-a262944-existence",
+    "oeis-a262944-existence",
+    "problems/oeis-a262944-existence/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "oeis-a262954-existence",
+    "oeis-a262954-existence",
+    "problems/oeis-a262954-existence/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "oeis-a262955-existence",
+    "oeis-a262955-existence",
+    "problems/oeis-a262955-existence/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "oeis-a270469-existence",
+    "oeis-a270469-existence",
+    "problems/oeis-a270469-existence/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "oeis-a270488-existence",
+    "oeis-a270488-existence",
+    "problems/oeis-a270488-existence/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "oeis-a270516-existence",
+    "oeis-a270516-existence",
+    "problems/oeis-a270516-existence/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "oeis-a270533-existence",
+    "oeis-a270533-existence",
+    "problems/oeis-a270533-existence/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "oeis-a270559-existence",
+    "oeis-a270559-existence",
+    "problems/oeis-a270559-existence/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "oeis-a270594-ii-omissions",
+    "oeis-a270594-ii-omissions",
+    "problems/oeis-a270594-ii-omissions/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "oeis-a270616-existence",
+    "oeis-a270616-existence",
+    "problems/oeis-a270616-existence/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "oeis-a270705-existence",
+    "oeis-a270705-existence",
+    "problems/oeis-a270705-existence/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "oeis-a270706-existence",
+    "oeis-a270706-existence",
+    "problems/oeis-a270706-existence/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "oeis-a276523",
+    "oeis-a276523-n88",
+    "problems/oeis-a276523-n88/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "oeis-a278299",
+    "oeis-a278299-n29",
+    "problems/oeis-a278299-n29/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "oeis-a279402",
+    "oeis-a279402-n380",
+    "problems/oeis-a279402-n380/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "oeis-a280153-existence",
+    "oeis-a280153-existence",
+    "problems/oeis-a280153-existence/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "oeis-a280356-existence",
+    "oeis-a280356-existence",
+    "problems/oeis-a280356-existence/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "oeis-a294249",
+    "oeis-a294249-n63",
+    "problems/oeis-a294249-n63/controls/invalid-position.json",
+    2,
+    "expected 2 integers"
+  ],
+  [
+    "oeis-a337747",
+    "oeis-a337747-n133",
+    "problems/oeis-a337747-n133/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "oeis-a349942-existence",
+    "oeis-a349942-existence",
+    "problems/oeis-a349942-existence/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "oeis-a349943-existence",
+    "oeis-a349943-existence",
+    "problems/oeis-a349943-existence/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "oeis-a350012-existence",
+    "oeis-a350012-existence",
+    "problems/oeis-a350012-existence/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "oeis-a399138",
+    "oeis-a399138-n11",
+    "problems/oeis-a399138-n11/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "physics-harmonic-48-d17",
+    "physics-harmonic-48-d17",
+    "problems/physics-harmonic-48-d17/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "physics-monomial-inflation-endpoint-n2",
+    "physics-monomial-inflation-endpoint-n2",
+    "problems/physics-monomial-inflation-endpoint-n2/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "physics-monomial-inflation-endpoint-n20",
+    "physics-monomial-inflation-endpoint-n20",
+    "problems/physics-monomial-inflation-endpoint-n20/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "physics-thomson-436",
+    "physics-thomson-436",
+    "problems/physics-thomson-436/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "pratt-perfect-power-progressions",
+    "pratt-perfect-power-progressions",
+    "problems/pratt-perfect-power-progressions/controls/allowed-odd-square.json",
+    1,
+    "stated exception"
+  ],
+  [
+    "ramsey-lower",
+    "ramsey-lower-6-8",
+    "problems/ramsey-lower-6-8/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "rich-neighbour",
+    "rich-neighbour",
+    "problems/rich-neighbour/controls/k4.json",
+    2,
+    "excluded"
+  ],
+  [
+    "rosenfeld-squarefree-list-count",
+    "rosenfeld-squarefree-list-count",
+    "problems/rosenfeld-squarefree-list-count/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "rossi-permutohedron-hall",
+    "rossi-permutohedron-hall",
+    "problems/rossi-permutohedron-hall/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "spherical-code",
+    "physics-spherical-code-d29-n66",
+    "problems/physics-spherical-code-d29-n66/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "supkar-yaddanapudi-gamma",
+    "supkar-yaddanapudi-gamma",
+    "problems/supkar-yaddanapudi-gamma/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "tao-c30-lower",
+    "tao-c30-lower",
+    "problems/tao-c30-lower/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "tao-c3c-lower",
+    "tao-c3c-lower",
+    "problems/tao-c3c-lower/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "tao-c3e-sum-difference",
+    "tao-c3e-sum-difference",
+    "problems/tao-c3e-sum-difference/controls/overflow-count.json",
+    2,
+    "symmetric multiplicities must fit"
+  ],
+  [
+    "tao-c42-lower",
+    "tao-c42-lower",
+    "problems/tao-c42-lower/controls/invalid-2.json",
+    2,
+    "INCONCLUSIVE: max_depth reached on undecided box"
+  ],
+  [
+    "tao-c44-r5-lower",
+    "tao-c44-r5-lower",
+    "problems/tao-c44-r5-lower/controls/invalid-1.json",
+    2,
+    "Fourier polynomial does not square to one"
+  ],
+  [
+    "tao-c44-r6-lower",
+    "tao-c44-r6-lower",
+    "problems/tao-c44-r6-lower/controls/invalid-1.json",
+    2,
+    "Fourier polynomial does not square to one"
+  ],
+  [
+    "tao-c44-r7-lower",
+    "tao-c44-r7-lower",
+    "problems/tao-c44-r7-lower/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "tao-c47-lower",
+    "tao-c47-lower",
+    "problems/tao-c47-lower/controls/invalid-2.json",
+    2,
+    "invalid atom domain or duplicate atom"
+  ],
+  [
+    "tao-c70-lower",
+    "tao-c70-lower",
+    "problems/tao-c70-lower/controls/invalid-2.json",
+    2,
+    "invalid dimensions or normalized cube side"
+  ],
+  [
+    "tao-c89b-upper",
+    "tao-c89b-upper",
+    "problems/tao-c89b-upper/controls/synthetic-invalid-better.json",
+    2,
+    "overlapping offsets"
+  ],
+  [
+    "tetrahedron-cylinder-cover",
+    "tetrahedron-cylinder-cover",
+    "problems/tetrahedron-cylinder-cover/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "tetrahedron-cylinder-cover-directionwise",
+    "tetrahedron-cylinder-cover-directionwise",
+    "problems/tetrahedron-cylinder-cover-directionwise/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "van-berkel-bosma-sumfree-5",
+    "van-berkel-bosma-sumfree-5",
+    "problems/van-berkel-bosma-sumfree-5/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "van-berkel-bosma-sumfree-9",
+    "van-berkel-bosma-sumfree-9",
+    "problems/van-berkel-bosma-sumfree-9/best/certificate.json",
+    1,
+    "No improvement"
+  ],
+  [
+    "vdw-lower",
+    "vdw-lower-3-8",
+    "problems/vdw-lower-3-8/controls/synthetic-invalid-better.json",
+    2,
+    "monochromatic arithmetic progression"
+  ],
+  [
+    "zhao-ge-antichain-shadow",
+    "zhao-ge-antichain-shadow",
+    "problems/zhao-ge-antichain-shadow/controls/proper-subset.json",
+    2,
+    "not an antichain"
+  ]
+]

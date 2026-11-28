@@ -20,6 +20,7 @@ PROBLEM = ci.ROOT / "problems/erdos-142"
     ("unicode-digit.json", "malformed JSON"),
     ("duplicate-key.json", "duplicate JSON key"),
     ("nested.json", "JSON nesting exceeds 64"),
+    ("integer-limit.json", "JSON integer exceeds 4300 digits"),
 ])
 def test_submission_rejected_with_reason(name, reason):
     with pytest.raises(ci.Refused, match=reason):
