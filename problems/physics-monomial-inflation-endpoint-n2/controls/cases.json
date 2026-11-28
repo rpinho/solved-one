@@ -12,5 +12,12 @@
     2,
     false,
     "differential residual sign unproved"
+  ],
+  [
+    "coincident barriers with the nominal width zero",
+    "fidelity-degenerate.json",
+    2,
+    false,
+    "Invalid certificate: differential residual sign unproved"
   ]
 ]
