@@ -50,3 +50,24 @@ def test_installed_path_must_be_direct(tmp_path, link):
     with pytest.raises(checker.CheckError, match="direct path inside the package"):
         checker.install_edit(installed, name, b"# reviewed\n")
     assert (source / "module.py").read_bytes() == b"# old\n"
+
+
+@pytest.mark.parametrize(("mode", "status", "path"), [
+    ("100644", "M", "tests/test_module.py"),
+    ("100644", "M", "conftest.py"),
+    ("100644", "M", "benchmark.py"),
+    ("100644", "M", "timer.py"),
+    ("100644", "M", "comparison.py"),
+    ("100644", "M", ".gitattributes"),
+    ("120000", "T", "module.py"),
+    ("160000", "T", "module.py"),
+    ("100755", "M", "module.py"),
+    ("000000", "D", "module.py"),
+    ("100644", "A", "module.py"),
+])
+def test_staged_change_shape(mode, status, path):
+    # Feed only index metadata. Git uses D and A for a rename with --no-renames.
+    header = f":100644 {mode} 1111111 2222222 {status}"
+    raw = header.encode() + b"\0" + path.encode() + b"\0"
+    with pytest.raises(checker.CheckError, match="only modify listed regular implementation files"):
+        checker.validate_index(raw, ["module.py"])
