@@ -2,6 +2,7 @@
 import argparse
 from collections import defaultdict
 import json
+from pathlib import Path
 import sys
 
 from ci import ROOT, Refused, accepted, check_file, git, problem_info, validate_file
