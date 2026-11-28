@@ -1,0 +1,13 @@
+A279402 #29 Jul 13 2026 14:36:51
+https://oeis.org/A279402/internal
+Retrieved 2026-11-28
+OEIS entry SHA-256 bd69cbd5f6f0bf161d57bb1609f30301683a3840a8f9127024ec607c90f15d18
+Witness source https://doi.org/10.7151/dmgt.1193
+Published upper bound a(40) = 20 as a witness score
+Incumbent credit Christina M. Mynhardt
+Data from The On-Line Encyclopedia of Integer Sequences and adapted witness data, CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+
+%C a(4*n) <= 2*n.
+
+Mynhardt (2003), Theorem 8. Double both coordinates of the half-order construction at m = 20.

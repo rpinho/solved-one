@@ -1,0 +1,15 @@
+A337747 #77 Sep 05 2023 01:55:14
+https://oeis.org/A337747/internal
+Retrieved 2026-11-28
+OEIS entry SHA-256 1bffc99191a48bc869a24a7c9e4532aa8b5af3eb20b0789baa3c2057ee018fed
+Witness source https://oeis.org/A008610/b008610.txt
+Upstream file SHA-256 4907074a45bca9c5b353e337ab41150d1e522a272c7bc308c728671fd7feb130
+Published lower bound a(39) = 2109 as a witness score
+Incumbent credit Zhao Hui Du
+Data from The On-Line Encyclopedia of Integer Sequences and adapted witness data, CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+
+%C The number of 4-point circles passing through n points (2*cos(t_k), sin(t_k)) where t_k = (2k-1)*Pi/n, k=1,2,...,n is A008610(n-4), so A337747(n) >= A008610(n-4), so A337747(n) ~ n^3/24 for sufficiently large n. - _Zhao Hui Du_, Dec 15 2022
+
+A008610 #69 Sep 22 2025 16:00:21 bound-table row
+35 2109

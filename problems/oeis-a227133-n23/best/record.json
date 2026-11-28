@@ -1,0 +1,12 @@
+{
+  "name": "Grid subsets avoiding axis-parallel squares · N = 23",
+  "value": "271",
+  "holder": "Peter Karpov",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "oeis-a227133",
+  "params": {
+    "N": 23
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Matchstick squares · N = 49",
+  "value": "999",
+  "holder": "Benjamin Chaffin",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "oeis-a294249",
+  "params": {
+    "N": 49
+  }
+}

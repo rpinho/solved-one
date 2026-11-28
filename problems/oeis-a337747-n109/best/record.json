@@ -1,0 +1,12 @@
+{
+  "name": "Four-point circles · N = 109",
+  "value": "51039",
+  "holder": "Zhao Hui Du",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "oeis-a337747",
+  "params": {
+    "N": 109
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Peaceable armies of queens · N = 29",
+  "value": "122",
+  "holder": "Stephen Ainley",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "oeis-a250000",
+  "params": {
+    "N": 29
+  }
+}

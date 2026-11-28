@@ -1,0 +1,13 @@
+A294249 #37 Apr 11 2026 17:14:54
+https://oeis.org/A294249/internal
+Retrieved 2026-11-28
+OEIS entry SHA-256 4f7ac79492b1a0eb743c2d6ae4b174478ba729ad9012a03f73b8cdb00d49ab98
+Witness source https://oeis.org/A294249/a294249.txt
+Upstream file SHA-256 3e8c63981f46dfbb686f67be4e8a1e66b993e6f7a7b52d688a12b739b0621ede
+Published upper bound a(56) = 1217 as a witness score
+Incumbent credit Benjamin Chaffin
+Data from The On-Line Encyclopedia of Integer Sequences and adapted witness data, CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+
+n=56: best known score 1217
+coords: 48,51 48,51 12,51 50,51 50,51 48,45 48,45 48,45 39,42 39,42 39,42 36,42 36,42 36,42 39,36 39,36 39,36 36,36 36,36 36,36 27,30 27,30 27,30 24,30 24,30 24,30 27,24 27,24 27,24 24,24 24,24 24,24 15,18 15,18 15,18 12,18 12,18 12,18 15,12 15,12 15,12 12,12 12,12 12,12 3,6 3,6 3,6 0,6 0,6 0,6 3,0 3,0 3,0 0,0 0,0 0,0

@@ -1,0 +1,16 @@
+[
+  [
+    "wrong primes",
+    "wrong-primes.json",
+    2,
+    false,
+    "wrong prime gaps"
+  ],
+  [
+    "missing distance",
+    "missing-distance.json",
+    2,
+    false,
+    "missing distance"
+  ]
+]

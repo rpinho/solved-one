@@ -1,0 +1,16 @@
+[
+  [
+    "disconnected tiles",
+    "disconnected-tiles.json",
+    2,
+    false,
+    "disconnected polyomino"
+  ],
+  [
+    "missing colour contact",
+    "missing-colour-contact.json",
+    2,
+    false,
+    "missing colour contact"
+  ]
+]

@@ -1,0 +1,12 @@
+{
+  "name": "Polyominoes with every colour contact · N = 27",
+  "value": "195",
+  "holder": "Dmitry Kamenetsky",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "oeis-a278299",
+  "params": {
+    "N": 27
+  }
+}

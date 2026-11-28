@@ -1,0 +1,16 @@
+[
+  [
+    "repeated point",
+    "repeated-point.json",
+    2,
+    false,
+    "repeated point"
+  ],
+  [
+    "invalid angle index",
+    "invalid-angle-index.json",
+    2,
+    false,
+    "invalid ellipse indices"
+  ]
+]

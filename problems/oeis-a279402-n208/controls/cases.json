@@ -1,0 +1,16 @@
+[
+  [
+    "uncovered board",
+    "uncovered-board.json",
+    2,
+    false,
+    "uncovered square"
+  ],
+  [
+    "off board queen",
+    "off-board-queen.json",
+    2,
+    false,
+    "point outside board"
+  ]
+]

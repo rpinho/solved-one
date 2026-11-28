@@ -1,0 +1,35 @@
+A227133 #148 Sep 18 2026 15:16:54
+https://oeis.org/A227133/internal
+Retrieved 2026-11-28
+OEIS entry SHA-256 cb46c746fbb8f10c47645f206d1b610e1c936c9bf08e53bcad8a2f1e1b9c1c8d
+Witness source https://oeis.org/A227133/a227133_4.txt
+Upstream file SHA-256 b25913583a909ce87cbf15f2a3fb142b09cf2912b6c3724843635c97099cbfa5
+Published lower bound a(23) = 271 as a witness score
+Incumbent credit Peter Karpov
+Data from The On-Line Encyclopedia of Integer Sequences and adapted witness data, CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+
+a(23) >= 271
+. X . X X X . . X X X . X . . X X X X X . X . 
+X X . . X . X . X . X X X . X X . . X . X X X 
+. X . . X X X X X X . X . X X . X X . . . . . 
+X . X X X . . X . X X X . . X X X . . . . . X 
+X X . X . . . X X . X . . X X . . X X . X . X 
+. X X X . X . X . . . X . X . . . . . X X X X 
+X . X . . X X X X . . . X X X X X . . X . . X 
+X . X . . X . . X X X X . . . . . . X X X . . 
+X X . . X X X . . . X . . X . . X . . . . . X 
+X . . X . X . . . . . X . X X X . X . X X X . 
+X X X X . . . . . . . X . . X . X X X X . X X 
+X . X . . . X . . X . . X . X X X . X . X X . 
+. . X X X X X X . X . . . . . . . . X X X . X 
+. . X . X . X . . X X X X . . . X . . . X X . 
+. X X X . . X X . . X . X . . . . . . X . X X 
+X X . X . X . X . X . . X . . . . X . X X X . 
+X . . . X X X X X . . . X . X . . X X X . . . 
+X X X . . X . . X X . X X . . . . X . . X X X 
+. . X X X X . . . . X . X X . X X . X X X . X 
+X X . X . . . . X X X . X . X X . . . X . X X 
+X . X X . . X X X . X . . X . . . X X X . X . 
+. X X . X . X . X X . X . X . X . X . X X . . 
+. X . X X X X X . X X X . X X X X X X . . X .

@@ -1,0 +1,16 @@
+[
+  [
+    "unit square",
+    "unit-square.json",
+    2,
+    false,
+    "axis-parallel square"
+  ],
+  [
+    "repeated point",
+    "repeated-point.json",
+    2,
+    false,
+    "repeated point"
+  ]
+]

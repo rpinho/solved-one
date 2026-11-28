@@ -1,0 +1,12 @@
+{
+  "name": "Prime-complete rulers · N = 14",
+  "value": "41",
+  "holder": "Dmitry Kamenetsky",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "oeis-a096221",
+  "params": {
+    "N": 14
+  }
+}

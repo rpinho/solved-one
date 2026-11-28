@@ -1,0 +1,16 @@
+[
+  [
+    "collinear points",
+    "collinear-points.json",
+    2,
+    false,
+    "three collinear points"
+  ],
+  [
+    "off board point",
+    "off-board-point.json",
+    2,
+    false,
+    "point outside board"
+  ]
+]

@@ -1,0 +1,12 @@
+{
+  "name": "No three in line in a cubic grid · N = 9",
+  "value": "116",
+  "holder": "Aleksei Kudriashov",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "oeis-a399138",
+  "params": {
+    "N": 9
+  }
+}

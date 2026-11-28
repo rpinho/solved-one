@@ -54,6 +54,60 @@ FAMILIES = {
         "[Sloane's archive](https://neilsloane.com/packings/)",
         "Henry Cohn maintains the current table. N. J. A. Sloane compiled the historical tables.",
     ),
+    'oeis-a096221': Family(
+        'Prime-complete rulers',
+        "Minimize the number of adjacent gaps in a ruler that uses each of the first N primes once as a gap, with any number of unit gaps. Its marks must realize every integer distance from 1 through the ruler's total length.",
+        '[The On-Line Encyclopedia of Integer Sequences, A096221](https://oeis.org/A096221). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).',
+        'Ray G. Opao contributed A096221. Dmitry Kamenetsky published the upper bounds and rulers.',
+    ),
+    'oeis-a227133': Family(
+        'Grid subsets avoiding axis-parallel squares',
+        'Maximize the number of points in an N by N grid such that no four form an axis-parallel square.',
+        '[The On-Line Encyclopedia of Integer Sequences, A227133](https://oeis.org/A227133). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).',
+        'Heinrich Ludwig contributed A227133. Peter Karpov published the staged configurations.',
+    ),
+    'oeis-a250000': Family(
+        'Peaceable armies of queens',
+        'Place equal numbers of white and black queens on an N by N chessboard. No queen may attack a queen of the other colour along a row, column or diagonal. Maximize the size of each army.',
+        '[The On-Line Encyclopedia of Integer Sequences, A250000](https://oeis.org/A250000). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).',
+        'Stephen Ainley posed the problem and constructed most of the published incumbents. Dmitry Kamenetsky published the grids and the record for N = 27. Don Knuth, N. J. A. Sloane and the OEIS contributors compiled A250000.',
+    ),
+    'oeis-a276523': Family(
+        'Mondrian art puzzle',
+        'Tile an N by N square with at least two axis-aligned rectangles of positive integer side lengths, with no two congruent up to rotation. Minimize the difference between the largest and smallest rectangle areas.',
+        '[The On-Line Encyclopedia of Integer Sequences, A276523](https://oeis.org/A276523). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).',
+        'Ed Pegg Jr. contributed A276523, with bounds from Roderick MacPhee and others. Mia Muessig supplied the staged tilings.',
+    ),
+    'oeis-a278299': Family(
+        'Polyominoes with every colour contact',
+        'Minimize the number of unit tiles in an edge-connected polyomino coloured with N colours so that every unordered pair of distinct colours shares a tile edge somewhere.',
+        '[The On-Line Encyclopedia of Integer Sequences, A278299](https://oeis.org/A278299). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).',
+        'Alec Jones and Peter Kagey contributed A278299. Nels Buhrley published bounds, and Dmitry Kamenetsky published the staged witnesses.',
+    ),
+    'oeis-a279402': Family(
+        'Toroidal queen domination',
+        'Minimize the number of queens needed to occupy or attack every cell of an N by N toroidal chessboard. Rows, columns and both diagonals wrap modulo N.',
+        '[The On-Line Encyclopedia of Integer Sequences, A279402](https://oeis.org/A279402). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).',
+        'Andrei Zabolotskii contributed A279402. Christina M. Mynhardt published the construction in Theorem 8 of Upper Bounds for the Domination Numbers of Toroidal Queens Graphs (2003).',
+    ),
+    'oeis-a294249': Family(
+        'Matchstick squares',
+        'Minimize the number of unit matchsticks used by the union of the perimeters of one lattice square of each side length 1 through N. The edges are axis-parallel and coincident unit edges share a matchstick.',
+        '[The On-Line Encyclopedia of Integer Sequences, A294249](https://oeis.org/A294249). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).',
+        'Robert P. Vermillion Jr. suggested the problem. Colin D. Wright contributed A294249. Benjamin Chaffin supplied the staging bounds and coordinates.',
+    ),
+    'oeis-a337747': Family(
+        'Four-point circles',
+        'Place N distinct points in the Euclidean plane to maximize the number of distinct circles that contain exactly four of the points.',
+        '[The On-Line Encyclopedia of Integer Sequences, A337747](https://oeis.org/A337747). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).',
+        'Dmitry Kamenetsky contributed A337747. Zhao Hui Du published the ellipse construction. G. C. Greubel supplied the A008610 table. Lin, Makhul, Nassajian Mojarrad, Schicho, Swanepoel and de Zeeuw proved the corresponding odd-order optimum for sufficiently large N.',
+    ),
+    'oeis-a399138': Family(
+        'No three in line in a cubic grid',
+        'Maximize the number of points in an N by N by N cubic grid such that no three of them lie on a straight line.',
+        '[The On-Line Encyclopedia of Integer Sequences, A399138](https://oeis.org/A399138). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).',
+        'Aleksei Kudriashov published the bounds and witnesses attached to A399138.',
+    ),
 }
 
 

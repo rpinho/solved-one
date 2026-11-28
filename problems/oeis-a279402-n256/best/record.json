@@ -1,0 +1,12 @@
+{
+  "name": "Toroidal queen domination · N = 256",
+  "value": "128",
+  "holder": "Christina M. Mynhardt",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "oeis-a279402",
+  "params": {
+    "N": 256
+  }
+}

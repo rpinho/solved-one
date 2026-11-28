@@ -1,0 +1,16 @@
+[
+  [
+    "missing square",
+    "missing-square.json",
+    2,
+    false,
+    "expected one origin"
+  ],
+  [
+    "invalid position",
+    "invalid-position.json",
+    2,
+    false,
+    "expected 2 integers"
+  ]
+]

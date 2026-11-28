@@ -1,0 +1,12 @@
+{
+  "name": "Mondrian art puzzle · N = 77",
+  "value": "17",
+  "holder": "Mia Muessig",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "oeis-a276523",
+  "params": {
+    "N": 77
+  }
+}

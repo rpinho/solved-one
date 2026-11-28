@@ -1,0 +1,16 @@
+[
+  [
+    "cross colour attack",
+    "cross-colour-attack.json",
+    2,
+    false,
+    "queens of different colours attack"
+  ],
+  [
+    "unequal armies",
+    "unequal-armies.json",
+    2,
+    false,
+    "unequal armies"
+  ]
+]

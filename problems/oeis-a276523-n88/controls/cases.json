@@ -1,0 +1,16 @@
+[
+  [
+    "overlapping tiles",
+    "overlapping-tiles.json",
+    2,
+    false,
+    "overlapping rectangles"
+  ],
+  [
+    "off board tile",
+    "off-board-tile.json",
+    2,
+    false,
+    "rectangle outside board"
+  ]
+]

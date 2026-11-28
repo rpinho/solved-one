@@ -1,0 +1,25 @@
+A278299 #87 Oct 24 2026 12:31:19
+https://oeis.org/A278299/internal
+Retrieved 2026-11-28
+OEIS entry SHA-256 8bbe55f1561ff9b837c471cd76765dbf58a0f761d4c09abf08a13a9a420ace1a
+Witness source https://oeis.org/A278299/a278299.txt
+Upstream file SHA-256 84117f492c31e95b73e8c7eef414ef32e144ba400ad96be0e08085756c46df44
+Published upper bound a(24) = 154 as a witness score
+Incumbent credit Dmitry Kamenetsky
+Data from The On-Line Encyclopedia of Integer Sequences and adapted witness data, CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+
+a(24) <= 154
+.B9286.....1.
+..A70B85C6LH0
+..DGM4ED7JGKE
+C3KBIH69M10NB
+1I93G84LF8C21
+L5475NID6ILEN
+KF19EF02K78MH
+0IANC9561EALB
+JEHJK8JM536NM
+CGF2MDBCHD043
+.67BAJF4G13JL
+..25KICDN7H90
+.83A42AF3L2GA
