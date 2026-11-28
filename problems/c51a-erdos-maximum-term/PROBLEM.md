@@ -25,3 +25,7 @@ The threshold uses the reciprocal of Röhrig’s published modulus cap, rounded 
 ## Submission
 
 Submit exact rational `scale` and `angle`, a truncation index `terms` between 3 and 14, and a rational `cap` on the maximum modulus of the bilateral series. The checker derives the tail allowance and verifies the cap uniformly over the circle. The reciprocal of the cap is the certified lower bound.
+
+## What CI checks
+
+CI bounds the modulus of the submitted bilateral series using finite coefficients and a uniform tail bound. The conclusion for the liminf of the entire-function ratio uses He–Tang's construction in Theorem 2.8.

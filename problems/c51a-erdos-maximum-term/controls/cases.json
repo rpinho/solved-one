@@ -19,5 +19,12 @@
     2,
     false,
     "below its bound"
+  ],
+  [
+    "scale one destroys tail decay",
+    "fidelity-degenerate.json",
+    2,
+    false,
+    "Invalid certificate: scale or angle outside supported range"
   ]
 ]
