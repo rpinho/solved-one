@@ -45,6 +45,7 @@ class GitHubFixture(ci.GitHub):
         self.branch_head = BASE
         self.merge_base = BASE
         self.squash_parent = BASE
+        self.squash_blob = BLOB
         self.mode = "100644"
         self.raw_content = CONTENT
         self.extra_pulls = []
@@ -90,14 +91,20 @@ class GitHubFixture(ci.GitHub):
             return {"object": {"sha": self.branch_head}}
         if suffix == f"compare/{BASE}...{HEAD}?per_page=1":
             return {"merge_base_commit": {"sha": self.merge_base}, "files": deepcopy(self.exact_files)}
-        if suffix in (f"git/commits/{HEAD}", f"git/commits/{MERGED}"):
-            return {"tree": {"sha": "5" * 40}, "parents": [{"sha": self.squash_parent}]}
+        if suffix == f"git/commits/{MERGED}":
+            return {"tree": {"sha": "8" * 40}, "parents": [{"sha": self.squash_parent}]}
+        if suffix == f"git/commits/{HEAD}":
+            return {"tree": {"sha": "5" * 40}, "parents": [{"sha": BASE}]}
         entries = {
             "5" * 40: {"path": "submissions", "mode": "040000", "type": "tree", "sha": "6" * 40},
             "6" * 40: {"path": "erdos-142", "mode": "040000", "type": "tree", "sha": "7" * 40},
             "7" * 40: {"path": "contributor-1.json", "mode": self.mode, "type": "blob",
                        "sha": BLOB, "size": len(CONTENT)},
         }
+        for original, merged_tree, child in [("5", "8", "9" * 40),
+                                              ("6", "9", "a" * 40),
+                                              ("7", "a", self.squash_blob)]:
+            entries[merged_tree * 40] = {**entries[original * 40], "sha": child}
         if suffix.startswith("git/trees/"):
             return {"tree": [entries[suffix.removeprefix("git/trees/")]], "truncated": False}
         if suffix == f"git/blobs/{BLOB}":
@@ -240,7 +247,20 @@ class ForkCI(unittest.TestCase):
         self.api.squash_parent = LATER
         with self.assertRaisesRegex(ci.Refused, "base moved during or after the squash"):
             self.publish(receipt)
-        self.assertEqual([kind for kind, _ in self.api.writes], ["status", "squash"])
+        self.assertEqual([kind for kind, _ in self.api.writes], ["status", "squash", "status"])
+        self.assertEqual(self.api.writes[-1][1]["state"], "failure")
+
+    def test_wrong_squash_blob_withdraws_this_jobs_status(self):
+        receipt = self.accepted_receipt()
+        self.api.squash_blob = "b" * 40
+        with self.assertRaisesRegex(ci.Refused, "squash does not contain the verified submission bytes"):
+            self.publish(receipt)
+        self.assertEqual([kind for kind, _ in self.api.writes], ["status", "squash", "status"])
+        self.assertEqual(self.api.writes[-1][1]["state"], "failure")
+        # A later retry did not publish the provisional success and must not post another status.
+        with self.assertRaisesRegex(ci.Refused, "squash does not contain the verified submission bytes"):
+            self.publish(receipt)
+        self.assertEqual(len(self.api.writes), 3)
 
     def test_server_rejects_record_if_base_moves_and_writer_can_retry(self):
         receipt = self.accepted_receipt()

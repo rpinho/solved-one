@@ -236,7 +236,8 @@ def publish(api, receipt, repo_id, branch, base, url):
     if (submission.path, submission.digest) != (receipt["path"], receipt["digest"]):
         raise Refused("the submission differs from the trusted verifier's receipt")
     destination, updates = record_updates(submission.path, receipt["value"])
-    if pr.get("merged"):
+    already_merged = bool(pr.get("merged"))
+    if already_merged:
         # A failed write job can be rerun after its squash has already landed.
         merged = commit_id(pr["merge_commit_sha"])
     else:
@@ -254,9 +255,13 @@ def publish(api, receipt, repo_id, branch, base, url):
     if (not pr.get("merged") or pr["merge_commit_sha"] != merged
             or [parent["sha"] for parent in commit["parents"]] != [base]
             or api.head(branch) != merged):
+        if not already_merged:
+            api.status(head.sha, False, url)
         raise Refused("the base moved during or after the squash; the record was not written")
     entry = file_entry(api, merged, submission.path)
     if entry["sha"] != submission.blob:
+        if not already_merged:
+            api.status(head.sha, False, url)
         raise Refused("the squash does not contain the verified submission bytes")
     commit = api.record(branch, merged, submission, destination,
                         {path: text.encode() for path, text in updates.items()})
