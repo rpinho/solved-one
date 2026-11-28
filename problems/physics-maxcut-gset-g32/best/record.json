@@ -1,0 +1,19 @@
+{
+  "name": "Max-Cut · Gset G32",
+  "value": "cut ≥ 1410",
+  "holder": "Mark Glass and Meir Feder (reproduced the published best)",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "gset-maxcut",
+  "params": {
+    "Graph": "G32"
+  },
+  "source": "https://arxiv.org/html/2606.28478v1#S7.T1",
+  "data_licence": "CC-BY-4.0 (SuiteSparse matrix); cut assignment withheld (redistribution licence unconfirmed)",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "1410"
+  }
+}

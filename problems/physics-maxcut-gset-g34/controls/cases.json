@@ -1,0 +1,30 @@
+[
+  [
+    "synthetic side labels swapped",
+    "swap-sides.json",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "synthetic cut with equivalent JSON precision",
+    "serialization-tie.json",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "wrong vertex count",
+    "wrong-count.json",
+    2,
+    false,
+    "expected 2000 vertex assignments"
+  ],
+  [
+    "invalid side label",
+    "invalid-side.json",
+    2,
+    false,
+    "expected side integers 0 or 1"
+  ]
+]

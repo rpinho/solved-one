@@ -6,5 +6,9 @@
   "active": "certificate.json",
   "improvements": [],
   "source": "https://doi.org/10.5281/zenodo.19189885",
-  "data_licence": "CC-BY-4.0 (Ota and Okada; SuiteSparse Matrix Collection)"
+  "data_licence": "CC-BY-4.0 (Ota and Okada; SuiteSparse Matrix Collection)",
+  "family": "gset-maxcut",
+  "params": {
+    "Graph": "G63"
+  }
 }

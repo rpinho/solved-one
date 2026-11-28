@@ -53,6 +53,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Gaber restricted perfect numbers | No restricted perfect number through 1,000,000 in the candidate probe | Ahmed Gaber and @rpinho (paper and candidate sweep) | [Problem](problems/gaber-restricted-perfect-numbers/PROBLEM.md) |
 | Golomb rulers | 60 instances | [Rokicki and Dogon](https://cube20.org/golomb/) | [Family](families/golomb-ruler.md) |
 | Grid subsets avoiding axis-parallel squares | 19 instances | [The On-Line Encyclopedia of Integer Sequences, A227133](https://oeis.org/A227133). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). | [Family](families/oeis-a227133.md) |
+| Gset Max-Cut | 4 instances | [SuiteSparse Gset](https://sparse.tamu.edu/Gset) · [Stanford Gset](https://web.stanford.edu/~yyye/yyye/Gset/) | [Family](families/gset-maxcut.md) |
 | Harmonic energy · 48 points in dimension 17 | E ≤ 9.2213500385990608942023588862 | Benjamin Meadows | [Problem](problems/physics-harmonic-48-d17/PROBLEM.md) |
 | HP lattice protein folding · 3D85 | -73 | Ioan Sima, Daniela-Maria Cristea, Laszlo Barna Iantovics and Virginia Niculescu | [Problem](problems/biology-hp-lattice-3d85/PROBLEM.md) |
 | Hydrophobic–polar protein folding on the square lattice | 2 instances | [Lesh, Mitzenmacher and Whitesides](https://www.merl.com/publications/docs/TR2003-07.pdf) · [Wüst and Landau](https://arxiv.org/abs/1207.3974) | [Family](families/hp-lattice-square.md) |
@@ -75,7 +76,6 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Linear codes over GF(4) | 11 instances | [CodeTables](https://www.codetables.de/BKLC/index.html) | [Family](families/linear-code-q4.md) |
 | Luca–Marques consecutive Fibonacci means | No triple with starting index through 200,000 in the candidate probe | Florian Luca, Diego Marques and @rpinho (question and candidate sweep) | [Problem](problems/luca-marques-fibonacci-means/PROBLEM.md) |
 | Matchstick squares | 17 instances | [The On-Line Encyclopedia of Integer Sequences, A294249](https://oeis.org/A294249). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). | [Family](families/oeis-a294249.md) |
-| Max-Cut · Gset G63 | cut ≥ 27052 | Rikito Ota and Masato Okada | [Problem](problems/physics-maxcut-gset-g63/PROBLEM.md) |
 | MDTraj – residue contact maps | 5.906× speedup over the pin | @rpinho | [Problem](problems/mdtraj-contacts/PROBLEM.md) |
 | Mondrian art puzzle | 19 instances | [The On-Line Encyclopedia of Integer Sequences, A276523](https://oeis.org/A276523). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). | [Family](families/oeis-a276523.md) |
 | Monomial inflation · first zero of deceleration at n=2 | endpoint interval width ≤ 0.0000002517269303440419553158101252797592 | @rpinho (AI-assisted) | [Problem](problems/physics-monomial-inflation-endpoint-n2/PROBLEM.md) |

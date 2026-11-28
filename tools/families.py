@@ -71,6 +71,15 @@ FAMILIES = {
         "[Cambridge Cluster Database](https://www-wales.ch.cam.ac.uk/~wales/CCD/jon/structures/LJ/tables.150.html)",
         "David J. Wales, Jonathan P. K. Doye and collaborators curate the source table.",
     ),
+    "gset-maxcut": Family(
+        "Gset Max-Cut",
+        "Split the vertices of each benchmark graph into two sides. Maximize the sum of "
+        "the edge weights crossing the cut, counting each undirected edge once.",
+        "[SuiteSparse Gset](https://sparse.tamu.edu/Gset) · "
+        "[Stanford Gset](https://web.stanford.edu/~yyye/yyye/Gset/)",
+        "Christoph Helmberg and Franz Rendl generated the graphs using Giovanni Rinaldi's rudy.",
+        "The problem pages link to the licensed matrices, published bounds and available assignments.",
+    ),
     "ising-spin-glass": Family(
         "3D Ising spin-glass ground-state search",
         "For each fixed interaction graph, choose spins ±1 to minimize the total zero-field "
