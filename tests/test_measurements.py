@@ -64,3 +64,19 @@ def test_one_nanosecond_at_strict_five_percent_margin(submission_ns, expected, t
         prefix, _, output = output.partition(" · ")
         assert prefix == "No improvement: not strictly better"
     assert json.loads(output)["value"] == "1.050× speedup over the pin"
+
+
+@pytest.mark.parametrize("elapsed_ns", [499, 500, 501])
+def test_sum_of_samples_fits_in_host_interval(elapsed_ns, tmp_path, monkeypatch):
+    from subprocess import CompletedProcess
+    problem = patch_check.ROOT / "problems/deeptools-bigwig"
+    reading = sample()
+    proc = CompletedProcess([], 0, json.dumps(reading).encode(), b"")
+    host_clock = iter([1_000, 1_000 + elapsed_ns])
+    monkeypatch.setattr(patch_check, "monotonic_ns", lambda: next(host_clock))
+    monkeypatch.setattr(patch_check, "run", lambda *args: proc)
+    if elapsed_ns < sum(reading["ns"]):
+        with pytest.raises(CheckError, match="timed samples exceed the host elapsed time"):
+            patch_check.benchmark(problem, tmp_path, tmp_path, None, 60)
+    else:
+        assert patch_check.benchmark(problem, tmp_path, tmp_path, None, 60) == reading

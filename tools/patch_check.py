@@ -11,7 +11,7 @@ from statistics import median
 import subprocess
 import sys
 import tempfile
-from time import monotonic
+from time import monotonic, monotonic_ns
 import uuid
 
 from process_output import OutputLimit, bounded_output
@@ -193,8 +193,12 @@ def benchmark(problem, installed, work, image, timeout):
     else:
         binds = []
         args = ["run", problem.name, str(problem / "benchmark.py"), str(installed), str(work)]
+    started_ns = monotonic_ns()
     proc = run(args, image, timeout, binds)
+    elapsed_ns = monotonic_ns() - started_ns
     result = parse_measurements(proc.stdout)
+    if sum(result["ns"]) > elapsed_ns:
+        raise CheckError("timed samples exceed the host elapsed time")
     if any(counts["exit"] for counts in result["tests"].values()):
         print(proc.stderr.decode(errors="replace")[-2800:], file=sys.stderr)
     return result
