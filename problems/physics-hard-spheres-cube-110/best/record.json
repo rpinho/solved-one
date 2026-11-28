@@ -1,0 +1,14 @@
+{
+  "name": "Equal spheres · 110 in a cube of side length 1",
+  "value": "r ≥ 0.107352134592665656",
+  "holder": "Moki & Julio",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "hard-spheres-cube",
+  "params": {
+    "N": 110
+  },
+  "source": "https://www.packomania.com/scu/#scu110",
+  "data_licence": "CC-BY-4.0 (Moki & Julio)"
+}

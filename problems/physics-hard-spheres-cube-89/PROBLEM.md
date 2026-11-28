@@ -1,0 +1,23 @@
+# Equal spheres · 89 in a cube of side length 1
+
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/physics-hard-spheres-cube-89/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate physics-hard-spheres-cube-89 path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
+Pack 89 equal spheres in a cube of side length 1, with disjoint interiors. Maximize their common radius. Contact is allowed.
+
+<!-- current:start -->
+Current best: **r ≥ 0.113769756019892982** · Marco Locatelli, Mirko Maischberger, Fabio Schoen. [Source](https://www.packomania.com/scu/#scu89). The incumbent certificate is withheld.
+<!-- current:end -->
+
+## Sources and credit
+
+Packomania gives radius 0.113769756020 to 12 decimal places and credits Marco Locatelli, Mirko Maischberger, Fabio Schoen ([28]). [Table row](https://www.packomania.com/scu/#scu89) · [Original coordinates](https://www.packomania.com/scu/txt/scu89.txt).
+
+## Submission
+
+Submit `centres`, a JSON array of 89 points with 3 integer coordinates each on the 10⁻³⁶ grid. The origin is the centre of the container. The checker uses integer wall and pairwise distance tests to compute a radius rounded down to 18 decimal places. An improvement must have a strictly larger certified radius.

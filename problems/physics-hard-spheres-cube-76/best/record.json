@@ -1,0 +1,19 @@
+{
+  "name": "Equal spheres · 76 in a cube of side length 1",
+  "value": "r ≥ 0.120183555427994940",
+  "holder": "David W. Cantrell",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "hard-spheres-cube",
+  "params": {
+    "N": 76
+  },
+  "source": "https://www.packomania.com/scu/#scu76",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.120183555427994940"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Equal spheres · 130 in a cube of side length 1",
+  "value": "r ≥ 0.101487077985944747",
+  "holder": "Moki & Julio",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "hard-spheres-cube",
+  "params": {
+    "N": 130
+  },
+  "source": "https://www.packomania.com/scu/#scu130",
+  "data_licence": "CC-BY-4.0 (Moki & Julio)"
+}

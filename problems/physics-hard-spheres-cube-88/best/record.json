@@ -1,0 +1,19 @@
+{
+  "name": "Equal spheres · 88 in a cube of side length 1",
+  "value": "r ≥ 0.115521432463999362",
+  "holder": "Eckard Specht",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "hard-spheres-cube",
+  "params": {
+    "N": 88
+  },
+  "source": "https://www.packomania.com/scu/#scu88",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.115521432463999362"
+  }
+}

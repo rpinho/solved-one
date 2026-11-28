@@ -18,7 +18,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Equal balls in a four-dimensional ball | 9 instances | [Packomania](https://www.packomania.com/hsp4/) | [Family](families/hard-balls-4d.md) |
 | Equal circles in a disk | 41 instances | [Packomania](https://www.packomania.com/cci/) | [Family](families/equal-circles-circle.md) |
 | Equal circles in a square | 69 instances | [Packomania](https://www.packomania.com/csq/) | [Family](families/equal-circles-square.md) |
-| Equal spheres in a cube | 4 instances | [Packomania](https://www.packomania.com/scu/) | [Family](families/hard-spheres-cube.md) |
+| Equal spheres in a cube | 43 instances | [Packomania](https://www.packomania.com/scu/) | [Family](families/hard-spheres-cube.md) |
 | Erdős #7, distinct odd covering systems | No odd distinct covering system known | Open (Erdős and Selfridge) | [Problem](problems/erdos-7-odd-cover/PROBLEM.md) |
 | Erdős #36, minimum overlap upper bound | 477745309083403621075297261602751/1254400000000000000000000000000000 | J. P. Samar (candidate) | [Problem](problems/erdos-36-upper/PROBLEM.md) |
 | Erdős #112, k(3,6) lower bound | 73 | Daniel Kirtchakov (candidate) | [Problem](problems/erdos-112-k3-6/PROBLEM.md) |

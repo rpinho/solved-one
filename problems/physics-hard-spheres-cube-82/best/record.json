@@ -1,0 +1,19 @@
+{
+  "name": "Equal spheres · 82 in a cube of side length 1",
+  "value": "r ≥ 0.116833115824000000",
+  "holder": "David W. Cantrell",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "hard-spheres-cube",
+  "params": {
+    "N": 82
+  },
+  "source": "https://www.packomania.com/scu/#scu82",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.116833115824000000"
+  }
+}

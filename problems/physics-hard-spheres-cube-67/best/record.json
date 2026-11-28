@@ -1,0 +1,19 @@
+{
+  "name": "Equal spheres · 67 in a cube of side length 1",
+  "value": "r ≥ 0.124481087805645892",
+  "holder": "H. Pfoertner",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "hard-spheres-cube",
+  "params": {
+    "N": 67
+  },
+  "source": "https://www.packomania.com/scu/#scu67",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.124481087805645892"
+  }
+}

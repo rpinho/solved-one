@@ -1,0 +1,19 @@
+{
+  "name": "Equal spheres · 74 in a cube of side length 1",
+  "value": "r ≥ 0.121338760477500999",
+  "holder": "David W. Cantrell",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "hard-spheres-cube",
+  "params": {
+    "N": 74
+  },
+  "source": "https://www.packomania.com/scu/#scu74",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.121338760477500999"
+  }
+}

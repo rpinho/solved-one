@@ -1,0 +1,19 @@
+{
+  "name": "Equal spheres · 83 in a cube of side length 1",
+  "value": "r ≥ 0.116285160418525766",
+  "holder": "Francesco Bagattini, Fabio Schoen and Luca Tigli",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "hard-spheres-cube",
+  "params": {
+    "N": 83
+  },
+  "source": "https://www.packomania.com/scu/#scu83",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.116285160418525766"
+  }
+}

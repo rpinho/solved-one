@@ -1,0 +1,19 @@
+{
+  "name": "Equal spheres · 78 in a cube of side length 1",
+  "value": "r ≥ 0.118546035456871024",
+  "holder": "Marco Locatelli, Mirko Maischberger, Fabio Schoen",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "hard-spheres-cube",
+  "params": {
+    "N": 78
+  },
+  "source": "https://www.packomania.com/scu/#scu78",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.118546035456871024"
+  }
+}

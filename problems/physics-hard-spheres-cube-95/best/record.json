@@ -1,0 +1,19 @@
+{
+  "name": "Equal spheres · 95 in a cube of side length 1",
+  "value": "r ≥ 0.111760878733500999",
+  "holder": "Lu Peng",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "hard-spheres-cube",
+  "params": {
+    "N": 95
+  },
+  "source": "https://www.packomania.com/scu/#scu95",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.111760878733500999"
+  }
+}

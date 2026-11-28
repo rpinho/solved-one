@@ -1,0 +1,19 @@
+{
+  "name": "Equal spheres · 86 in a cube of side length 1",
+  "value": "r ≥ 0.116283622527000000",
+  "holder": "WenQi Huang, Liang Yu",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "hard-spheres-cube",
+  "params": {
+    "N": 86
+  },
+  "source": "https://www.packomania.com/scu/#scu86",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.116283622527000000"
+  }
+}

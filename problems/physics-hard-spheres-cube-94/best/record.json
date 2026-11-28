@@ -1,0 +1,19 @@
+{
+  "name": "Equal spheres · 94 in a cube of side length 1",
+  "value": "r ≥ 0.112059611008500999",
+  "holder": "Xiangjing Lai, Jin-Kao Hao, Renbin Xiao, Fred Glove",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "hard-spheres-cube",
+  "params": {
+    "N": 94
+  },
+  "source": "https://www.packomania.com/scu/#scu94",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.112059611008500999"
+  }
+}

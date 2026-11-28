@@ -1,0 +1,19 @@
+{
+  "name": "Equal spheres · 93 in a cube of side length 1",
+  "value": "r ≥ 0.112377874545500999",
+  "holder": "David W. Cantrell",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "hard-spheres-cube",
+  "params": {
+    "N": 93
+  },
+  "source": "https://www.packomania.com/scu/#scu93",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.112377874545500999"
+  }
+}

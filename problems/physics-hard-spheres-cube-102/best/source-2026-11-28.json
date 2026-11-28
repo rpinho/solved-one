@@ -1,0 +1,14 @@
+{
+  "source_url": "https://www.packomania.com/scu/#scu102",
+  "table_sha256": "87b299965ac41d96335b1cf490be19342b560d846b0396102d943a8e53c80e99",
+  "table_updated": "08-Nov-2026",
+  "published_value": "0.110240607902",
+  "references": "[35]",
+  "fetched_utc": "2026-11-28",
+  "holder": "Moki & Julio",
+  "coordinate_url": "https://github.com/Hashirama1337s/moki-julio-circle-packing/blob/64aa00c815b1dc974e6b054ae506d114b2452e78/certificates/scu_part1.zip",
+  "coordinate_sha256": "80610c0fb5947f8200498c5cc3b9977289097b46de30f337357179719385f249",
+  "coordinate_format": "moki",
+  "batch": "reserve",
+  "coordinate_archive_member": "scu_102.txt"
+}
