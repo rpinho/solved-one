@@ -18,6 +18,7 @@ from process_output import OutputLimit, bounded_output
 ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / ".solved-one-work"
 MAX_BYTES = 2_000_000
+MAX_INTEGER_DIGITS = sys.int_info.default_max_str_digits
 MATH_ADDRESS_SPACE = 4 * 1024**3
 COMMIT = re.compile(r"[0-9a-f]{40}")
 LOGIN = r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?"
@@ -168,6 +169,11 @@ def validate_json(data):
             raise Refused("JSON number must be finite")
         # Each verifier still parses numbers according to its own exact schema.
 
+    def integer(token):
+        if len(token) - token.startswith("-") > MAX_INTEGER_DIGITS:
+            raise Refused(f"JSON integer exceeds {MAX_INTEGER_DIGITS} digits")
+        # This pass validates structure. The verifier parses its own exact values.
+
     def check_depth(value, depth):
         if isinstance(value, (dict, list)):
             if depth > 64:
@@ -177,7 +183,7 @@ def validate_json(data):
 
     try:
         value = json.loads(data.decode("utf-8"), object_pairs_hook=unique_keys,
-                           parse_float=finite, parse_constant=finite)
+                           parse_float=finite, parse_constant=finite, parse_int=integer)
         check_depth(value, 1)
     except RecursionError as exc:
         raise Refused("JSON nesting exceeds 64") from exc

@@ -39,3 +39,11 @@ def test_zero_and_string_contents():
 
 def test_depth_boundary():
     ci.validate_json(b"[" * 64 + b"0" + b"]" * 64)
+
+
+def test_integer_digit_boundary(monkeypatch):
+    monkeypatch.setattr(ci, "MAX_INTEGER_DIGITS", 4)
+    ci.validate_json(b"[-9999,9999]")
+    for data in (b"[-10000]", b"[10000]"):
+        with pytest.raises(ci.Refused, match="JSON integer exceeds 4 digits"):
+            ci.validate_json(data)
