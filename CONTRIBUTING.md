@@ -19,7 +19,7 @@ The script checks the file with the problem’s verifier. On a pass, it creates 
 3. Start a branch at that commit. Add one file at `submissions/<slug>/<github-handle>-<n>.<ext>`. Use your GitHub login and a positive integer you have not used for that problem. Use the extension from the problem page.
 4. Commit only that file and open a PR to `main`. Update the branch if `main` advances.
 
-CI rejects changes to any second path, edits to existing submissions, symlinks, executables and files over 2 MB. The workflow reads the file from Git and runs the base branch’s checker. A green verdict appears on the PR commit and in the Actions job summary.
+CI rejects changes to any second path, edits to existing submissions, symlinks, executables and files over 2 MB. A read-only PR workflow checks the submission format. The default-branch workflow independently reads and verifies the exact file. Follow the **solved-one / verify** commit status to the trusted run for the verdict and checker output. A fork run may need maintainer approval.
 
 ## Local replay
 
@@ -28,16 +28,16 @@ tools/run_ci_local.sh
 tools/run_ci_local.sh pr --base <base-sha> --head <head-sha> --author <github-handle>
 ```
 
-The first command runs the controls, including a two-path PR that must fail. The second runs the same check as the workflow. Run it from a clean checkout of the base commit, with the head commit available locally. A macOS developer can use `tools/run_ci_local.sh controls --native-controls` to replay trusted pinned fixtures with a prepared Python environment and native build tools. Use Docker for submitted patches.
+The first command runs the controls, including a two-path PR that must fail. The second uses the same checker as hosted CI with a local Git diff. Run it from a clean checkout of the base commit, with the head commit available locally. A macOS developer can use `tools/run_ci_local.sh controls --native-controls` to replay trusted pinned fixtures with a prepared Python environment and native build tools. Use Docker for submitted patches.
 
 ## Recording a merge
 
-After a PR merges, I check out `main` and run:
+The trusted writer posts the verdict, squash-merges the verified PR head, and commits the witness, record, problem page and leaderboard update. If the squash lands and a transient error interrupts recording, rerun the failed job while the squash commit is still the tip of `main`. If `main` has moved, a maintainer can check out the new `main` and recheck the pending submission:
 
 ```sh
 python3 tools/promote.py submissions/<slug>/<github-handle>-<n>.<ext>
 ```
 
-This rechecks the file, moves it into `best/`, and updates the problem page, README and credits. I commit those updates. Until then, the next PR for that problem waits for the record to catch up.
+Review and commit the resulting changes. The next submission for that problem waits while the record is pending.
 
-Before enabling merges, require the **solved-one / verify** commit status from GitHub Actions and require branches to be up to date with `main`. Keep the base workflow and problem checkers on the protected branch. Enable auto-merge if available and wanted. This local draft has no GitHub repository settings.
+For a private repository, enable **Run workflows from fork pull requests** in Settings → Actions. Keep fork write tokens and fork secrets disabled. Enable squash merges. If branch rules are available, require the **solved-one / verify** status from GitHub Actions and an up-to-date branch for PR merges, and configure the trusted writer to be able to commit the record on `main`.

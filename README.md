@@ -148,4 +148,4 @@ The math checkers establish the certificate conditions stated on each page. The 
 
 The leaderboard counts problems improved by submissions merged here. Starting holders and method credits appear on the problem pages. [Open Math Agents](https://github.com/GuillaumeBAUD-coder/open-math-agents) and [P=NP proofs](https://github.com/open-goat/pequalnp-proofs) inspired the one-file submission flow.
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) for the one-command flow, manual submission, the local CI checks and how I record a passing merge.
+Read [CONTRIBUTING.md](CONTRIBUTING.md) for the one-command flow, manual submission, local CI checks and how CI records a passing merge.
