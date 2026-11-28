@@ -1,1 +1,23 @@
-[["duplicate point","duplicate-point.json",2,false,"repeated point"],["arithmetic quadruple","arithmetic-quadruple.json",2,false,"fewer than five"]]
+[
+  [
+    "duplicate point",
+    "duplicate-point.json",
+    2,
+    false,
+    "repeated point"
+  ],
+  [
+    "arithmetic quadruple",
+    "arithmetic-quadruple.json",
+    2,
+    false,
+    "fewer than five"
+  ],
+  [
+    "synthetic invalid better",
+    "synthetic-invalid-better.json",
+    2,
+    false,
+    "unexpected certificate fields"
+  ]
+]

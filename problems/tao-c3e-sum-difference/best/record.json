@@ -3,6 +3,13 @@
   "value": "C3e ≥ 1.27255802020997",
   "holder": "mizopl and Gemini",
   "extension": "json",
-  "active": "certificate.json",
-  "improvements": []
+  "active": null,
+  "improvements": [],
+  "certificate": "withheld",
+  "source": "https://github.com/mizopl/ghr-c3a-odd-base-finite-bound/tree/763fd85126b69b72a8f94fdfceae7b6a36e5b1da/c3e_finite_certificate",
+  "data_licence": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "1.27255802020997"
+  }
 }

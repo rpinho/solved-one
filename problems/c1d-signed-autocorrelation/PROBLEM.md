@@ -23,3 +23,5 @@ I repacked Canli’s pinned 102,400 heights and recompute the exact score indepe
 ## Submission
 
 Submit `heights` as 2 to 120,000 signed integers of magnitude at most 2^60. They give equal cells covering [−1/4,1/4]. The convolution is linear between grid knots and the absolute value reaches its maximum at a knot. The checker computes every signed coefficient exactly. Heights must have nonzero sum.
+
+Certificate data licence: [MIT (Canli)](https://github.com/arhancanli/quantavane-replays/blob/4f637d40bc8d42748db3f00070587aec82d38ffd/LICENSE).

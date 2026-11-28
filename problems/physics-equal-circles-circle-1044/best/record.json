@@ -8,5 +8,7 @@
   "family": "equal-circles-circle",
   "params": {
     "N": 1044
-  }
+  },
+  "source": "https://github.com/vidigoat/optimization-records/releases/tag/v1.0",
+  "data_licence": "MIT (Patankar)"
 }

@@ -19,3 +19,5 @@ Erdős and Rado posed the problem. Larson and Mitchell proved k(n,3) ≤ n². Za
 Submit `vertices` at most 150 and `arcs` as ordered pairs of distinct zero-based vertex indices. The checker searches the non-neighbour relation for a clique and the directed out-neighbour relation for a transitive tournament.
 
 [Problem](https://www.erdosproblems.com/112) · [Pinned certificate](https://github.com/05oz/certify/blob/3b61218c773c717839bc773bacbe7e66c55cef68/k36/certificates/k83_N46.json)
+
+Certificate data licence: [CC-BY-4.0 (Orden)](https://doi.org/10.5281/zenodo.24390891).

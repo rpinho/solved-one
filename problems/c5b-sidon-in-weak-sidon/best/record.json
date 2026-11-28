@@ -1,1 +1,15 @@
-{"name":"Tao C5b – Sidon density in (4,5)-sets","value":"C5b ≤ 4/7","holder":"Jie Ma and Quanyu Tang","extension":"json","active":"certificate.json","improvements":[]}
+{
+  "name": "Tao C5b – Sidon density in (4,5)-sets",
+  "value": "C5b ≤ 4/7",
+  "holder": "Jie Ma and Quanyu Tang",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "certificate": "withheld",
+  "source": "https://arxiv.org/abs/2602.23282v1",
+  "data_licence": "withheld",
+  "objective": {
+    "sense": "min",
+    "threshold": "4/7"
+  }
+}

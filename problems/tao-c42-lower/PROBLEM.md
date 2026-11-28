@@ -19,3 +19,5 @@ Atkinson established the early lower bounds, Biró reached one half and then pro
 Submit rational `q` and `c`, positive integer `t_cells` and `z_cells` and a nonnegative integer `max_depth`. The checker tests Huang's Newton-identity and first-escape preconditions and covers the separation domain by outward-rounded bisection with integer endpoints. The argument from those inequalities to R_n > q is in the paper.
 
 [Table](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/42a.md) · [Huang manuscript](https://doi.org/10.5281/zenodo.24502737) · [Open proposal #393](https://github.com/teorth/optimizationproblems/pull/393) · [Integer replay and credit](https://github.com/rpinho/math-certificates/tree/3539b91d83113480f49a4c4705ae0ce43395677d/replays/c42-pr393)
+
+Certificate data licence: [CC-BY-4.0 (Huang)](https://doi.org/10.5281/zenodo.24502737).

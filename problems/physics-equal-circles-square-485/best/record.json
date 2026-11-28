@@ -8,5 +8,7 @@
   "family": "equal-circles-square",
   "params": {
     "N": 485
-  }
+  },
+  "source": "https://github.com/Hashirama1337s/moki-julio-circle-packing/tree/64aa00c815b1dc974e6b054ae506d114b2452e78/",
+  "data_licence": "CC-BY-4.0 (Moki & Julio)"
 }

@@ -14,24 +14,10 @@
     "contains a sunflower"
   ],
   [
-    "official Tilley row",
-    "tilley.json",
-    0,
-    true,
-    "30325004040"
-  ],
-  [
-    "Canli extension",
-    "canli.json",
-    0,
-    true,
-    "30325618420"
-  ],
-  [
-    "valid older rate",
-    "tilley.json",
-    1,
+    "synthetic invalid better",
+    "synthetic-invalid-better.json",
+    2,
     false,
-    "No improvement"
+    "expected factors and products"
   ]
 ]

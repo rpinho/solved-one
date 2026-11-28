@@ -4,5 +4,6 @@
   "holder": "Chiarelli, Hatami and Saks; Shinkar and Tal independently",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "data_licence": "own"
 }

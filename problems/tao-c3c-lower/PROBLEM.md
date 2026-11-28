@@ -19,3 +19,5 @@ Jaswal's two-law certificate is the baseline. The preceding table bounds are cre
 Submit a positive integer digit `base`, a list of positive multiplicities `counts` and `laws` with integer coordinate pairs and positive rational `weights` as numerator/denominator pairs. The checker verifies that the balancing prevents carries, forms the exact pushforwards, and bounds each entropy by outward-rounded rational log series. The score is the lower endpoint of the entropy ratio rounded down to 48 decimal places.
 
 [Definition and history](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/3c.md) · [Jaswal's versioned certificate](https://doi.org/10.5281/zenodo.23289305) · [Submission](https://github.com/teorth/optimizationproblems/pull/221)
+
+Certificate data licence: [CC-BY-4.0 (Jaswal)](https://doi.org/10.5281/zenodo.23289305).

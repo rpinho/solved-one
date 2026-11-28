@@ -17,3 +17,5 @@ Current best: **No counterexample below 10,000,001** · @rpinho (Sun sweep). [Ch
 Zhi-Wei Sun stated the conjecture and supplied the original sequence data. The prior exact Sun sweep covered the integers from 0 through 10,000,000 using shifted bitsets. I replay the representation at the current endpoint as a fixture. Sun states the formula in Conjecture 6.24(i). [Sun v7](https://arxiv.org/abs/2010.05775v7)
 
 Submit one UTF-8 JSON file. Use one integer key `n` between 0 and 20,000,000. The checker clears the denominator and exhausts the fourth powers. By Fermat's two-square theorem, a positive residual is a sum of two squares exactly when every prime congruent to 3 modulo 4 has even valuation. The checker uses exact trial division. A square pair can be sorted and zero also qualifies. The checker accepts only if the search is exhaustive and no representation exists. The upper input limit bounds the verification work.
+
+Sequence data from The On-Line Encyclopedia of Integer Sequences, [CC BY-SA 4.0](https://oeis.org/wiki/The_OEIS_End-User_License_Agreement).

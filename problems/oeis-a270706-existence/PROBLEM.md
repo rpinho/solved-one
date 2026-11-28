@@ -17,3 +17,5 @@ Current best: **No counterexample below 1,000,000,001** · @physbuzz (Open Math 
 Zhi-Wei Sun stated the conjecture and supplied the original sequence data. The prior exact Sun sweep covered the integers from 1 through 100,000,000 using shifted bitsets. I replay the representation at the current endpoint as a fixture. OMA reports a later billion-range run. [Public run](https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/8955)
 
 Submit one UTF-8 JSON file. Use one integer key `n` between 1 and 1,100,000,000. The checker clears denominators, enumerates every possible value of the bounded summands and tests the residual quadratic with its exact integer discriminant and root conditions. The checker accepts only if the search is exhaustive and no representation exists. The upper input limit bounds the verification work.
+
+Sequence data from The On-Line Encyclopedia of Integer Sequences, [CC BY-SA 4.0](https://oeis.org/wiki/The_OEIS_End-User_License_Agreement).

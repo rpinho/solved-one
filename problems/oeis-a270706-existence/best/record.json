@@ -5,5 +5,7 @@
   "extension": "json",
   "active": "certificate.json",
   "improvements": [],
-  "status": "Open Math Agents PR #8955"
+  "status": "Open Math Agents PR #8955",
+  "source": "https://oeis.org/A270706",
+  "data_licence": "CC-BY-SA-4.0 (OEIS)"
 }

@@ -9,5 +9,7 @@
   "params": {
     "D": 9,
     "N": 76
-  }
+  },
+  "source": "https://github.com/TheBenMeadows/packing-records/blob/46ff715485e325fb92413a5eb4458fd54587a1fb/spherical-codes/9-76.txt",
+  "data_licence": "CC0-1.0 (Meadows)"
 }

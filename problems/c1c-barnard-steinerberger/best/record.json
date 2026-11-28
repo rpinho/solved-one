@@ -3,6 +3,13 @@
   "value": "C1c ≥ 0.410378195",
   "holder": "@SeanSagait",
   "extension": "json",
-  "active": "certificate.json",
-  "improvements": []
+  "active": null,
+  "improvements": [],
+  "certificate": "withheld",
+  "source": "https://github.com/SeanSagait/c1c-autocorrelation-certificate/blob/308005a40a6df640b4f2124ef7d812522b792f42/pwcert_p20_dps40_S120.json",
+  "data_licence": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.410378195"
+  }
 }

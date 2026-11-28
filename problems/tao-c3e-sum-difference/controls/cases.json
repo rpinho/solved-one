@@ -12,5 +12,12 @@
     2,
     false,
     "symmetric multiplicities must fit"
+  ],
+  [
+    "synthetic invalid better",
+    "synthetic-invalid-better.json",
+    2,
+    false,
+    "expected a set"
   ]
 ]

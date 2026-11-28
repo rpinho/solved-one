@@ -1,1 +1,15 @@
-{"name":"Tao C27a – chromatic number of the plane","value":"C27a ≥ 5","holder":"Aubrey de Grey, with Heule’s 529-vertex witness","extension":"json","active":"certificate.json","improvements":[]}
+{
+  "name": "Tao C27a – chromatic number of the plane",
+  "value": "C27a ≥ 5",
+  "holder": "Aubrey de Grey, with Heule’s 529-vertex witness",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "certificate": "withheld",
+  "source": "https://github.com/MarijnHeule/CNP-SAT/tree/bb414955a6ef5f49f7df2b245b1e778aa67c068a",
+  "data_licence": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "5"
+  }
+}

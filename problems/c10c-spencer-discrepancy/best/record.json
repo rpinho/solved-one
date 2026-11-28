@@ -1,1 +1,9 @@
-{"name":"Tao C10c – Spencer discrepancy constant","value":"C10c ≥ 5/sqrt(8)","holder":"Y. H.","extension":"json","active":"certificate.json","improvements":[]}
+{
+  "name": "Tao C10c – Spencer discrepancy constant",
+  "value": "C10c ≥ 5/sqrt(8)",
+  "holder": "Y. H.",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "data_licence": "own"
+}

@@ -1,1 +1,23 @@
-[["negative piece","negative-piece.json",2,false,"piece height is below"],["false correlation","false-correlation.json",2,false,"autocorrelation is below"]]
+[
+  [
+    "negative piece",
+    "negative-piece.json",
+    2,
+    false,
+    "piece height is below"
+  ],
+  [
+    "false correlation",
+    "false-correlation.json",
+    2,
+    false,
+    "autocorrelation is below"
+  ],
+  [
+    "synthetic invalid better",
+    "synthetic-invalid-better.json",
+    2,
+    false,
+    "autocorrelation is below"
+  ]
+]

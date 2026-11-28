@@ -21,3 +21,5 @@ Wayne Deeter's earlier table gives 90020.7160856200. Benjamin Meadows started fr
 ## Submission
 
 Submit a JSON object with `directions` containing 436 vectors of 3 integers each. Each vector must be nonzero and each integer must have absolute value below 10^50. The vectors are directions. The checker normalizes them mathematically and encloses all pair energies using integer square roots and outward rounding. Coincident directions and pairs too close to separate at the checker's 10^-28 precision are invalid. A candidate's upper endpoint must be below the incumbent's lower endpoint.
+
+The coordinates are published by Meadows under [CC0 1.0](https://github.com/TheBenMeadows/packing-records/blob/46ff715485e325fb92413a5eb4458fd54587a1fb/LICENSE).

@@ -19,3 +19,5 @@ Samar continues Will Kirschenman's certificate, following Hallllllll, Grad2026, 
 Submit a common integer `denominator` d and a list `values` of between 2 and 120,000 integer numerators. Dividing by d gives the heights of f on equal subintervals of [0,2]. The checker imposes f in [0,1] and integral one. It computes every endpoint of the piecewise-linear correlation of f with 1−f by exact integer convolution and takes the greatest value.
 
 [Tao definition](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/1b.md) · [Erdős statement](https://www.erdosproblems.com/36) · [Samar's pinned profile](https://github.com/jsamar/erdos-min-overlap-record/tree/3d74740267b1895147cc0fd054e4654cc54977eb/c1b_37632)
+
+Certificate data licence: [MIT (Samar)](https://github.com/jsamar/erdos-min-overlap-record/blob/3d74740267b1895147cc0fd054e4654cc54977eb/LICENSE).

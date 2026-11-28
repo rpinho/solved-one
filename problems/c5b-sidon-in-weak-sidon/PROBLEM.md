@@ -13,12 +13,12 @@ Find a (4,5)-set whose largest Sidon subset has a smaller fraction of its points
 [Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/5b.md)
 
 <!-- current:start -->
-Current best: **C5b ≤ 4/7** · Jie Ma and Quanyu Tang. [Certificate](best/certificate.json)
+Current best: **C5b ≤ 4/7** · Jie Ma and Quanyu Tang. [Source](https://arxiv.org/abs/2602.23282v1). The incumbent certificate is withheld.
 <!-- current:end -->
 
 ## Sources and credit
 
-I rebuilt the 14-point example in Section 5 and Appendix A of Ma–Tang. The prior upper bound 3/5 and the original lower bounds are due to Gyárfás and Lehel. Ma and Tang also improved the lower bound to 9/17. [Ma–Tang, arXiv v1](https://arxiv.org/abs/2602.23282v1)
+The authors publish a 14-point example in Section 5 and Appendix A of Ma–Tang. The prior upper bound 3/5 and the original lower bounds are due to Gyárfás and Lehel. Ma and Tang also improved the lower bound to 9/17. [Ma–Tang, arXiv v1](https://arxiv.org/abs/2602.23282v1)
 
 ## Submission
 

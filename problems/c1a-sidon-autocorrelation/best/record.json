@@ -1,1 +1,9 @@
-{"name":"Tao C1a – Sidon autocorrelation constant","value":"C1a ≤ 1.5027434868","holder":"Atris Labs","extension":"json","active":"certificate.json","improvements":[]}
+{
+  "name": "Tao C1a – Sidon autocorrelation constant",
+  "value": "C1a ≤ 1.5027434868",
+  "holder": "Atris Labs",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "data_licence": "MIT (Atris Labs)"
+}

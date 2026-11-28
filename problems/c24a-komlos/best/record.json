@@ -1,1 +1,9 @@
-{"name":"Tao C24a – Komlós discrepancy constant","value":"C24a ≥ 1+sqrt(2)","holder":"Dmitriy Kunisky","extension":"json","active":"certificate.json","improvements":[]}
+{
+  "name": "Tao C24a – Komlós discrepancy constant",
+  "value": "C24a ≥ 1+sqrt(2)",
+  "holder": "Dmitriy Kunisky",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "data_licence": "own"
+}

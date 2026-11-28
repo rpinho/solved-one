@@ -18,7 +18,7 @@ Current best: **C10c ≥ 5/sqrt(8)** · Y. H. [Certificate](best/certificate.jso
 
 ## Sources and credit
 
-I rebuilt the eight rows from the perfect Hamming-code witness printed in the pinned table. Earlier listed lower bounds are the trivial order-one example, Bandeira’s order-two example, Sebastian Griego’s order-six certificate, Chuhan Xie’s order-nine certificate, and Youhua Li’s order-seventeen certificate. The pinned page identifies their full references.
+The eight rows are generated from the zero-syndrome binary Hamming code with the first bit fixed. Earlier listed lower bounds are the trivial order-one example, Bandeira’s order-two example, Sebastian Griego’s order-six certificate, Chuhan Xie’s order-nine certificate, and Youhua Li’s order-seventeen certificate. The pinned page identifies their full references.
 
 ## Submission
 

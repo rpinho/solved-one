@@ -5,5 +5,6 @@
   "extension": "json",
   "active": "certificate.json",
   "improvements": [],
-  "status": "paper and candidate sweep"
+  "status": "paper and candidate sweep",
+  "data_licence": "own"
 }

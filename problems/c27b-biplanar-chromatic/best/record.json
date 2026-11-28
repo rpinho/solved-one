@@ -1,1 +1,9 @@
-{"name":"Tao C27b – chromatic number of biplanar graphs","value":"C27b ≥ 9","holder":"Sulanke","extension":"json","active":"certificate.json","improvements":[]}
+{
+  "name": "Tao C27b – chromatic number of biplanar graphs",
+  "value": "C27b ≥ 9",
+  "holder": "Sulanke",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "data_licence": "own"
+}

@@ -13,7 +13,7 @@ The unit-distance graph on the plane joins points at distance one. Improve the l
 [Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/27a.md)
 
 <!-- current:start -->
-Current best: **C27a ≥ 5** · Aubrey de Grey, with Heule’s 529-vertex witness. [Certificate](best/certificate.json)
+Current best: **C27a ≥ 5** · Aubrey de Grey, with Heule’s 529-vertex witness. [Source](https://github.com/MarijnHeule/CNP-SAT/tree/bb414955a6ef5f49f7df2b245b1e778aa67c068a). The incumbent certificate is withheld.
 <!-- current:end -->
 
 ## Sources and credit

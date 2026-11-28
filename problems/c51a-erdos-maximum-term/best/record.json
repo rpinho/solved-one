@@ -1,1 +1,15 @@
-{"name":"Tao C51a – Erdős maximum-term constant","value":"C51a ≥ 0.5850788196744","holder":"André Röhrig","extension":"json","active":"certificate.json","improvements":[]}
+{
+  "name": "Tao C51a – Erdős maximum-term constant",
+  "value": "C51a ≥ 0.5850788196744",
+  "holder": "André Röhrig",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "certificate": "withheld",
+  "source": "https://github.com/AndreRoehrig/optimization-constants-certificates/blob/ed6387399cf6de02eaa4cf10c43787633496619a/notes/maximum_term.md",
+  "data_licence": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.5850788196744"
+  }
+}

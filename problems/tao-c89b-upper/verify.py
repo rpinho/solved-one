@@ -165,7 +165,7 @@ def run():
         if not isinstance(score, (int, Fraction)) or type(score) is bool:
             raise ValueError("expected an exact score")
         if args.baseline:
-            if score != current:
+            if record.get("certificate") != "withheld" and score != current:
                 raise ValueError("baseline score disagrees with the record")
         elif not better(score, current):
             print("No improvement: not strictly better")

@@ -21,3 +21,5 @@ Eckard Specht maintains the Packomania table. Lu Peng held the earlier table ent
 ## Submission
 
 Submit a JSON object with `centres`, a list of 135 points of dimension 3. Encode coordinates as integers in units of 10^-24. The cube uses the corner at the origin. The checker computes the limiting wall distance and half the minimum pair distance using exact integer arithmetic. It rounds the certified radius down to a multiple of 10^-24. The new certified radius must be strictly larger.
+
+The coordinates are published by Meadows under [CC0 1.0](https://github.com/TheBenMeadows/packing-records/blob/46ff715485e325fb92413a5eb4458fd54587a1fb/LICENSE).

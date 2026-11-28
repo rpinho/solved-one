@@ -12,5 +12,12 @@
     2,
     false,
     "Invalid certificate"
+  ],
+  [
+    "synthetic invalid better",
+    "synthetic-invalid-better.json",
+    2,
+    false,
+    "does not clear the claim"
   ]
 ]

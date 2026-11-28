@@ -5,5 +5,7 @@
   "extension": "json",
   "active": "certificate.json",
   "improvements": [],
-  "status": "Sun sweep"
+  "status": "Sun sweep",
+  "source": "https://oeis.org/A262941",
+  "data_licence": "CC-BY-SA-4.0 (OEIS)"
 }

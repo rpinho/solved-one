@@ -4,5 +4,6 @@
   "holder": "Manvir Jaswal",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "data_licence": "CC-BY-4.0 (Jaswal)"
 }

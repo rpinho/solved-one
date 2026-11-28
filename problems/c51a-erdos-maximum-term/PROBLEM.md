@@ -13,12 +13,12 @@ For a transcendental entire function, compare the largest term of its power seri
 [Tao table and full references](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/51a.md)
 
 <!-- current:start -->
-Current best: **C51a ≥ 0.5850788196744** · André Röhrig. [Certificate](best/certificate.json)
+Current best: **C51a ≥ 0.5850788196744** · André Röhrig. [Source](https://github.com/AndreRoehrig/optimization-constants-certificates/blob/ed6387399cf6de02eaa4cf10c43787633496619a/notes/maximum_term.md). The incumbent certificate is withheld.
 <!-- current:end -->
 
 ## Sources and credit
 
-I rebuilt Röhrig’s published parameters. The exact scale and angle enter He–Tang’s family. The check uses the cosine recurrence in the pinned table and independently encloses the Taylor coefficients, computes the tail allowance and tests the squared-modulus polynomial in Bernstein form. Prior lower bounds are credited to Erdős, Kövári, Clunie–Hayman, He–Tang and Nat Sothanaphan. [Röhrig’s note, v1.0.2](https://github.com/AndreRoehrig/optimization-constants-certificates/blob/ed6387399cf6de02eaa4cf10c43787633496619a/notes/maximum_term.md) · [He–Tang, arXiv](https://arxiv.org/abs/2602.12217v1) · [Erdős #513](https://www.erdosproblems.com/513)
+The source gives Röhrig’s parameters. The exact scale and angle enter He–Tang’s family. The check uses the cosine recurrence in the pinned table and independently encloses the Taylor coefficients, computes the tail allowance and tests the squared-modulus polynomial in Bernstein form. Prior lower bounds are credited to Erdős, Kövári, Clunie–Hayman, He–Tang and Nat Sothanaphan. [Röhrig’s note, v1.0.2](https://github.com/AndreRoehrig/optimization-constants-certificates/blob/ed6387399cf6de02eaa4cf10c43787633496619a/notes/maximum_term.md) · [He–Tang, arXiv](https://arxiv.org/abs/2602.12217v1) · [Erdős #513](https://www.erdosproblems.com/513)
 
 ## Submission
 

@@ -17,3 +17,5 @@ Current best: **No counterexample below 200,000,001** · @rpinho (Sun sweep). [C
 Zhi-Wei Sun stated the conjecture and supplied the original sequence data. The prior exact Sun sweep covered the integers from 1 through 200,000,000 using shifted bitsets. I replay the representation at the current endpoint as a fixture.
 
 Submit one UTF-8 JSON file. Use one integer key `n` between 1 and 300,000,000. For each cube and power of eight the checker factors the remainder by exact trial division. A remainder is a norm $x^2+2y^2$ exactly when all primes congruent to 5 or 7 modulo 8 have even valuation, by unique factorization in the norm-Euclidean ring $\mathbb Z[\sqrt{-2}]$. Zero is also a norm. The checker accepts only if the search is exhaustive and no representation exists. The upper input limit bounds the verification work.
+
+Sequence data from The On-Line Encyclopedia of Integer Sequences, [CC BY-SA 4.0](https://oeis.org/wiki/The_OEIS_End-User_License_Agreement).

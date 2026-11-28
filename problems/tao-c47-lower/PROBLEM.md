@@ -11,7 +11,7 @@
 Improve the lower bound on the optimal weak (1,1) constant of the centred Hardy–Littlewood maximal function over axis-parallel squares in the plane.
 
 <!-- current:start -->
-Current best: **C47 ≥ 1.70673079830003748825 (rounded down)** · Charles Weill (candidate). [Certificate](best/certificate.json)
+Current best: **C47 ≥ 1.70673079830003748825 (rounded down)** · Charles Weill (candidate). [Source](https://github.com/cweill/c47-lower-bound/tree/0c1d3482cce7e397c0fb98ff74a14f7526c6f986). The incumbent certificate is withheld.
 <!-- current:end -->
 
 Weill's candidate improves André Röhrig, @rpinho, Doldrums/SCiEL, Tejasvi Singh Tomar and Yongxi Lin. The table credits Aldaz's dimensional lower bound and Melas's one-dimensional result. The witness construction continues Lin's periodic measures, Tomar's truncation and smoothing, and the atom moves used in the preceding candidates. [Open comparison](https://github.com/teorth/optimizationproblems/pull/405)

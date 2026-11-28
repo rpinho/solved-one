@@ -4,5 +4,7 @@
   "holder": "Benjamin Meadows",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "source": "https://github.com/TheBenMeadows/packing-records/blob/46ff715485e325fb92413a5eb4458fd54587a1fb/cohn-harmonic/48-17.txt",
+  "data_licence": "CC0-1.0 (Meadows)"
 }

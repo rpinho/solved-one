@@ -1,1 +1,9 @@
-{"name":"Tao C53a – rank-three Davenport constant","value":"C53a ≥ 3","holder":"Classical, as recorded by Geroldinger and Halter-Koch","extension":"json","active":"certificate.json","improvements":[]}
+{
+  "name": "Tao C53a – rank-three Davenport constant",
+  "value": "C53a ≥ 3",
+  "holder": "Classical, as recorded by Geroldinger and Halter-Koch",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "data_licence": "own"
+}

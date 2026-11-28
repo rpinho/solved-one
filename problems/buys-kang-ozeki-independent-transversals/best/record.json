@@ -4,5 +4,6 @@
   "holder": "Buys, Kang and Ozeki (conjecture), Cames van Batenburg et al. (proof for at most three parts)",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "data_licence": "own"
 }

@@ -1,1 +1,23 @@
-[["non unit edge","non-unit-edge.json",2,false,"does not have unit distance"],["no refutation","no-refutation.json",2,false,"has no empty clause"]]
+[
+  [
+    "non unit edge",
+    "non-unit-edge.json",
+    2,
+    false,
+    "does not have unit distance"
+  ],
+  [
+    "no refutation",
+    "no-refutation.json",
+    2,
+    false,
+    "has no empty clause"
+  ],
+  [
+    "synthetic invalid better",
+    "synthetic-invalid-better.json",
+    2,
+    false,
+    "not reverse unit propagating"
+  ]
+]

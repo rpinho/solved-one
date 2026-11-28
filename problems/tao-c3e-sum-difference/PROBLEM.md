@@ -11,12 +11,12 @@
 For a finite set of integers A with at least two elements, let A+A be the set of sums of two elements and A−A the set of differences. The constant C3e is the supremum of log(|A−A|)/log(|A+A|) over such sets. Give a finite construction that improves the certified lower bound.
 
 <!-- current:start -->
-Current best: **C3e ≥ 1.27255802020997** · mizopl and Gemini. [Certificate](best/certificate.json)
+Current best: **C3e ≥ 1.27255802020997** · mizopl and Gemini. [Source](https://github.com/mizopl/ghr-c3a-odd-base-finite-bound/tree/763fd85126b69b72a8f94fdfceae7b6a36e5b1da/c3e_finite_certificate). The incumbent certificate is withheld.
 <!-- current:end -->
 
 ## Sources and credit
 
-The certificate transcribes the B=160, N=10¹⁵ construction by mizopl and Gemini, which adapts Carson Olafson's budgeted digit simplex. The authors' tighter finite interval replay certifies a lower endpoint of 1.27255802020997507196. This folder reproduces its first 14 decimal places by rounding down. The open PR #388 discusses a larger numerical estimate of the limiting ratio. [Pinned Tao table](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/3e.md) · [Pinned certificate parameters and proof](https://github.com/mizopl/ghr-c3a-odd-base-finite-bound/tree/763fd85126b69b72a8f94fdfceae7b6a36e5b1da/c3e_finite_certificate) · [Open correction](https://github.com/teorth/optimizationproblems/pull/388)
+The published certificate gives the B=160, N=10¹⁵ construction by mizopl and Gemini, which adapts Carson Olafson's budgeted digit simplex. The authors' tighter finite interval replay certifies a lower endpoint of 1.27255802020997507196. The listed threshold rounds that endpoint down to 14 decimal places. The open PR #388 discusses a larger numerical estimate of the limiting ratio. [Pinned Tao table](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/3e.md) · [Pinned certificate parameters and proof](https://github.com/mizopl/ghr-c3a-odd-base-finite-bound/tree/763fd85126b69b72a8f94fdfceae7b6a36e5b1da/c3e_finite_certificate) · [Open correction](https://github.com/teorth/optimizationproblems/pull/388)
 
 ## Submission
 

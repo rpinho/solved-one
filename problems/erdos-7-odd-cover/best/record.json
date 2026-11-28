@@ -4,5 +4,6 @@
   "holder": "Open (Erdős and Selfridge)",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "data_licence": "own"
 }

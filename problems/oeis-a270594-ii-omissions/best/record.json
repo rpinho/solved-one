@@ -4,5 +4,7 @@
   "holder": "@rpinho",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "source": "https://oeis.org/A270594",
+  "data_licence": "CC-BY-SA-4.0 (OEIS)"
 }

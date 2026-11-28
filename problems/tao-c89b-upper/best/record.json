@@ -3,7 +3,14 @@
   "value": "62996970773869175491/38208246329257435856896",
   "holder": "@cybergenesis621",
   "extension": "json",
-  "active": "certificate.json",
+  "active": null,
   "improvements": [],
-  "status": "candidate"
+  "status": "candidate",
+  "certificate": "withheld",
+  "source": "https://github.com/cybergenesis621/math/tree/a79071215ee6698489da598fcafd4ebf7d978997/proofs/world-records/erdos-c89b-k5-ramsey",
+  "data_licence": "withheld",
+  "objective": {
+    "sense": "min",
+    "threshold": "62996970773869175491/38208246329257435856896"
+  }
 }

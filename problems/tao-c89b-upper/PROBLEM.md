@@ -11,7 +11,7 @@
 Minimise the limiting fraction of five-vertex cliques that are monochromatic in a red/blue colouring of a complete graph.
 
 <!-- current:start -->
-Current best: **C89b ≤ 62996970773869175491/38208246329257435856896** · @cybergenesis621 (candidate). [Certificate](best/certificate.json)
+Current best: **C89b ≤ 62996970773869175491/38208246329257435856896** · @cybergenesis621 (candidate). [Source](https://github.com/cybergenesis621/math/tree/a79071215ee6698489da598fcafd4ebf7d978997/proofs/world-records/erdos-c89b-k5-ramsey). The incumbent certificate is withheld.
 <!-- current:end -->
 
 @cybergenesis621 lifted @rpinho's round-four Cayley graphon, after Jeetu SK, Parczyk–Pokutta–Spiegel–Szabó and Thomason. The problem starts with Erdős's random-colouring conjecture. [Public comparison](https://github.com/teorth/optimizationproblems/pull/425)

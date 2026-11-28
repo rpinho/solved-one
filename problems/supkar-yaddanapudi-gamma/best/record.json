@@ -4,5 +4,6 @@
   "holder": "@rpinho",
   "extension": "json",
   "active": "certificate.json",
-  "improvements": []
+  "improvements": [],
+  "data_licence": "own"
 }

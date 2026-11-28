@@ -5,5 +5,7 @@
   "extension": "json",
   "active": "certificate.json",
   "improvements": [],
-  "status": "candidate"
+  "status": "candidate",
+  "source": "https://github.com/rpinho/math-certificates/tree/3539b91d83113480f49a4c4705ae0ce43395677d/codetables/q5_n128_k14_d79",
+  "data_licence": "own"
 }

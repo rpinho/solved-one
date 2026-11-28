@@ -19,3 +19,5 @@ Zhi-Wei Sun conjectured the form was universal. @rpinho's AI agents found its le
 Submit `holes`, the increasing list of all omitted positive integers up to its last entry, at most 5,000,000. Integer bitsets certify coverage and absence simultaneously. A longer correct prefix of omissions improves the record.
 
 [OEIS A270594(ii), checked 27 November 2026](https://oeis.org/A270594) · [Pinned packet](https://github.com/rpinho/math-certificates/tree/3539b91d83113480f49a4c4705ae0ce43395677d/oeis/A270594-ii)
+
+Sequence data from The On-Line Encyclopedia of Integer Sequences, [CC BY-SA 4.0](https://oeis.org/wiki/The_OEIS_End-User_License_Agreement).
