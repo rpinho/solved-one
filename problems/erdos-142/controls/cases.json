@@ -40,5 +40,12 @@
     0,
     true,
     "96"
+  ],
+  [
+    "permuted incumbent",
+    "permuted-incumbent.json",
+    1,
+    false,
+    "already has lower bound 68"
   ]
 ]

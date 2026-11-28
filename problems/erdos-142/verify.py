@@ -1,6 +1,7 @@
 """Check a finite AP-free set by enumerating its endpoint pairs."""
 import argparse
 import json
+from math import gcd
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -34,7 +35,21 @@ def witness(path):
             step, remainder = divmod(end - start, k - 1)
             if not remainder and all(p in chosen for p in range(start + step, end, step)):
                 raise ValueError(f"forbidden progression from {start} to {end} by {step}")
-    return k, n, len(chosen)
+    return k, n, ordered
+
+
+def interval_bound(points, width):
+    # Translation and division by the common difference preserve AP-freeness.
+    # A window of diameter < width can be placed inside [1, width].
+    if len(points) == 1:
+        return 1
+    stride = gcd(*(b - a for a, b in zip(points, points[1:])))
+    left = best = 0
+    for right, end in enumerate(points):
+        while end - points[left] >= width * stride:
+            left += 1
+        best = max(best, right - left + 1)
+    return best
 
 
 def main():
@@ -43,18 +58,18 @@ def main():
     parser.add_argument("--baseline", action="store_true")
     args = parser.parse_args()
     try:
-        k, n, size = witness(args.file)
+        k, n, points = witness(args.file)
+        size = len(points)
         best = TABLE[k][1]
         for previous_n, count in PUBLISHED_LOWER.get(k, ()):
-            if previous_n <= n:
-                best = max(best, count)
+            best = max(best, count - max(0, previous_n - n))
         if not args.baseline:
             for incumbent in (ROOT / "best").glob("*.json"):
                 if incumbent.name == "record.json":
                     continue
-                old_k, old_n, old_size = witness(incumbent)
-                if old_k == k and old_n <= n:
-                    best = max(best, old_size)
+                old_k, _, old_points = witness(incumbent)
+                if old_k == k:
+                    best = max(best, interval_bound(old_points, n))
             if size <= best:
                 print(f"No improvement: r_{k}({n}) already has lower bound {best}")
                 return 1
