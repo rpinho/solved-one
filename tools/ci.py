@@ -118,7 +118,7 @@ def check_file(problem, file, *, baseline=False, native=False, record=None, trus
                 raise
             raise Refused(f"verifier stopped before finishing ({timeout}s limit)") from exc
     result = process.returncode, out.strip(), err.strip()
-    if (withheld or "objective" in record) and not baseline and process.returncode == 0:
+    if withheld and not baseline and process.returncode == 0:
         value = accepted(result)["value"]
         if compare_bound(record, value) <= 0:
             return 1, "No improvement: not strictly better", ""

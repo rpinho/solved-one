@@ -57,3 +57,15 @@ def test_outward_rounding():
     upper = {"value": "E ≤ 1/2", "objective": {"sense": "min", "threshold": "0.5"}}
     with pytest.raises(ValueError, match="rounding down"):
         compare_bound(upper, "E ≤ 0.49 (rounded down)")
+
+
+def test_active_sunflower_comparison_preserves_sub_display_improvement():
+    # Both roots fit the same 15-place bin after the 52nd root is taken.
+    import runpy
+    verifier = runpy.run_path(str(Path(__file__).resolve().parents[1] /
+                                  "problems/c49-sunflower/verify.py"))
+    count = 10**8
+    old = verifier["root"]([count - 1, count, count, count + 1])
+    new = verifier["root"]([count] * 4)
+    assert verifier["compare"](new, old) == 1
+    assert verifier["lower_decimal"](old) == verifier["lower_decimal"](new)
