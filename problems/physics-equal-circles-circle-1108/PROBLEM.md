@@ -1,0 +1,27 @@
+# Equal circles · 1108 in a circular disk of radius 1
+
+<!-- how-to-submit:start -->
+## How to submit
+
+1. Save your file as `submissions/physics-equal-circles-circle-1108/<github-handle>-<n>.json`.
+2. From the repository root, run `tools/run_ci_local.sh candidate physics-equal-circles-circle-1108 path/to/entry.json` with your file.
+3. Open a PR with that one file.
+<!-- how-to-submit:end -->
+
+Pack 1108 equal circles in a circular disk of radius 1, with disjoint interiors. Maximize their common radius. Contact is allowed.
+
+<!-- current:start -->
+Current best: **r ≥ 0.028006473858282006** · Vidit Patankar. [Certificate](best/certificate.json)
+<!-- current:end -->
+
+## Sources and credit
+
+[Dated source pin](best/source-2026-11-28.json).
+
+Eckard Specht's Packomania table lists radius 0.028006473858 (12 decimal places), with credit to reference [26]. The certified value below the heading is rounded down to 18 places from the coordinates. [Table](https://www.packomania.com/cci/)
+
+Coordinates by Vidit Patankar under the [MIT License](best/UPSTREAM-LICENSE.txt). The certificate converts the published decimal centres to the integer grid. [Patankar v1.0 archive](https://github.com/vidigoat/optimization-records/releases/download/v1.0/packings.zip), member `cci1108.pck`, [release source](https://github.com/vidigoat/optimization-records/tree/5762de06737c1d01aadf7f679ad7e6335d5981a8). Raw coordinate SHA-256 `eb92efc2e2f9c3349e52ac4b9614666a9748dbd125c8ac65e0f6370393842c10`. Archive SHA-256 `ddfadbfe3353b70ce26e3f983d10a1550b15b583a4a47a45db3fcd03c15fbdfd`.
+
+## Submission
+
+Submit `centres`, a JSON array of 1108 points with 2 integer coordinates each, with one unit equal to 10⁻³⁶. The origin is the centre of the container. The checker uses the squared distances between all pairs and the wall clearances to compute a certified radius rounded down to 18 decimal places. The new certified radius must be strictly larger.

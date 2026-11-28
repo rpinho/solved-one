@@ -1,0 +1,19 @@
+{
+  "name": "Equal circles · 103 in a disk of radius 1",
+  "value": "r ≥ 0.088769396870500999",
+  "holder": "James Buddenhagen",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "equal-circles-circle",
+  "params": {
+    "N": 103
+  },
+  "source": "https://www.packomania.com/cci/#cci103",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.088769396870500999"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "source_url": "https://www.packomania.com/cci/#cci1108",
+  "table_sha256": "47ee381dde84fefa556611263ec613388b761e2e2f116b15f60dd0ba575b431d",
+  "table_updated": "24-Nov-2026",
+  "published_value": "0.028006473858",
+  "references": "[26]",
+  "fetched_utc": "2026-11-28",
+  "holder": "Vidit Patankar",
+  "coordinate_url": "https://github.com/vidigoat/optimization-records/releases/download/v1.0/packings.zip",
+  "coordinate_sha256": "eb92efc2e2f9c3349e52ac4b9614666a9748dbd125c8ac65e0f6370393842c10",
+  "coordinate_format": "patankar",
+  "batch": "reserve",
+  "coordinate_archive_member": "cci1108.pck"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Equal circles · 116 in a disk of radius 1",
+  "value": "r ≥ 0.084056891550500999",
+  "holder": "Wenqi Huang, Tao Ye",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "equal-circles-circle",
+  "params": {
+    "N": 116
+  },
+  "source": "https://www.packomania.com/cci/#cci116",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.084056891550500999"
+  }
+}

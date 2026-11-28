@@ -1,0 +1,19 @@
+{
+  "name": "Equal circles · 88 in a disk of radius 1",
+  "value": "r ≥ 0.095855792771500999",
+  "holder": "A. Grosso, A.R.M.J.U. Jamali, M. Locatelli, F. Schoen",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "equal-circles-circle",
+  "params": {
+    "N": 88
+  },
+  "source": "https://www.packomania.com/cci/#cci88",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.095855792771500999"
+  }
+}

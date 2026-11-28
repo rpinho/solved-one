@@ -16,7 +16,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | deepTools – BigWig rebinning | 3.137× speedup over the pin | @rpinho | [Problem](problems/deeptools-bigwig/PROBLEM.md) |
 | Electrostatics · Thomson problem with 436 charges | E ≤ 90020.6812680730118265144605028870 | Benjamin Meadows | [Problem](problems/physics-thomson-436/PROBLEM.md) |
 | Equal balls in a four-dimensional ball | 4 instances | [Packomania](https://www.packomania.com/hsp4/) | [Family](families/hard-balls-4d.md) |
-| Equal circles in a disk | 3 instances | [Packomania](https://www.packomania.com/cci/) | [Family](families/equal-circles-circle.md) |
+| Equal circles in a disk | 41 instances | [Packomania](https://www.packomania.com/cci/) | [Family](families/equal-circles-circle.md) |
 | Equal circles in a square | 3 instances | [Packomania](https://www.packomania.com/csq/) | [Family](families/equal-circles-square.md) |
 | Equal spheres in a cube | 4 instances | [Packomania](https://www.packomania.com/scu/) | [Family](families/hard-spheres-cube.md) |
 | Erdős #7, distinct odd covering systems | No odd distinct covering system known | Open (Erdős and Selfridge) | [Problem](problems/erdos-7-odd-cover/PROBLEM.md) |

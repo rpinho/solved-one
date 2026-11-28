@@ -1,0 +1,19 @@
+{
+  "name": "Equal circles · 90 in a disk of radius 1",
+  "value": "r ≥ 0.094822059586500999",
+  "holder": "B.D. Lubachevsky, R.L. Graham",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "equal-circles-circle",
+  "params": {
+    "N": 90
+  },
+  "source": "https://www.packomania.com/cci/#cci90",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.094822059586500999"
+  }
+}

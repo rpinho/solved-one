@@ -1,0 +1,19 @@
+{
+  "name": "Equal circles · 117 in a disk of radius 1",
+  "value": "r ≥ 0.083727722048500999",
+  "holder": "Eckard Specht",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "equal-circles-circle",
+  "params": {
+    "N": 117
+  },
+  "source": "https://www.packomania.com/cci/#cci117",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.083727722048500999"
+  }
+}

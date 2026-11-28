@@ -1,0 +1,19 @@
+{
+  "name": "Equal circles · 101 in a disk of radius 1",
+  "value": "r ≥ 0.089710770520501000",
+  "holder": "Wenqi Huang, Tao Ye",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "equal-circles-circle",
+  "params": {
+    "N": 101
+  },
+  "source": "https://www.packomania.com/cci/#cci101",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.089710770520501000"
+  }
+}

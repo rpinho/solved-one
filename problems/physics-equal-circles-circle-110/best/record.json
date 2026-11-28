@@ -1,0 +1,19 @@
+{
+  "name": "Equal circles · 110 in a disk of radius 1",
+  "value": "r ≥ 0.086081769647500999",
+  "holder": "David W. Cantrell",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "equal-circles-circle",
+  "params": {
+    "N": 110
+  },
+  "source": "https://www.packomania.com/cci/#cci110",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.086081769647500999"
+  }
+}

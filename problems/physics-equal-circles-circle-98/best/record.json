@@ -1,0 +1,19 @@
+{
+  "name": "Equal circles · 98 in a disk of radius 1",
+  "value": "r ≥ 0.091079798228627726",
+  "holder": "Eckard Specht",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "equal-circles-circle",
+  "params": {
+    "N": 98
+  },
+  "source": "https://www.packomania.com/cci/#cci98",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.091079798228627726"
+  }
+}

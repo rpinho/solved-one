@@ -1,0 +1,19 @@
+{
+  "name": "Equal circles · 109 in a disk of radius 1",
+  "value": "r ≥ 0.086489335894535533",
+  "holder": "J. Donovan",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "equal-circles-circle",
+  "params": {
+    "N": 109
+  },
+  "source": "https://www.packomania.com/cci/#cci109",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.086489335894535533"
+  }
+}

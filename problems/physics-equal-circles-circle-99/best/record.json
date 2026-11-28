@@ -1,0 +1,19 @@
+{
+  "name": "Equal circles · 99 in a disk of radius 1",
+  "value": "r ≥ 0.090636019812500999",
+  "holder": "A. Grosso, A.R.M.J.U. Jamali, M. Locatelli, F. Schoen",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "equal-circles-circle",
+  "params": {
+    "N": 99
+  },
+  "source": "https://www.packomania.com/cci/#cci99",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "0.090636019812500999"
+  }
+}

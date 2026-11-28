@@ -1,0 +1,14 @@
+{
+  "name": "Equal circles · 1088 in a circular disk of radius 1",
+  "value": "r ≥ 0.028284972725588978",
+  "holder": "Vidit Patankar",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "equal-circles-circle",
+  "params": {
+    "N": 1088
+  },
+  "source": "https://www.packomania.com/cci/#cci1088",
+  "data_licence": "MIT (Patankar)"
+}
