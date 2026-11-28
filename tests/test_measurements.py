@@ -5,78 +5,99 @@ import sys
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
-import patch_check
-from patch_check import CheckError, parse_measurements
+from paired_timing import PAIRS, OutputMismatch, collect, speedup_value, timing_decision
+from patch_check import CheckError, parse_sample, parse_tests
 
 
-def sample():
-    return {"ns": [100] * 5, "hashes": [{"result": "a" * 64}] * 6,
-            "tests": {"upstream": {"exit": 0, "count": 1, "skipped": 0}}}
+def test_test_measurements_preserve_real_test_failures():
+    failures = {"upstream": {"exit": 1, "count": 1, "skipped": 0}}
+    assert parse_tests(json.dumps({"tests": failures})) == failures
 
 
-def test_measurements_preserve_real_test_failures():
-    data = sample()
-    data["tests"]["upstream"]["exit"] = 1
-    assert parse_measurements(json.dumps(data)) == data
-
-
-@pytest.mark.parametrize(("field", "bad", "reason"), [
-    ("ns", [1, 2, 3, 4, True], "timing samples"),
-    ("hashes", [{"result": "short"}] * 6, "output digests"),
-    ("tests", {}, "test measurements"),
-    ("tests", {"upstream": {"count": True, "exit": 0, "skipped": 0}}, "test measurements"),
-    ("tests", {"upstream": {"count": 1, "exit": 0}}, "test measurements"),
-    ("tests", {"upstream": {"count": 1, "exit": 0, "skipped": -1}}, "test measurements"),
+@pytest.mark.parametrize("counts", [
+    {}, {"count": True, "exit": 0, "skipped": 0}, {"count": 1, "exit": 0},
+    {"count": 1, "exit": 0, "skipped": -1}, {"count": 1, "exit": 0, "skipped": 2},
 ])
-def test_invalid_measurement(field, bad, reason):
-    data = sample()
-    data[field] = bad
+def test_invalid_test_measurement(counts):
+    with pytest.raises(CheckError, match="invalid test measurements"):
+        parse_tests(json.dumps({"tests": {"upstream": counts}}))
+
+
+@pytest.mark.parametrize(("ns", "hashes", "reason"), [
+    (True, {"result": "a" * 64}, "invalid timing sample"),
+    (1, {"result": "short"}, "invalid output digests"),
+    (501, {"result": "a" * 64}, "timed sample exceeds the host elapsed time"),
+])
+def test_invalid_sample(ns, hashes, reason):
     with pytest.raises(CheckError, match=reason):
-        parse_measurements(json.dumps(data))
+        parse_sample(json.dumps({"ns": ns, "hashes": hashes}), 500)
 
 
-@pytest.mark.parametrize(("submission_ns", "expected"), [
-    (99_999_999, 0),
-    (100_000_000, 1),
-    (100_000_001, 1),
+def test_host_interval_boundary():
+    hashes = {"result": "a" * 64}
+    assert parse_sample(json.dumps({"ns": 500, "hashes": hashes}), 500) == (500, hashes)
+
+
+@pytest.mark.parametrize(("submission_ns", "accepted", "wins"), [
+    (99_999_999, True, 10), (100_000_000, False, 0), (100_000_001, False, 0),
 ])
-def test_one_nanosecond_at_strict_five_percent_margin(submission_ns, expected, tmp_path, monkeypatch, capsys):
-    # Exercise the release decision with two deterministic timer readings.
-    problem = patch_check.ROOT / "problems" / "deeptools-bigwig"
-    record = json.loads((problem / "best/record.json").read_text())
-    patch = problem / "best" / record["active"]
-    monkeypatch.setattr(patch_check, "WORK", tmp_path)
-    monkeypatch.setattr(patch_check, "upstream", lambda *_: tmp_path)
-    monkeypatch.setattr(patch_check, "patched_files", lambda *_: {})
-    monkeypatch.setattr(patch_check, "build_pin", lambda *_: None)
-    times = iter([105_000_000, submission_ns])
-
-    def measurements(*_):
-        result = sample()
-        result["tests"]["regression"] = result["tests"]["upstream"].copy()
-        result["ns"] = [next(times)] * 5
-        return result
-
-    monkeypatch.setattr(patch_check, "benchmark", measurements)
-    assert patch_check.verify(problem, patch, old_best=True, native=True) == expected
-    output = capsys.readouterr().out
-    if expected == 1:
-        prefix, _, output = output.partition(" · ")
-        assert prefix == "No improvement: not strictly better"
-    assert json.loads(output)["value"] == "1.050× speedup over the pin"
+def test_strict_margin_and_ten_of_eleven(submission_ns, accepted, wins):
+    samples = {"pinned": [125_000_000] * PAIRS, "submission": [submission_ns] * 10 + [100_000_000]}
+    assert timing_decision(samples, "pinned") == (accepted, wins)
+    assert speedup_value(samples) == "1.250× speedup over the pin"
 
 
-@pytest.mark.parametrize("elapsed_ns", [499, 500, 501])
-def test_sum_of_samples_fits_in_host_interval(elapsed_ns, tmp_path, monkeypatch):
-    from subprocess import CompletedProcess
-    problem = patch_check.ROOT / "problems/deeptools-bigwig"
-    reading = sample()
-    proc = CompletedProcess([], 0, json.dumps(reading).encode(), b"")
-    host_clock = iter([1_000, 1_000 + elapsed_ns])
-    monkeypatch.setattr(patch_check, "monotonic_ns", lambda: next(host_clock))
-    monkeypatch.setattr(patch_check, "run", lambda *args: proc)
-    if elapsed_ns < sum(reading["ns"]):
-        with pytest.raises(CheckError, match="timed samples exceed the host elapsed time"):
-            patch_check.benchmark(problem, tmp_path, tmp_path, None, 60)
-    else:
-        assert patch_check.benchmark(problem, tmp_path, tmp_path, None, 60) == reading
+def test_incomplete_paired_decision_cannot_pass():
+    with pytest.raises(ValueError, match="11 paired timings"):
+        timing_decision({"pinned": [200] * 10, "submission": [100] * 10}, "pinned")
+
+
+def test_seed_and_outputs_are_matched_within_each_pair():
+    calls = []
+
+    def sample(label, seed):
+        calls.append((label, seed))
+        return len(calls), {"seed": seed.hex()}
+
+    samples, orders, hashes = collect(["pinned", "submission"], sample)
+    assert len(orders) == len(hashes) == PAIRS + 1
+    assert len({seed for _, seed in calls}) == PAIRS + 1
+    for index, ((left, seed), (right, copy)) in enumerate(zip(calls[::2], calls[1::2], strict=True)):
+        assert seed == copy
+        assert orders[index] == [left, right]
+        assert {left, right} == samples.keys()
+        assert hashes[index] == {"seed": seed.hex()}
+    assert all(len(values) == PAIRS for values in samples.values())
+    assert min(t for values in samples.values() for t in values) == 3
+
+
+def test_warmup_output_must_match_even_when_timings_are_discarded():
+    with pytest.raises(OutputMismatch, match=r"block 0, submission \(result\)"):
+        collect(["pinned", "submission"], lambda label, _: (1, {"result": label}))
+
+
+def test_native_supervisor_starts_fresh_workers(tmp_path, monkeypatch):
+    from hashlib import sha256
+
+    import patch_check
+
+    problem = tmp_path / "example"
+    problem.mkdir()
+    (problem / "benchmark.py").write_text('''
+def prepare(installed, work, seed):
+    def sample():
+        def call():
+            with (work / "sample-marker").open("xb") as marker:
+                marker.write(b"one call")
+            return {"result": seed.to_bytes(16, "big")}
+        return call
+    return sample
+''')
+    monkeypatch.setattr(patch_check, "RUNNER", patch_check.ROOT / "tools/benchmark_suite.py")
+    installations = {"pinned": (problem, None), "submission": (problem, None)}
+    samples, orders, hashes = patch_check.measure(problem, installations, tmp_path, None, lambda: 15)
+    assert all(len(times) == PAIRS for times in samples.values())
+    assert len({h["result"] for h in hashes}) == len(orders) == PAIRS + 1
+    seed = bytes.fromhex("ba" * 16)
+    _, result = patch_check.benchmark(problem, (problem, None), tmp_path / "extra", None, 15, seed=seed)
+    assert result == {"result": sha256(seed).hexdigest()}

@@ -3,8 +3,8 @@ import numpy as np
 from nibabel.streamlines import TckFile, Tractogram
 
 
-def prepare(installed, work):
-    rng = np.random.default_rng(1640)
+def prepare(installed, work, seed):
+    rng = np.random.default_rng(seed)
     lengths = rng.integers(4, 43, size=35000)
     offsets = np.cumsum(lengths)[:-1]
     points = rng.normal(loc=0, scale=25, size=(int(lengths.sum()), 3)).astype("f4")

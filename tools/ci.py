@@ -85,7 +85,8 @@ def limit_math_memory():
     resource.setrlimit(resource.RLIMIT_AS, (cap, cap))
 
 
-def check_file(problem, file, *, baseline=False, native=False, record=None, trusted_control=False):
+def check_file(problem, file, *, baseline=False, native=False, record=None, trusted_control=False,
+               timing_control=False):
     if file.suffix == ".json":
         try:
             with file.open("rb") as source:
@@ -109,7 +110,9 @@ def check_file(problem, file, *, baseline=False, native=False, record=None, trus
     if native:
         env["OPEN_PROBLEMS_NATIVE"] = "1"
     command = [sys.executable, "-I", "-B", str(problem / "verify.py")]
-    if baseline or withheld:
+    if timing_control:
+        command.append("--timing-control")
+    elif baseline or withheld:
         command.append("--baseline")
     command.append(str(file.resolve()))
     with subprocess.Popen(
@@ -341,6 +344,20 @@ def run_controls(native, *, math_only=False, slug=None):
                     print(f"FAIL {problem.name} / {name} · {exc}", flush=True)
                 if not passed:
                     failures.append(f"{problem.name}/{name}")
+            if problem.name in {"pybedtools-bam-count", "skbio-msa"}:
+                try:
+                    code, out, err = check_file(problem, active, native=native, timing_control=True,
+                                                record=record, trusted_control=True)
+                    passed = code == 1 and out.startswith("No improvement: not strictly better · ")
+                    print(f"{'PASS' if passed else 'FAIL'} {problem.name} / identical-code timing"
+                          f" · exit {code} · {out}", flush=True)
+                    if not passed and err:
+                        print(err, file=sys.stderr, flush=True)
+                except (Refused, OSError, ValueError) as exc:
+                    passed = False
+                    print(f"FAIL {problem.name} / identical-code timing · {exc}", flush=True)
+                if not passed:
+                    failures.append(f"{problem.name}/identical-code timing")
     with tempfile.TemporaryDirectory(prefix="fake-pr-", dir=WORK) as temp:
         try:
             control_diff(Path(temp))

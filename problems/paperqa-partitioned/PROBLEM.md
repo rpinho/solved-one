@@ -18,7 +18,7 @@ I submitted the current patch in [Future-House/paper-qa #1375](https://github.co
 
 The benchmark queries a warm synthetic document store seven times. The public API interleaves results drawn from the partitions. See [the workload](benchmark.py).
 
-CI warms up each version once and takes the median of five timings. Ordered interleaved text IDs and every score bit must match the pin. CI also runs pinned upstream tests. A submission must improve on the current best speedup by more than 5% in the same run.
+CI checks one warm-up and times 11 shuffled blocks. Each block uses the same seeded workload for every version and starts a fresh process for each sample. Ordered interleaved text IDs and every score bit must match the pin. CI also runs pinned upstream tests. The incumbent must take more than 1.25 times as long as the submission in at least 10 of 11 timed blocks. The displayed score is the median of the paired pin-to-submission ratios.
 
 ## What CI checks
 

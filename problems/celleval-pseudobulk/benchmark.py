@@ -8,8 +8,8 @@ import pandas as pd
 from scipy import sparse
 
 
-def prepare(installed, work):
-    rng = np.random.default_rng(250)
+def prepare(installed, work, seed):
+    rng = np.random.default_rng(seed)
     rows, genes = 12000, 2400
     labels = np.tile([f"pert-{i:02d}" for i in range(32)], rows // 32)
     rng.shuffle(labels)

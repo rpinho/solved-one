@@ -6,7 +6,9 @@ import numpy as np
 import perceval as pcvl
 
 
-def prepare(installed, work):
+def prepare(installed, work, seed):
+    phase = np.random.default_rng(seed).uniform(0.09, 0.29)
+
     def cell(index):
         return pcvl.catalog["mzi phase last"].build_circuit(
             theta_a=0.42, theta_b=0.42, phi_a=math.pi + 0.1 * index, phi_b=math.pi / 2,
@@ -15,7 +17,7 @@ def prepare(installed, work):
     experiment = pcvl.Experiment(pcvl.GenericInterferometer(24, cell))
     experiment.with_input(pcvl.FockState([1, 1] + [0] * 22))
     changed = pcvl.Experiment(
-        pcvl.Circuit(2).add(0, pcvl.BS()).add(0, pcvl.PS(0.19)).add(0, pcvl.BS())
+        pcvl.Circuit(2).add(0, pcvl.BS()).add(0, pcvl.PS(phase)).add(0, pcvl.BS())
     )
     changed.with_input(pcvl.FockState([1, 0]))
 

@@ -7,10 +7,10 @@ from inspect_robots.log import EvalLog, EvalResults, EvalSpec, EvalStats, SceneR
 import numpy as np
 
 
-def prepare(installed, work):
+def prepare(installed, work, seed):
     frames = work / "frames"
     frames.mkdir()
-    rng = np.random.default_rng(622)
+    rng = np.random.default_rng(seed)
     images = rng.integers(0, 256, size=(100, 8, 8, 3), dtype=np.uint8)
     transcripts = tuple([
         {"role": "user", "content": [

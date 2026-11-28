@@ -18,7 +18,7 @@ I submitted the current patch in [spglib/spglib #653](https://github.com/spglib/
 
 The benchmark pairs the public [spglib #290](https://github.com/spglib/spglib/issues/290) reproduction with successful compatible and automatic searches. Credit to Atsushi Togo for the original example. See [the workload](benchmark.py).
 
-CI warms up each version once and takes the median of five timings. The complete dataset fields and every array byte must match the pin, including the documented failure for the incompatible setting. CI also runs pinned upstream tests. A submission must improve on the current best speedup by more than 5% in the same run.
+CI checks one warm-up and times 11 shuffled blocks. Each block uses the same seeded workload for every version and starts a fresh process for each sample. The complete dataset fields and every array byte must match the pin, including the documented failure for the incompatible setting. CI also runs pinned upstream tests. The incumbent must take more than 1.25 times as long as the submission in at least 10 of 11 timed blocks. The displayed score is the median of the paired pin-to-submission ratios.
 
 ## What CI checks
 

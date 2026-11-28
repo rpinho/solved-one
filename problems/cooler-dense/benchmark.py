@@ -4,8 +4,8 @@ import numpy as np
 import pandas as pd
 
 
-def prepare(installed, work):
-    rng = np.random.default_rng(547)
+def prepare(installed, work, seed):
+    rng = np.random.default_rng(seed)
     size = 1_500_000
     path = work / "genome.cool"
     bins = pd.DataFrame({"chrom": "chr1", "start": np.arange(size) * 1000})

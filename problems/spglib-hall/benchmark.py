@@ -6,9 +6,10 @@ import numpy as np
 from spglib import get_symmetry_dataset, SpglibError
 
 
-def prepare(installed, work):
+def prepare(installed, work, seed):
     # Public eight-atom reproducer from spglib issue #290.
-    lattice = np.diag([6.00928334, 5.47298311, 5.04311406])
+    scale = np.random.default_rng(seed).uniform(0.99, 1.01)
+    lattice = scale * np.diag([6.00928334, 5.47298311, 5.04311406])
     positions = [
         [0.85658281, 0.07195311, 0.25], [0.14341719, 0.92804689, 0.75],
         [0.14341719, 0.57195311, 0.25], [0.85658281, 0.42804689, 0.75],
@@ -16,7 +17,7 @@ def prepare(installed, work):
         [0.73982095, 0.51230454, 0.25], [0.26017905, 0.48769546, 0.75],
     ]
     cell = (lattice, positions, [9] * 4 + [81] * 4)
-    cubic = (np.eye(3) * 4, [[0, 0, 0], [0.5, 0.5, 0.5]], [1, 1])
+    cubic = (np.eye(3) * (4 * scale), [[0, 0, 0], [0.5, 0.5, 0.5]], [1, 1])
 
     def sample():
         def call():

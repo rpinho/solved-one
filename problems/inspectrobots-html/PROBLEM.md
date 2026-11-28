@@ -18,7 +18,7 @@ I submitted the current patch in [robocurve/inspect-robots #622](https://github.
 
 The benchmark builds a synthetic evaluation with 140 transcripts and 14,000 camera frames across two similarly named scenes. The report uses the built-in fallback for systems without an encoder. See [the workload](benchmark.py).
 
-CI warms up each version once and takes the median of five timings. The entire UTF-8 report must match the pin byte for byte. CI also runs pinned upstream tests. A submission must improve on the current best speedup by more than 5% in the same run.
+CI checks one warm-up and times 11 shuffled blocks. Each block uses the same seeded workload for every version and starts a fresh process for each sample. The entire UTF-8 report must match the pin byte for byte. CI also runs pinned upstream tests. The incumbent must take more than 1.25 times as long as the submission in at least 10 of 11 timed blocks. The displayed score is the median of the paired pin-to-submission ratios.
 
 ## What CI checks
 

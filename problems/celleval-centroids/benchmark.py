@@ -8,8 +8,8 @@ import pandas as pd
 from scipy import sparse
 
 
-def prepare(installed, work):
-    rng = np.random.default_rng(1250)
+def prepare(installed, work, seed):
+    rng = np.random.default_rng(seed)
     rows, features = 24576, 3000
     groups = np.repeat([f"pert-{i:03d}" for i in range(192)], 128)
     rng.shuffle(groups)

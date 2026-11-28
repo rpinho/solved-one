@@ -3,8 +3,8 @@ import numpy as np
 from pyteomics import auxiliary
 
 
-def prepare(installed, work):
-    rng = np.random.default_rng(243)
+def prepare(installed, work, seed):
+    rng = np.random.default_rng(seed)
     matches = np.empty(10000, dtype=[("score", "f8"), ("decoy", "?"), ("id", "i8")])
     matches["id"] = np.arange(matches.size)
     matches["score"] = rng.normal(size=matches.size)

@@ -18,7 +18,7 @@ I submitted the current patch in [ArcInstitute/cell-eval #250](https://github.co
 
 The benchmark uses 24,576 synthetic cells, 3,000 features and 192 guide groups, with CSR counts and a CSC alternative representation. See [the workload](benchmark.py).
 
-CI warms up each version once and takes the median of five timings. Guide labels and the full ordered centroid arrays must match the pin. The arrays match in dtype, shape and bytes. CI also runs pinned upstream tests. A submission must improve on the current best speedup by more than 5% in the same run.
+CI checks one warm-up and times 11 shuffled blocks. Each block uses the same seeded workload for every version and starts a fresh process for each sample. Guide labels and the full ordered centroid arrays must match the pin. The arrays match in dtype, shape and bytes. CI also runs pinned upstream tests. The incumbent must take more than 1.25 times as long as the submission in at least 10 of 11 timed blocks. The displayed score is the median of the paired pin-to-submission ratios.
 
 ## What CI checks
 

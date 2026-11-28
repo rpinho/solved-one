@@ -1,16 +1,19 @@
 """Count mapped and unmapped alignments in synthetic BAM files."""
 import json
+from random import Random
 
 from pybedtools import BedTool
 import pysam
 
 
-def prepare(installed, work):
+def prepare(installed, work, seed):
     header = pysam.AlignmentHeader.from_references(["chr1"], [200000])
     path = work / "reads.bam"
     small_path = work / "flagset.bam"
     flags = (0, 16, 4, 256, 512, 1024, 2048)
-    for destination, size in ((path, 90000), (small_path, 17)):
+    rng = Random(seed)
+    for destination, size in ((path, rng.randrange(88_000, 92_001)),
+                              (small_path, rng.randrange(14, 25))):
         with pysam.AlignmentFile(destination, "wb", header=header, format_options=None) as stream:
             read = pysam.AlignedSegment(header)
             read.query_sequence = "ACGT" * 19

@@ -18,7 +18,7 @@ I submitted the current patch in [open2c/cooler #547](https://github.com/open2c/
 
 The benchmark creates a 1.5-million-bin Hi-C map with diagonal and off-diagonal contacts. It queries 64 windows and their transposed counterparts. See [the workload](benchmark.py).
 
-CI warms up each version once and takes the median of five timings. Every matrix must match the pin in dtype, shape, order and bytes. CI also runs pinned upstream tests. A submission must improve on the current best speedup by more than 5% in the same run.
+CI checks one warm-up and times 11 shuffled blocks. Each block uses the same seeded workload for every version and starts a fresh process for each sample. Every matrix must match the pin in dtype, shape, order and bytes. CI also runs pinned upstream tests. The incumbent must take more than 1.25 times as long as the submission in at least 10 of 11 timed blocks. The displayed score is the median of the paired pin-to-submission ratios.
 
 ## What CI checks
 

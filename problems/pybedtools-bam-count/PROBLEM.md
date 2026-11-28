@@ -18,7 +18,7 @@ I submitted the current patch in [daler/pybedtools #438](https://github.com/dale
 
 The benchmark counts 90,000 synthetic BAM alignments including unmapped, duplicate, secondary, QC-failed and supplementary records. It also counts a small BAM and a BED file. See [the workload](benchmark.py).
 
-CI warms up each version once and takes the median of five timings. All three integer counts must match the pin. CI also runs pinned upstream tests. A submission must improve on the current best speedup by more than 5% in the same run.
+CI checks one warm-up and times 11 shuffled blocks. Each block uses the same seeded workload for every version and starts a fresh process for each sample. All three integer counts must match the pin. CI also runs pinned upstream tests. The incumbent must take more than 1.25 times as long as the submission in at least 10 of 11 timed blocks. The displayed score is the median of the paired pin-to-submission ratios.
 
 ## What CI checks
 

@@ -4,8 +4,8 @@ import numpy as np
 import pandas as pd
 
 
-def prepare(installed, work):
-    rng = np.random.default_rng(1547)
+def prepare(installed, work, seed):
+    rng = np.random.default_rng(seed)
     per_chrom = 600_000
     chroms = ["chr1", "chr2", "chr3"]
     size = per_chrom * len(chroms)

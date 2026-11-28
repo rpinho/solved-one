@@ -20,8 +20,8 @@ class FixtureEmbedding:
         return [self.queries[text] for text in texts]
 
 
-def prepare(installed, work):
-    rng = np.random.default_rng(1375)
+def prepare(installed, work, seed):
+    rng = np.random.default_rng(seed)
     vectors = rng.normal(size=(4500, 640))
     vectors[0] = 0
     vectors[1] = vectors[2]

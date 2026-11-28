@@ -3,19 +3,14 @@
 The timing and process layout follow the Solved One software seeds.
 """
 import hashlib
-from contextlib import redirect_stdout
-from importlib.util import module_from_spec, spec_from_file_location
-import json
 import os
 from pathlib import Path
 import shutil
 import subprocess
 import sys
-from time import perf_counter_ns
 import xml.etree.ElementTree as ET
 
 
-BUILD = 'each'
 IMPORT_ROOT = '.'
 TESTS = ('test/functional/python/test_spglib.py::test_get_spacegroup',)
 TEST_OPTIONS = ()
@@ -30,21 +25,15 @@ def install(source, destination, env):
     )
 
 
-def prepare(source, installed, work, env):
+def prepare(source, installed, work, project, env):
     shutil.copytree(source, installed, dirs_exist_ok=True, symlinks=True,
                     ignore=shutil.ignore_patterns(".git"))
-    if BUILD in ("extensions", "generated"):
-        build = work / "build"
-        shutil.copytree(installed, build, symlinks=True)
-        install(build, work / "wheel", env)
-        wheel = work / "wheel"
-        if BUILD == "generated":
-            shutil.copy2(wheel / "paperqa" / "version.py", installed / "src" / "paperqa" / "version.py")
-        else:
-            for extension in wheel.rglob("*.so"):
-                destination = installed / extension.relative_to(wheel)
-                destination.parent.mkdir(parents=True, exist_ok=True)
-                shutil.copy2(extension, destination)
+
+
+def compile_variant(source, installed, work, env):
+    build = work / "build"
+    shutil.copytree(source, build, symlinks=True)
+    install(build, installed, env)
 
 
 def digest(output):
@@ -62,7 +51,7 @@ def digest(output):
     return checksum.hexdigest()
 
 
-def run_tests(installed, work, regression, env):
+def run_tests(installed, work, project, regression, env):
     suites = {"upstream": [str(installed / path) for path in TESTS]}
     if regression.is_file():
         suites["regression"] = [str(regression)]
@@ -87,38 +76,8 @@ def run_tests(installed, work, regression, env):
     return counts
 
 
-def measure(installed, work, benchmark, env):
-    if BUILD == "each":
-        build = work / "build"
-        shutil.copytree(installed, build, symlinks=True)
-        site = work / "site"
-        install(build, site, env)
-    else:
-        site = installed / IMPORT_ROOT
-    sys.path.insert(0, str(site))
-    env["PYTHONPATH"] = os.pathsep.join((str(site), str(installed)))
-    module_spec = spec_from_file_location("workload", benchmark)
-    workload = module_from_spec(module_spec)
-    module_spec.loader.exec_module(workload)
-    with redirect_stdout(sys.stderr):
-        sample = workload.prepare(installed, work)
-        elapsed, hashes = [], []
-        for _ in range(6):
-            call = sample()
-            start = perf_counter_ns()
-            outputs = call()
-            elapsed.append(perf_counter_ns() - start)
-            hashes.append({name: digest(output) for name, output in outputs.items()})
-    counts = run_tests(installed, work, benchmark.with_name("regression.py"), env)
-    print(json.dumps({"ns": elapsed[1:], "hashes": hashes, "tests": counts}))
-
-
-def main():
-    mode, _, source, installed, work = sys.argv[1:]
-    source, installed, work = map(Path, (source, installed, work))
-    work.mkdir(parents=True, exist_ok=True)
-    (work / "home").mkdir(exist_ok=True)
-    env = {
+def environment(installed, work):
+    return {
         "PATH": os.environ["PATH"], "HOME": str(work / "home"), "TMPDIR": str(work),
         "XDG_CACHE_HOME": str(work / "home"), "MPLCONFIGDIR": str(work / "mpl"),
         "PYTHONDONTWRITEBYTECODE": "1", "PIP_NO_INDEX": "1", "PIP_NO_CACHE_DIR": "1",
@@ -131,13 +90,3 @@ def main():
         "VECLIB_MAXIMUM_THREADS": "1", "POLARS_MAX_THREADS": "1", "NUMBA_NUM_THREADS": "1",
         "CMAKE_BUILD_PARALLEL_LEVEL": "2", "MAKEFLAGS": "-j2", "MPLBACKEND": "Agg",
     }
-    os.environ.clear()
-    os.environ.update(env)
-    if mode == "build":
-        prepare(source, installed, work, env)
-    else:
-        measure(installed, work, source, env)
-
-
-if __name__ == "__main__":
-    main()

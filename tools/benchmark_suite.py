@@ -1,15 +1,11 @@
 """Build a trusted pin, or run a single installed benchmark variant."""
 import hashlib
-from contextlib import redirect_stdout
-from importlib.util import module_from_spec, spec_from_file_location
-import json
 import os
 from pathlib import Path
 import shutil
 import subprocess
 import sys
 import tarfile
-from time import perf_counter_ns
 import xml.etree.ElementTree as ET
 
 
@@ -40,6 +36,8 @@ def prepare(source, installed, work, project, env):
 
 
 def digest(output):
+    if type(output) is bytes:
+        return hashlib.sha256(output).hexdigest()
     if isinstance(output, Path):
         with output.open("rb") as stream:
             return hashlib.file_digest(stream, "sha256").hexdigest()
@@ -75,30 +73,8 @@ def run_tests(installed, work, project, regression, env):
     return passed
 
 
-def measure(installed, work, project, benchmark, env):
-    sys.path.insert(0, str(installed))
-    module_spec = spec_from_file_location("workload", benchmark)
-    workload = module_from_spec(module_spec)
-    module_spec.loader.exec_module(workload)
-    with redirect_stdout(sys.stderr):
-        sample = workload.prepare(installed, work)
-        elapsed, hashes = [], []
-        for _ in range(6):
-            call = sample()
-            start = perf_counter_ns()
-            outputs = call()
-            elapsed.append(perf_counter_ns() - start)
-            hashes.append({name: digest(output) for name, output in outputs.items()})
-    counts = run_tests(installed, work, project, benchmark.with_name("regression.py"), env)
-    print(json.dumps({"ns": elapsed[1:], "hashes": hashes, "tests": counts}))
-
-
-def main():
-    mode, project, source, installed, work = sys.argv[1:]
-    source, installed, work = map(Path, (source, installed, work))
-    work.mkdir(parents=True, exist_ok=True)
-    (work / "home").mkdir(exist_ok=True)
-    env = {
+def environment(installed, work):
+    return {
         "PATH": os.environ["PATH"], "HOME": str(work / "home"), "TMPDIR": str(work),
         "XDG_CACHE_HOME": str(work / "home"), "MPLCONFIGDIR": str(work / "mpl"),
         "PYTHONPATH": str(installed), "PYTHONDONTWRITEBYTECODE": "1",
@@ -106,12 +82,3 @@ def main():
         "OPENBLAS_NUM_THREADS": "1", "OMP_NUM_THREADS": "1", "MKL_NUM_THREADS": "1",
         "VECLIB_MAXIMUM_THREADS": "1", "MAKEFLAGS": "-j2", "MPLBACKEND": "Agg",
     }
-    os.environ.update(env)
-    if mode == "build":
-        prepare(source, installed, work, project, env)
-    else:
-        measure(installed, work, project, source, env)
-
-
-if __name__ == "__main__":
-    main()

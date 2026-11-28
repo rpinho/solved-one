@@ -7,7 +7,6 @@ from pathlib import Path
 import re
 import shutil
 import signal
-from statistics import median
 import subprocess
 import sys
 import tempfile
@@ -16,14 +15,15 @@ from time import monotonic, monotonic_ns
 import uuid
 
 from implementation_identity import same_implementation
+from paired_timing import OutputMismatch, collect, speedup_value, timing_decision
 from process_output import OutputLimit, bounded_output
 
 ROOT = Path(__file__).resolve().parents[1]
 WORK = ROOT / ".solved-one-work"
 RUNNER = ROOT / "tools" / "benchmark_suite.py"
+RUNTIME = ROOT / "tools" / "benchmark_runtime.py"
 PIN = re.compile(r"[0-9a-f]{40}")
 REPO = re.compile(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+")
-MARGIN_PERCENT = 5
 
 
 class CheckError(Exception):
@@ -114,8 +114,9 @@ def mount(source, target, *, writable=False):
     return ["--mount", f"type=bind,src={source},dst={target}{access}"]
 
 
-def run(command, image, timeout, binds=(), *, build=False):
+def run(command, image, timeout, binds=(), *, build=False, seed=None):
     name = f"solved-one-benchmark-{uuid.uuid4().hex}"
+    env = {"PATH": os.environ["PATH"], "PYTHONHASHSEED": "0"}
     if image:
         user = f"{os.getuid()}:{os.getgid()}" if build else "65534:65534"
         command = [
@@ -123,14 +124,23 @@ def run(command, image, timeout, binds=(), *, build=False):
             "--read-only", "--cap-drop", "ALL", "--security-opt", "no-new-privileges",
             "--user", user, "--pids-limit", "128", "--cpus", "2", "--memory", "3g",
             "--log-driver", "none", "--tmpfs", "/tmp:rw,exec,nosuid,nodev,mode=1777,size=2g",
-            *mount(RUNNER, "/input/suite.py"), *binds, image, "python", "-I", "-B",
-            "/input/suite.py", *command,
+            "--env", "PYTHONHASHSEED=0", *(["-i"] if seed is not None else []),
+            *mount(RUNTIME, "/input/runtime.py"), *mount(RUNNER, "/input/suite.py"),
+            *binds, image, "python", "-s", "-P", "-B", "/input/runtime.py", "/input/suite.py", *command,
         ]
+        env = None
     else:
-        command = [sys.executable, "-I", "-B", str(RUNNER), *command]
-    with subprocess.Popen(command, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
-                          start_new_session=not image) as worker:
+        command = [sys.executable, "-s", "-P", "-B", str(RUNTIME), str(RUNNER), *command]
+    stdin = subprocess.DEVNULL if seed is None else subprocess.PIPE
+    with subprocess.Popen(command, stdin=stdin, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
+                          start_new_session=not image, env=env) as worker:
         try:
+            if seed is not None:
+                try:
+                    worker.stdin.write(seed)
+                    worker.stdin.close()
+                except BrokenPipeError:
+                    pass  # Report the child's real exit and bounded diagnostics below.
             stdout, stderr = bounded_output(worker, timeout)
         except (OutputLimit, subprocess.TimeoutExpired, KeyboardInterrupt):
             if image:
@@ -148,60 +158,72 @@ def run(command, image, timeout, binds=(), *, build=False):
     return subprocess.CompletedProcess(command, worker.returncode, stdout, stderr)
 
 
-def build_pin(source, project, installed, work, image, timeout):
+def build(problem, mode, source, installed, work, image, timeout):
     if image:
         binds = [*mount(source, "/input/source"), *mount(installed, "/installed", writable=True)]
-        args = ["build", project, "/input/source", "/installed", "/tmp"]
+        args = [mode, problem.name, "/input/source", "/installed", "/tmp", ""]
     else:
         binds = []
-        args = ["build", project, str(source), str(installed), str(work / "build")]
+        args = [mode, problem.name, str(source), str(installed), str(work), ""]
     run(args, image, timeout, binds, build=True)
 
 
-def parse_measurements(raw):
-    try:
-        result = json.loads(raw)
-    except ValueError as exc:
-        raise CheckError("missing or invalid benchmark measurements") from exc
-    if type(result) is not dict or set(result) != {"ns", "hashes", "tests"}:
+def parse_sample(raw, elapsed_ns):
+    result = json.loads(raw)
+    if type(result) is not dict or set(result) != {"ns", "hashes"}:
         raise CheckError("missing or invalid benchmark measurements")
-    times, digests, suites = result["ns"], result["hashes"], result["tests"]
-    if type(times) is not list or len(times) != 5 or any(type(t) is not int or t <= 0 for t in times):
-        raise CheckError("invalid timing samples")
-    if (type(digests) is not list or len(digests) != 6
-            or any(type(row) is not dict or not row or any(
-                type(h) is not str or not re.fullmatch(r"[0-9a-f]{64}", h) for h in row.values()
-            ) for row in digests)):
+    duration, hashes = result["ns"], result["hashes"]
+    if type(duration) is not int or duration <= 0:
+        raise CheckError("invalid timing sample")
+    if duration > elapsed_ns:
+        raise CheckError("timed sample exceeds the host elapsed time")
+    if (type(hashes) is not dict or not hashes or any(
+        type(value) is not str or not re.fullmatch(r"[0-9a-f]{64}", value)
+        for value in hashes.values()
+    )):
         raise CheckError("invalid output digests")
+    return duration, hashes
+
+
+def parse_tests(raw):
+    result = json.loads(raw)
+    if type(result) is not dict or set(result) != {"tests"}:
+        raise CheckError("invalid test measurements")
+    suites = result["tests"]
     if type(suites) is not dict or not suites:
         raise CheckError("invalid test measurements")
     for counts in suites.values():
         if (type(counts) is not dict or set(counts) != {"count", "exit", "skipped"}
-                or any(type(v) is not int for v in counts.values())
+                or any(type(value) is not int for value in counts.values())
                 or not 0 <= counts["skipped"] <= counts["count"]):
             raise CheckError("invalid test measurements")
-    return result
+    return suites
 
 
-def benchmark(problem, installed, work, image, timeout):
+def benchmark(problem, installation, work, image, timeout, *, seed=None):
+    installed, compiled = installation
+    mode = "tests" if seed is None else "sample"
     if image:
-        # Each variant gets only its own installed files and the trusted workload.
         binds = mount(installed, "/installed")
         for name in ("benchmark.py", "regression.py"):
             file = problem / name
             if file.is_file():
                 binds += mount(file, f"/input/{name}")
-        args = ["run", problem.name, "/input/benchmark.py", "/installed", "/tmp"]
+        if compiled:
+            binds += mount(compiled, "/compiled")
+        args = [mode, problem.name, "/input/benchmark.py", "/installed", "/tmp",
+                "/compiled" if compiled else ""]
     else:
         binds = []
-        args = ["run", problem.name, str(problem / "benchmark.py"), str(installed), str(work)]
+        args = [mode, problem.name, str(problem / "benchmark.py"), str(installed), str(work),
+                str(compiled) if compiled else ""]
     started_ns = monotonic_ns()
-    proc = run(args, image, timeout, binds)
+    proc = run(args, image, timeout, binds, seed=seed)
     elapsed_ns = monotonic_ns() - started_ns
-    result = parse_measurements(proc.stdout)
-    if sum(result["ns"]) > elapsed_ns:
-        raise CheckError("timed samples exceed the host elapsed time")
-    if any(counts["exit"] for counts in result["tests"].values()):
+    if seed is not None:
+        return parse_sample(proc.stdout, elapsed_ns)
+    result = parse_tests(proc.stdout)
+    if any(counts["exit"] for counts in result.values()):
         print(proc.stderr.decode(errors="replace")[-2800:], file=sys.stderr)
     return result
 
@@ -216,7 +238,37 @@ def install_edit(installed, file, data):
     path.write_bytes(data)
 
 
-def verify(problem, filepath, old_best, native):
+def prepare_installations(source, problem, work, image, variants, remaining):
+    pinned = work / "pinned"
+    pinned.mkdir()
+    build(problem, "build", source, pinned, work / "build-pin", image, remaining())
+    installations = {}
+    for label, edits in variants.items():
+        installed = work / label
+        if edits:
+            shutil.copytree(pinned, installed, symlinks=True)
+            for file, data in edits.items():
+                install_edit(installed, file, data)
+        else:
+            installed = pinned
+        compiled = None
+        if problem.name == "spglib-hall":
+            compiled = work / f"compiled-{label}"
+            compiled.mkdir()
+            build(problem, "compile", installed, compiled, work / f"build-{label}", image, remaining())
+        installations[label] = installed, compiled
+    return installations
+
+
+def measure(problem, installations, work, image, remaining):
+    def sample(label, seed):
+        with tempfile.TemporaryDirectory(prefix="sample-", dir=work) as scratch:
+            return benchmark(problem, installations[label], Path(scratch), image, remaining(), seed=seed)
+
+    return collect(list(installations), sample)
+
+
+def verify(problem, filepath, old_best, native, *, timing_control=False):
     spec = json.loads((problem / "source.json").read_text())
     record = json.loads((problem / "best" / "record.json").read_text())
     best = problem / "best" / record["active"]
@@ -224,6 +276,8 @@ def verify(problem, filepath, old_best, native):
         print("No improvement: empty patch")
         return 1
     identical = filepath.read_bytes() == best.read_bytes()
+    if timing_control and not identical:
+        raise CheckError("the timing control requires the active incumbent patch")
     started = monotonic()
     deadline = started + 505
 
@@ -238,7 +292,9 @@ def verify(problem, filepath, old_best, native):
         work = Path(temp)
         changes = patched_files(source, filepath, spec["paths"], work)
         variants = {"pinned": {}}
-        if not old_best:
+        if timing_control:
+            variants = {"current_best": changes}
+        elif not old_best:
             incumbent = changes if identical else patched_files(source, best, spec["paths"], work)
             if same_implementation(changes, incumbent):
                 print("No improvement: same implementation as the current best")
@@ -246,42 +302,38 @@ def verify(problem, filepath, old_best, native):
             variants["current_best"] = incumbent
         variants["submission"] = changes
         image = None if native else ensure_image(remaining())
-        pinned = work / "pinned"
-        pinned.mkdir()
-        build_pin(source, problem.name, pinned, work, image, remaining())
-        results = {}
-        for label, edits in variants.items():
-            installed = work / label
-            if edits:
-                shutil.copytree(pinned, installed, symlinks=True)
-                for file, data in edits.items():
-                    install_edit(installed, file, data)
-            results[label] = benchmark(problem, installed, work / f"run-{label}", image, remaining())
+        installations = prepare_installations(source, problem, work, image, variants, remaining)
+        try:
+            samples, orders, hashes = measure(problem, installations, work, image, remaining)
+        except OutputMismatch as exc:
+            print(f"Output differs: {exc}")
+            return 1
+        if timing_control:
+            accepted, wins = timing_decision(samples, "current_best")
+            receipt = {"samples_ns": samples, "orders": orders, "paired_wins": wins,
+                       "block_sha256": hashes, "elapsed_seconds": round(monotonic() - started, 2)}
+            prefix = "Timing control improved" if accepted else "No improvement: not strictly better"
+            print(prefix + " · " + json.dumps(receipt))
+            return 0 if accepted else 1
+        test_results = {
+            label: benchmark(problem, installation, work / f"tests-{label}", image, remaining())
+            for label, installation in installations.items()
+        }
 
-    reference = results["pinned"]["hashes"][0]
-    for label, result in results.items():
-        for repeat, hashes in enumerate(result["hashes"]):
-            different = sorted(k for k in reference.keys() | hashes.keys() if reference.get(k) != hashes.get(k))
-            if different:
-                print(f"Output differs: {label}, sample {repeat} ({', '.join(different)})")
-                return 1
-    tests = results["pinned"]["tests"]
+    tests = test_results["pinned"]
     expected_suites = {"upstream", "regression"} if (problem / "regression.py").is_file() else {"upstream"}
     if set(tests) != expected_suites or any(t["exit"] or t["count"] <= 0 or t["skipped"] for t in tests.values()):
         raise CheckError(f"pinned tests failed or were incomplete: {tests}")
-    if any(result["tests"] != tests for result in results.values()):
+    if any(result != tests for result in test_results.values()):
         raise CheckError("a patched variant failed or did not run the same tests as the pin")
 
-    samples = {label: result["ns"] for label, result in results.items()}
-    times = {label: median(ns) for label, ns in samples.items()}
-    limit = times["pinned" if old_best else "current_best"]
-    ratio = times["pinned"] / times["submission"]
-    value = f"{ratio:.3f}× speedup over the pin"
+    comparator = "pinned" if old_best else "current_best"
+    faster, wins = timing_decision(samples, comparator)
     receipt = {
-        "value": value, "samples_ns": samples, "medians_ns": times, "tests": tests,
-        "sha256": reference, "elapsed_seconds": round(monotonic() - started, 2),
+        "value": speedup_value(samples), "samples_ns": samples, "orders": orders,
+        "comparator": comparator, "paired_wins": wins, "tests": tests,
+        "block_sha256": hashes, "elapsed_seconds": round(monotonic() - started, 2),
     }
-    faster = times["submission"] * (100 + MARGIN_PERCENT) < limit * 100
     if not faster:
         print("No improvement: not strictly better · " + json.dumps(receipt))
         return 1
@@ -292,10 +344,13 @@ def verify(problem, filepath, old_best, native):
 def main(problem):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("file", type=Path)
-    parser.add_argument("--baseline", action="store_true", help="compare the control to the unchanged pin")
+    comparison = parser.add_mutually_exclusive_group()
+    comparison.add_argument("--baseline", action="store_true", help="compare the control to the unchanged pin")
+    comparison.add_argument("--timing-control", action="store_true", help="compare the incumbent to itself")
     args = parser.parse_args()
     try:
-        return verify(problem, args.file.resolve(), args.baseline, os.environ.get("OPEN_PROBLEMS_NATIVE") == "1")
+        return verify(problem, args.file.resolve(), args.baseline, os.environ.get("OPEN_PROBLEMS_NATIVE") == "1",
+                      timing_control=args.timing_control)
     except (CheckError, OSError, subprocess.TimeoutExpired, ValueError, SyntaxError, TokenError) as exc:
         print(f"Invalid or unchecked patch: {exc}")
         return 2

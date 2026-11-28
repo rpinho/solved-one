@@ -18,7 +18,7 @@ I submitted the starting patch in [deepTools #1507](https://github.com/deeptools
 
 [The workload](benchmark.py) generates two 40,000,000-base BigWig tracks with gaps from seeds 1507 and 1508. It runs both tools with 50-base bins and one worker. `bigwigCompare` uses `--operation mean`. `bigwigAverage` averages the same tracks.
 
-CI warms up each version once and times both commands together five times. It takes the median. Both bedGraph files must match the pin byte for byte. CI runs upstream's comparison and averaging tests, plus the partial-bin and missing-data cases from the PR. The patch must improve on the current best speedup by more than 5% in the same CI run.
+CI checks one warm-up and times 11 shuffled blocks. Each block uses the same seeded workload for every version and starts a fresh process for each sample. Both bedGraph files must match the pin byte for byte. CI runs upstream's comparison and averaging tests, plus the partial-bin and missing-data cases from the PR. The incumbent must take more than 1.25 times as long as the submission in at least 10 of 11 timed blocks. The displayed score is the median of the paired pin-to-submission ratios.
 
 ## What CI checks
 

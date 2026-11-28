@@ -1,4 +1,4 @@
-"""Two fixed 40 Mb coverage tracks and the public mean-rebinning entry points."""
+"""Two synthetic 40 Mb coverage tracks and the public mean-rebinning entry points."""
 from functools import partial
 
 import numpy as np
@@ -20,12 +20,13 @@ def make_track(path, seed):
                           ends=end.tolist(), values=values.tolist())
 
 
-def prepare(installed, work):
+def prepare(installed, work, seed):
     if not pyBigWig.numpy:
         raise RuntimeError("pyBigWig must support NumPy")
     first, second = work / "a.bw", work / "b.bw"
-    make_track(first, 1507)
-    make_track(second, 1508)
+    first_seed, second_seed = np.random.SeedSequence(seed).spawn(2)
+    make_track(first, first_seed)
+    make_track(second, second_seed)
     common = ["--binSize", "50", "--numberOfProcessors", "1", "--outFileFormat", "bedgraph"]
     compare, average = work / "compare.bg", work / "average.bg"
 
