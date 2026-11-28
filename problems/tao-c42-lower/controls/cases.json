@@ -12,5 +12,12 @@
     2,
     false,
     "INCONCLUSIVE: max_depth reached on undecided box"
+  ],
+  [
+    "pretend the separation bound can be one",
+    "fidelity-degenerate.json",
+    2,
+    false,
+    "Invalid certificate: PRECONDITION_FAILED: ['FAIL_RANGE_Q: requires 1/2 < q < 1/sqrt(2)', 'FAIL_C_PRECONDITION: requires 0 < c < 1 and q < 2*c*sqrt(1-c^2)', 'FAIL_INDEX_PRECONDITION: requires r + sqrt(q^2 - 1/4) + 1/4 <= 1']"
   ]
 ]

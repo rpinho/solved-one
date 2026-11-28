@@ -21,3 +21,7 @@ Submit rational `q` and `c`, positive integer `t_cells` and `z_cells` and a nonn
 [Table](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/42a.md) · [Huang manuscript](https://doi.org/10.5281/zenodo.24502737) · [Open proposal #393](https://github.com/teorth/optimizationproblems/pull/393) · [Integer replay and credit](https://github.com/rpinho/math-certificates/tree/3539b91d83113480f49a4c4705ae0ce43395677d/replays/c42-pr393)
 
 Certificate data licence: [CC-BY-4.0 (Huang)](https://doi.org/10.5281/zenodo.24502737).
+
+## What CI checks
+
+CI verifies the numerical first-escape hypotheses and separation inequalities with rational enclosures. The implication for all R_n uses Huang's argument extending Biró's proof, as cited above.
