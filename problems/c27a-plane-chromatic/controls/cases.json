@@ -19,5 +19,12 @@
     2,
     false,
     "not reverse unit propagating"
+  ],
+  [
+    "collapsed triangle vertices",
+    "collapsed-vertices.json",
+    2,
+    false,
+    "duplicate vertex"
   ]
 ]

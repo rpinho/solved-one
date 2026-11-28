@@ -120,7 +120,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Tao C20c – KLS inverse Cheeger constant | C20c ≥ sqrt(3) | V. Patankar | [Problem](problems/c20c-kls/PROBLEM.md) |
 | Tao C24a – Komlós discrepancy constant | C24a ≥ 1+sqrt(2) | Dmitriy Kunisky | [Problem](problems/c24a-komlos/PROBLEM.md) |
 | Tao C25a – symmetric Mahler volume product | C25a ≤ 4 | Classical cube construction | [Problem](problems/c25a-mahler-volume/PROBLEM.md) |
-| Tao C27a – chromatic number of the plane | C27a ≥ 5 | Aubrey de Grey, with Heule’s 529-vertex witness | [Problem](problems/c27a-plane-chromatic/PROBLEM.md) |
+| Tao C27a – chromatic number of the plane | C27a ≥ 5 | Aubrey de Grey, with Heule’s 529-vertex witness (explicit finite witness) | [Problem](problems/c27a-plane-chromatic/PROBLEM.md) |
 | Tao C27b – chromatic number of biplanar graphs | C27b ≥ 9 | Sulanke | [Problem](problems/c27b-biplanar-chromatic/PROBLEM.md) |
 | Tao C29a – kissing number in dimension five | C29a ≥ 40 | Korkine and Zolotareff | [Problem](problems/c29a-kissing-five/PROBLEM.md) |
 | Tao C30, 1324-avoiding permutations | 521/50 | @rpinho (conditional candidate) | [Problem](problems/tao-c30-lower/PROBLEM.md) |

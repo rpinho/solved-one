@@ -11,5 +11,6 @@
   "objective": {
     "sense": "max",
     "threshold": "5"
-  }
+  },
+  "status": "explicit finite witness"
 }
