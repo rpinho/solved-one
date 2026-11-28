@@ -1,0 +1,19 @@
+{
+  "name": "HP lattice protein folding · 3D85",
+  "value": "-73",
+  "holder": "Ioan Sima, Daniela-Maria Cristea, Laszlo Barna Iantovics and Virginia Niculescu",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "params": {
+    "D": 3,
+    "N": 85,
+    "benchmark": "3D85"
+  },
+  "source": "https://doi.org/10.3390/biomimetics10110763",
+  "data_licence": "CC BY 4.0 sequence and certificate, Sima et al., https://doi.org/10.3390/biomimetics10110763",
+  "objective": {
+    "sense": "min",
+    "threshold": "-73"
+  }
+}
