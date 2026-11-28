@@ -2,7 +2,7 @@
   "name": "MDTraj – residue contact maps",
   "extension": "patch",
   "active": "rpinho-2241.patch",
-  "value": "5.906× speedup over the pin",
+  "value": "5.769× speedup over the pin",
   "holder": "@rpinho",
   "settled": false,
   "improvements": [],

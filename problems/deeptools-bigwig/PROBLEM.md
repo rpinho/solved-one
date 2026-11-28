@@ -11,7 +11,7 @@
 Speed up the bin means used by `bigwigCompare` and `bigwigAverage`. Submit one `.patch` against [deepTools at c678938e18](https://github.com/deeptools/deepTools/tree/c678938e18dfaa801484a78b8328da7e6a4b3006). Edit only `pydeeptools/deeptools/writeBedGraph_bam_and_bw.py`.
 
 <!-- current:start -->
-Current best: **3.137× speedup over the pin** · @rpinho (recorded on Ubuntu 24.04). [Patch](best/rpinho-1507.patch)
+Current best: **3.231× speedup over the pin** · @rpinho (recorded on Ubuntu 24.04). [Patch](best/rpinho-1507.patch)
 <!-- current:end -->
 
 I submitted the starting patch in [deepTools #1507](https://github.com/deeptools/deepTools/pull/1507). Credit to the deepTools developers and maintainers. The patch retains the project's [MIT license](LICENSE).

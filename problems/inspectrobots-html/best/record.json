@@ -2,7 +2,7 @@
   "name": "Speed up Inspect Robots HTML reports",
   "extension": "patch",
   "active": "rpinho-622.patch",
-  "value": "9.028× speedup over the pin",
+  "value": "7.847× speedup over the pin",
   "holder": "@rpinho",
   "settled": false,
   "improvements": [],

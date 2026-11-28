@@ -11,7 +11,7 @@
 Speed up `compute_contacts` with its default arguments. Submit one `.patch` against [MDTraj at 432af8f5d8](https://github.com/mdtraj/mdtraj/tree/432af8f5d89d6cfb4c98226e947f364f7e51ff42). Edit only `mdtraj/geometry/contact.py`.
 
 <!-- current:start -->
-Current best: **5.906× speedup over the pin** · @rpinho (recorded on Ubuntu 24.04). [Patch](best/rpinho-2241.patch)
+Current best: **5.769× speedup over the pin** · @rpinho (recorded on Ubuntu 24.04). [Patch](best/rpinho-2241.patch)
 <!-- current:end -->
 
 I submitted the starting patch in [MDTraj #2241](https://github.com/mdtraj/mdtraj/pull/2241). Credit to the MDTraj developers and maintainers, and to the 4BFQ depositors. The patch retains the project's [LGPL 2.1 or later license](LICENSE).

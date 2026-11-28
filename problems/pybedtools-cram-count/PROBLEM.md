@@ -11,7 +11,7 @@
 Speed up `BedTool.count()` on reference-free CRAM files. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/daler/pybedtools/tree/efb8534c11ca6b45a6cd173ff3b3d1bf754e34a1). Edit only `pybedtools/bedtool.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/pybedtools-cram-count/<github-handle>-<n>.patch`.
 
 <!-- current:start -->
-Current best: **12.847× speedup over the pin** · @rpinho (recorded on Ubuntu 24.04). [Patch](best/rpinho-438.patch)
+Current best: **13.771× speedup over the pin** · @rpinho (recorded on Ubuntu 24.04). [Patch](best/rpinho-438.patch)
 <!-- current:end -->
 
 I submitted the current patch in [daler/pybedtools #438](https://github.com/daler/pybedtools/pull/438). The [patch source](https://github.com/daler/pybedtools/commit/a9d53c732c765df873e1bbba38363c9cec6460d6) was first proposed on 2026-11-18. Credit to [Ryan Dale, Brent Pedersen, Aaron Quinlan](https://github.com/arq5x/bedtools2#citation) and the PyBedTools contributors who wrote and maintained the pinned implementation. The source patch retains the upstream [license](LICENSE).

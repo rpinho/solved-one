@@ -2,7 +2,7 @@
   "name": "Speed up sparse cell-eval pseudobulk aggregation",
   "extension": "patch",
   "active": "rpinho-250.patch",
-  "value": "14.070× speedup over the pin",
+  "value": "14.452× speedup over the pin",
   "holder": "@rpinho",
   "settled": false,
   "improvements": [],

@@ -2,7 +2,7 @@
   "name": "deepTools – BigWig rebinning",
   "extension": "patch",
   "active": "rpinho-1507.patch",
-  "value": "3.137× speedup over the pin",
+  "value": "3.231× speedup over the pin",
   "holder": "@rpinho",
   "settled": false,
   "improvements": [],
