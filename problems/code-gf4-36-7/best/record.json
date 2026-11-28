@@ -1,0 +1,22 @@
+{
+  "name": "Linear code over GF(4), length 36 and dimension 7",
+  "value": "22",
+  "holder": "Axel Kohnert",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "status": "published incumbent",
+  "family": "linear-code-q4",
+  "params": {
+    "q": 4,
+    "n": 36,
+    "k": 7
+  },
+  "source": "https://www.codetables.de/BKLC/BKLC.php?q=4&n=36&k=7",
+  "data_licence": "withheld",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "22"
+  }
+}
