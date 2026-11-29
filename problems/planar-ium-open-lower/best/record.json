@@ -1,0 +1,16 @@
+{
+  "name": "Planar open-neighborhood unique-maximum number, lower bound",
+  "value": "6",
+  "holder": "vechen (@miu21590) and the Octopus swarm",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "status": "public incumbent, independently checked",
+  "source": "https://github.com/octopus-sios/math-killer/tree/60af2c913a682fe0e1480137f186501cf98fdf38/results/unique-maximum-colouring-open-neighbourhood-planar",
+  "data_licence": "withheld; no repository licence at https://github.com/octopus-sios/math-killer/tree/60af2c913a682fe0e1480137f186501cf98fdf38",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "max",
+    "threshold": "6"
+  }
+}
