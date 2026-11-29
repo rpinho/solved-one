@@ -23,7 +23,8 @@ jobs:
   software:
     runs-on: ubuntu-24.04
     # The scikit-bio archive adds six full negative-control checks.
-    timeout-minutes: ${{ matrix.problem == 'skbio-msa' && 50 || 25 }}
+    # The BigWig incumbent replay and output-changing check share the job.
+    timeout-minutes: ${{ matrix.problem == 'skbio-msa' && 50 || matrix.problem == 'deeptools-bigwig' && 32 || 25 }}
     strategy:
       fail-fast: false
       max-parallel: 2

@@ -34,9 +34,9 @@ class CheckError(Exception):
 
 
 def timeout_seconds(problem):
-    # The two BigWig commands run together. A full fresh-process replay on
-    # hosted Ubuntu exhausted the standard deadline in a pinned sample.
-    return 625 if problem.name == "deeptools-bigwig" else 505
+    # A hosted BigWig pin replay exhausted the 625 s total budget with a
+    # pinned sample still running. Allow headroom for the full fresh-block run.
+    return 840 if problem.name == "deeptools-bigwig" else 505
 
 
 def git(at, *args):

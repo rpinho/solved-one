@@ -14,7 +14,8 @@ jobs:
       (github.event.workflow_run.conclusion == 'success' ||
       github.event.workflow_run.conclusion == 'failure')
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    # Allow the BigWig verifier's 840 s deadline plus its supervisor and setup.
+    timeout-minutes: 16
     permissions:
       contents: read
       pull-requests: read
