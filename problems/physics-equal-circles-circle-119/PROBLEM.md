@@ -12,7 +12,7 @@
 Pack 119 equal circles in a disk of radius 1, with disjoint interiors. Maximize their common radius. Contact is allowed.
 
 <!-- current:start -->
-Current best: **r ≥ 0.083040377648613926** · Wenqi Huang, Tao Ye. [Source](https://www.packomania.com/cci/#cci119). The incumbent certificate is withheld.
+Current best: **r ≥ 0.083040377648613926** · Wenqi Huang, Tao Ye. [Certificate](best/certificate.json)
 <!-- current:end -->
 
 ## Sources and credit

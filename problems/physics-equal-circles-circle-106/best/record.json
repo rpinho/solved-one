@@ -3,15 +3,14 @@
   "value": "r ≥ 0.087551611058511959",
   "holder": "Wenqi Huang, Tao Ye",
   "extension": "json",
-  "active": null,
+  "active": "certificate.json",
   "improvements": [],
   "family": "equal-circles-circle",
   "params": {
     "N": 106
   },
-  "source": "https://www.packomania.com/cci/#cci106",
-  "data_licence": "withheld",
-  "certificate": "withheld",
+  "source": "https://www.packomania.com/cci/cci106.html",
+  "data_licence": "Packomania, free use (E. Specht, email 2026-11-29)",
   "objective": {
     "sense": "max",
     "threshold": "0.087551611058511959"

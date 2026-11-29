@@ -12,7 +12,7 @@
 Pack 109 equal circles in a disk of radius 1, with disjoint interiors. Maximize their common radius. Contact is allowed.
 
 <!-- current:start -->
-Current best: **r ≥ 0.086489335894535533** · J. Donovan. [Source](https://www.packomania.com/cci/#cci109). The incumbent certificate is withheld.
+Current best: **r ≥ 0.086489335894535533** · J. Donovan. [Certificate](best/certificate.json)
 <!-- current:end -->
 
 ## Sources and credit

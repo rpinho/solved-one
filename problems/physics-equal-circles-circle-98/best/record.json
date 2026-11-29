@@ -3,15 +3,14 @@
   "value": "r ≥ 0.091079798228627726",
   "holder": "Eckard Specht",
   "extension": "json",
-  "active": null,
+  "active": "certificate.json",
   "improvements": [],
   "family": "equal-circles-circle",
   "params": {
     "N": 98
   },
-  "source": "https://www.packomania.com/cci/#cci98",
-  "data_licence": "withheld",
-  "certificate": "withheld",
+  "source": "https://www.packomania.com/cci/cci98.html",
+  "data_licence": "Packomania, free use (E. Specht, email 2026-11-29)",
   "objective": {
     "sense": "max",
     "threshold": "0.091079798228627726"

@@ -3,15 +3,14 @@
   "value": "r ≥ 0.090235200287689501",
   "holder": "A. Grosso, A.R.M.J.U. Jamali, M. Locatelli, F. Schoen",
   "extension": "json",
-  "active": null,
+  "active": "certificate.json",
   "improvements": [],
   "family": "equal-circles-circle",
   "params": {
     "N": 100
   },
-  "source": "https://www.packomania.com/cci/#cci100",
-  "data_licence": "withheld",
-  "certificate": "withheld",
+  "source": "https://www.packomania.com/cci/cci100.html",
+  "data_licence": "Packomania, free use (E. Specht, email 2026-11-29)",
   "objective": {
     "sense": "max",
     "threshold": "0.090235200287689501"

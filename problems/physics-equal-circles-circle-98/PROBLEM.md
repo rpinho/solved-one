@@ -12,7 +12,7 @@
 Pack 98 equal circles in a disk of radius 1, with disjoint interiors. Maximize their common radius. Contact is allowed.
 
 <!-- current:start -->
-Current best: **r ≥ 0.091079798228627726** · Eckard Specht. [Source](https://www.packomania.com/cci/#cci98). The incumbent certificate is withheld.
+Current best: **r ≥ 0.091079798228627726** · Eckard Specht. [Certificate](best/certificate.json)
 <!-- current:end -->
 
 ## Sources and credit

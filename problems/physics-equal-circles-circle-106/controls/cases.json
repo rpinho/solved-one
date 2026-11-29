@@ -19,5 +19,19 @@
     2,
     false,
     "expected only the centres field"
+  ],
+  [
+    "synthetic worse is valid",
+    "synthetic-worse.json",
+    0,
+    true,
+    ""
+  ],
+  [
+    "synthetic worse",
+    "synthetic-worse.json",
+    1,
+    false,
+    "No improvement"
   ]
 ]
