@@ -63,7 +63,7 @@ class GitHub:
             raise Refused("GitHub did not squash the verified head")
         return commit_id(result["sha"])
 
-    def record(self, branch, parent, submission, destination, updates):
+    def record(self, branch, parent, submission, destination, updates, run_url):
         additions = [{"path": str(path.relative_to(ROOT)),
                       "contents": base64.b64encode(content).decode("ascii")}
                      for path, content in {**updates, destination: submission.content}.items()]
@@ -74,7 +74,8 @@ class GitHub:
             "variables": {"input": {
                 "branch": {"repositoryNameWithOwner": self.repo, "branchName": branch},
                 "expectedHeadOid": parent,
-                "message": {"headline": f"Record verified submission from PR #{submission.number}"},
+                "message": {"headline": f"Record verified submission from PR #{submission.number}",
+                            "body": f"Verification-run: {run_url.rsplit('/', 1)[-1]}"},
                 "fileChanges": {"additions": additions, "deletions": [{"path": submission.path}]},
             }},
         })
@@ -264,8 +265,9 @@ def publish(api, receipt, repo_id, branch, base, url):
             api.status(head.sha, False, url)
         raise Refused("the squash does not contain the verified submission bytes")
     commit = api.record(branch, merged, submission, destination,
-                        {path: text.encode() for path, text in updates.items()})
+                        {path: text.encode() for path, text in updates.items()}, url)
     print(f"Recorded {submission.path} in {commit}", flush=True)
+    return commit
 
 
 def main():
@@ -288,8 +290,11 @@ def main():
             with open(os.environ["GITHUB_OUTPUT"], "a") as output:
                 print("receipt=" + json.dumps(receipt, separators=(",", ":")), file=output)
         else:
-            publish(api, json.loads(os.environ["SOLVED_ONE_RECEIPT"]), repo["id"], branch,
-                    base, os.environ["SOLVED_ONE_RUN_URL"])
+            recorded = publish(api, json.loads(os.environ["SOLVED_ONE_RECEIPT"]), repo["id"], branch,
+                               base, os.environ["SOLVED_ONE_RUN_URL"])
+            if recorded:
+                with open(os.environ["GITHUB_OUTPUT"], "a") as output:
+                    print("recorded=true", file=output)
     except (Refused, OSError, KeyError, TypeError, ValueError) as exc:
         print(f"REJECTED: {str(exc)!a}", file=sys.stderr)
         return 1

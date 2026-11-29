@@ -204,6 +204,7 @@ class ForkCI(unittest.TestCase):
         self.assertEqual((status["context"], status["state"], status["description"]),
                          ("solved-one / verify", "success", ci.PASS))
         record = self.api.writes[-1][1]
+        self.assertEqual(record["message"]["body"], "Verification-run: 100")
         self.assertEqual(record["expectedHeadOid"], MERGED)
         self.assertEqual(record["branch"], {"repositoryNameWithOwner": REPO, "branchName": "main"})
         changes = record["fileChanges"]

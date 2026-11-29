@@ -4,6 +4,7 @@ import json
 from pathlib import Path
 import re
 
+SITE = "https://rpinho.github.io/solved-one/"
 ROOT = Path(__file__).resolve().parents[1]
 
 

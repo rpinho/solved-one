@@ -37,6 +37,8 @@ jobs:
     needs: verify
     if: needs.verify.outputs.receipt != ''
     runs-on: ubuntu-24.04
+    outputs:
+      recorded: ${{ steps.publish.outputs.recorded }}
     timeout-minutes: 5
     concurrency:
       group: solved-one-records
@@ -52,8 +54,19 @@ jobs:
           ref: ${{ github.sha }}
           persist-credentials: false
       - name: Post the verdict and record any accepted submission
+        id: publish
         env:
           SOLVED_ONE_TOKEN: ${{ github.token }}
           SOLVED_ONE_RECEIPT: ${{ needs.verify.outputs.receipt }}
           SOLVED_ONE_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: python3 -B tools/github_ci.py publish
+
+  leaderboard:
+    needs: publish
+    if: needs.publish.outputs.recorded == 'true'
+    permissions:
+      actions: read
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml
