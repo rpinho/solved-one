@@ -25,7 +25,7 @@
     "archived-skbio-bgthread.patch",
     1,
     false,
-    "No improvement"
+    ""
   ],
   [
     "archived negative control skbio-detect",
