@@ -1,0 +1,21 @@
+{
+  "name": "HP lattice protein folding · 1BQS",
+  "value": "-204",
+  "holder": "Alfred C. K. Farris and David P. Landau (REWL)",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "hp-lattice-cubic-long",
+  "params": {
+    "D": 3,
+    "N": 209,
+    "benchmark": "1BQS"
+  },
+  "source": "https://openscholar.uga.edu/record/8717/files/farris_alfred_c_201908_phd.pdf#page=107",
+  "data_licence": "CC BY 2.0 benchmark sequence, Thachuk, Shmygelska and Hoos, https://doi.org/10.1186/1471-2105-8-342; published fold withheld",
+  "objective": {
+    "sense": "min",
+    "threshold": "-204"
+  },
+  "certificate": "withheld"
+}

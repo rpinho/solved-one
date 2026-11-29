@@ -177,6 +177,16 @@ FAMILIES = {
         "Ken A. Dill introduced the hydrophobic–polar model.",
         "The problem pages link to the original figures. An openly licensed tie accompanies 2D100b.",
     ),
+    "hp-lattice-cubic-long": Family(
+        "Long hydrophobic–polar protein folds on the cubic lattice",
+        "Embed each long benchmark sequence as a self-avoiding walk on the simple cubic lattice. "
+        "Minimize the negative number of nonconsecutive hydrophobic nearest-neighbour contacts.",
+        "[Thachuk, Shmygelska and Hoos](https://doi.org/10.1186/1471-2105-8-342) · "
+        "[Farris and Landau](https://doi.org/10.1016/j.physa.2021.125778)",
+        "Thachuk and colleagues published the sequence mappings. "
+        "Farris and Landau reported lower energies using replica-exchange Wang–Landau sampling.",
+        "The problem pages link to each published benchmark energy and credit the openly licensed sequence.",
+    ),
     "treebase-parsimony": Family(
         "Maximum parsimony on TreeBASE alignments",
         "Minimize the uniform-cost Fitch score of an unrooted binary tree on the taxa "

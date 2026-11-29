@@ -1,0 +1,21 @@
+{
+  "name": "HP lattice protein folding · 1BPB",
+  "value": "-182",
+  "holder": "Alfred C. K. Farris and David P. Landau (REWL)",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "hp-lattice-cubic-long",
+  "params": {
+    "D": 3,
+    "N": 248,
+    "benchmark": "1BPB"
+  },
+  "source": "https://doi.org/10.1088/1742-6596/2207/1/012002",
+  "data_licence": "CC BY 2.0 benchmark sequence, Thachuk, Shmygelska and Hoos, https://doi.org/10.1186/1471-2105-8-342; published fold withheld",
+  "objective": {
+    "sense": "min",
+    "threshold": "-182"
+  },
+  "certificate": "withheld"
+}

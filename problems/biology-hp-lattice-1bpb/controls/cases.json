@@ -1,0 +1,37 @@
+[
+  [
+    "rotated synthetic fold",
+    "rotated.json",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "integer formatting tie",
+    "integer-format-tie.json",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "repeated lattice site",
+    "repeated-site.json",
+    2,
+    false,
+    "repeated lattice site"
+  ],
+  [
+    "non-unit step",
+    "broken-edge.json",
+    2,
+    false,
+    "consecutive points must be unit lattice neighbours"
+  ],
+  [
+    "noninteger coordinate",
+    "noninteger.json",
+    2,
+    false,
+    "coordinates must be integers"
+  ]
+]
