@@ -31,6 +31,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Atminas–Liu–Xu packing edge-colouring threshold k₁ | 15 ≤ k₁ ≤ 17 | Aistis Atminas, Xujun Liu and Zihui Xu | [Problem](problems/atminas-liu-xu-packing-edge-k1/PROBLEM.md) |
 | Banerjee–Smoot Conjecture 6.1, part 1 | 3000360 | @AmirMakir | [Problem](problems/banerjee-smoot-conj61-part-1/PROBLEM.md) |
 | Banerjee–Smoot Conjecture 6.1, part 2 | 3000400 | @AmirMakir | [Problem](problems/banerjee-smoot-conj61-part-2/PROBLEM.md) |
+| Constant-GC reverse-complement DNA codes | 3 instances | [King's definition](https://doi.org/10.37236/1726) · [Gaborit and King's bounds table](https://rambutan.umassmed.edu/king/dnacodes.html) | [Family](families/dna-gc-rc.md) |
 | Covering designs | 200 instances | [La Jolla Coverings Repository](https://doi.org/10.5281/zenodo.24119701) by Daniel M. Gordon ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) | [Family](families/covering-design.md) |
 | deepTools – BigWig rebinning | 3.137× speedup over the pin | @rpinho | [Problem](problems/deeptools-bigwig/PROBLEM.md) |
 | Equal balls in a four-dimensional ball | 9 instances | [Packomania](https://www.packomania.com/hsp4/) | [Family](families/hard-balls-4d.md) |

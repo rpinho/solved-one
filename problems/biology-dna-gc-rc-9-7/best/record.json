@@ -1,0 +1,20 @@
+{
+  "name": "Constant-GC reverse-complement DNA code · length 9, distance 7",
+  "value": "8",
+  "holder": "Philippe Gaborit and Oliver D. King",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "dna-gc-rc",
+  "params": {
+    "n": 9,
+    "d": 7,
+    "w": 4
+  },
+  "source": "https://rambutan.umassmed.edu/king/dnacodes.html",
+  "data_licence": "own certificate; numeric published lower bound",
+  "objective": {
+    "sense": "max",
+    "threshold": "8"
+  }
+}

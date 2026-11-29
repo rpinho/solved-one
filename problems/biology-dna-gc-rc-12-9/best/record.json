@@ -1,0 +1,20 @@
+{
+  "name": "Constant-GC reverse-complement DNA code · length 12, distance 9",
+  "value": "12",
+  "holder": "Roberto Montemanni, Derek H. Smith and Nikhil Koul",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "dna-gc-rc",
+  "params": {
+    "n": 12,
+    "d": 9,
+    "w": 6
+  },
+  "source": "https://www.orlabanalytics.ca/lnms/archive/v6/lnmsv6p167.pdf",
+  "data_licence": "own certificate; numeric published lower bound",
+  "objective": {
+    "sense": "max",
+    "threshold": "12"
+  }
+}

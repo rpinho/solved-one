@@ -1,0 +1,58 @@
+[
+  [
+    "JSON spelling tie",
+    "format-tie.json",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "globally complemented and reordered code",
+    "relabelled.json",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "wrong word length",
+    "bad-length.json",
+    2,
+    false,
+    "expected length-"
+  ],
+  [
+    "wrong GC count",
+    "bad-gc.json",
+    2,
+    false,
+    "expected exactly"
+  ],
+  [
+    "repeated codeword",
+    "duplicated-word.json",
+    2,
+    false,
+    "duplicate codeword"
+  ],
+  [
+    "reverse-complement conflict with itself",
+    "self-rc.json",
+    2,
+    false,
+    "self reverse-complement distance is too small"
+  ],
+  [
+    "distinct words with a reverse-complement conflict",
+    "cross-rc.json",
+    2,
+    false,
+    "pairwise reverse-complement distance is too small"
+  ],
+  [
+    "distinct words too close",
+    "direct-distance.json",
+    2,
+    false,
+    "pairwise Hamming distance is too small"
+  ]
+]

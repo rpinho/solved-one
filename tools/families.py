@@ -186,6 +186,16 @@ FAMILIES = {
         "Hoang and colleagues reported the benchmark scores.",
         "Each problem page credits the alignment deposit and links to its data attribution.",
     ),
+    "dna-gc-rc": Family(
+        "Constant-GC reverse-complement DNA codes",
+        "Maximize the size of a quaternary code with the specified length and GC count. "
+        "Distinct words and every word paired with any reverse complement must meet "
+        "the minimum Hamming distance.",
+        "[King's definition](https://doi.org/10.37236/1726) · "
+        "[Gaborit and King's bounds table](https://rambutan.umassmed.edu/king/dnacodes.html)",
+        "Problem pages credit the researchers who published each lower bound.",
+        "Each problem page identifies the published threshold and credits the separate certificate.",
+    ),
     "golomb-ruler": Family(
         "Golomb rulers",
         "Minimize the span of an integer ruler with N marks and no repeated distances.",
