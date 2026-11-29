@@ -52,13 +52,15 @@ def test_problem_metadata_preview_and_safe_agent_brief():
     assert "(best/" not in brief and "href=\"../../verify/#erdos-142\"" in page
 
 
-def test_evidence_distinguishes_withheld_paused_pending_and_upstream_prs():
+def test_evidence_distinguishes_withheld_paused_pending_and_upstream_prs(monkeypatch):
+    import details
+    monkeypatch.setitem(details.PAUSED, "paused-example", "paused for the test")
     orig = Origin("abc", 0)
     replay = Replay("def", "12", {"controls": ("34", "failure")}, {"abc", "def"})
     rec = dict(holder="Author", extension="json")
     assert result_status("x", rec, orig, replay) == "Control replay: failure"
     assert "withheld" in result_status("x", dict(rec, certificate="withheld"), orig, replay)
-    assert "paused" in result_status("perceval-probabilities", rec, orig, replay)
+    assert "paused" in result_status("paused-example", rec, orig, replay)
     assert "Submissions checked" in result_status("x", rec, orig, Replay())
     links = evidence("x", rec, orig, {}, replay, "[Upstream](https://github.com/source/math/pull/83)")
     assert "/runs/12/job/34" in links and "math PR #83" in links
