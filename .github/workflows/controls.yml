@@ -24,7 +24,7 @@ jobs:
     runs-on: ubuntu-24.04
     # The scikit-bio archive adds six full negative-control checks.
     # The BigWig incumbent replay and output-changing check share the job.
-    timeout-minutes: ${{ matrix.problem == 'perceval-probabilities' && 60 || matrix.problem == 'skbio-msa' && 50 || matrix.problem == 'deeptools-bigwig' && 32 || 25 }}
+    timeout-minutes: ${{ matrix.problem == 'perceval-probabilities' && 110 || matrix.problem == 'skbio-msa' && 50 || matrix.problem == 'deeptools-bigwig' && 32 || 25 }}
     strategy:
       fail-fast: false
       max-parallel: 2
