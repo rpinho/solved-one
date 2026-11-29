@@ -82,13 +82,16 @@ def test_main_like_branch_receives_its_own_status():
     assert api.calls[-1] == ("POST", f"repos/{REPO}/statuses/{HEAD}")
 
 
-@pytest.mark.parametrize("slug", ["pybedtools-bam-count", "skbio-msa"])
+@pytest.mark.parametrize("slug", ["perceval-probabilities", "pybedtools-bam-count", "skbio-msa"])
 def test_software_records_enter_verification(slug):
     path = PATH.replace("erdos-142", slug).replace(".json", ".patch")
     assert ci.submission_problem(path, "contributor", BASE).name == slug
 
 
-def test_perceval_paused():
+def test_paused_problem_refused(monkeypatch):
+    from ci import PAUSED
+
+    monkeypatch.setitem(PAUSED, "perceval-probabilities", "paused for testing")
     path = PATH.replace("erdos-142", "perceval-probabilities").replace(".json", ".patch")
-    with pytest.raises(ci.Refused, match="Perceval records are paused"):
+    with pytest.raises(ci.Refused, match="paused for testing"):
         ci.submission_problem(path, "contributor", BASE)

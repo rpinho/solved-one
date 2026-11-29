@@ -220,12 +220,7 @@ def accepted(result):
     return receipt
 
 
-PAUSED = {
-    "perceval-probabilities": (
-        "Perceval records are paused: on the hosted runner the current best measures below the 1.05x margin "
-        "against the pin because import and setup dominate each sample (see CHANGELOG.md)"
-    ),
-}
+PAUSED = {}
 
 
 def submission_problem(path, author, base):
