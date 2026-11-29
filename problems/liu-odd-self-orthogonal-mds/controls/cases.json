@@ -1,0 +1,44 @@
+[
+  [
+    "symmetric-copy",
+    "symmetric-copy.json",
+    1,
+    false,
+    "singular maximal minor"
+  ],
+  [
+    "mds-but-not-self-orthogonal",
+    "mds-but-not-self-orthogonal.json",
+    1,
+    false,
+    "Gram"
+  ],
+  [
+    "zero-matrix",
+    "zero-matrix.json",
+    1,
+    false,
+    "singular maximal minor"
+  ],
+  [
+    "reducible-modulus",
+    "reducible-modulus.json",
+    2,
+    false,
+    "reducible"
+  ],
+  [
+    "wrong-columns",
+    "wrong-columns.json",
+    2,
+    false,
+    "expected 6 columns"
+  ],
+  [
+    "bad-json",
+    "bad-json.json",
+    2,
+    false,
+    "Invalid certificate"
+  ]
+]
