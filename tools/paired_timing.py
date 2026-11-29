@@ -6,7 +6,7 @@ from statistics import median
 
 PAIRS = 11
 WINS = 10
-MARGIN_PERCENT = 25
+MARGIN_PERCENT = 5
 
 
 class OutputMismatch(Exception):

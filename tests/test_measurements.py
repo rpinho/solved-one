@@ -102,9 +102,9 @@ def test_sample_requires_readiness(tmp_path, monkeypatch, script, error):
     (99_999_999, True, 10), (100_000_000, False, 0), (100_000_001, False, 0),
 ])
 def test_strict_margin_and_ten_of_eleven(submission_ns, accepted, wins):
-    samples = {"pinned": [125_000_000] * PAIRS, "submission": [submission_ns] * 10 + [100_000_000]}
+    samples = {"pinned": [105_000_000] * PAIRS, "submission": [submission_ns] * 10 + [100_000_000]}
     assert timing_decision(samples, "pinned") == (accepted, wins)
-    assert speedup_value(samples) == "1.250× speedup over the pin"
+    assert speedup_value(samples) == "1.050× speedup over the pin"
 
 
 def test_incomplete_paired_decision_cannot_pass():

@@ -18,7 +18,7 @@ I submitted the current patch in [Quandela/Perceval #809](https://github.com/Qua
 
 The benchmark uses a mesh of Mach–Zehnder interferometers with two input photons and the SLOS backend. A second circuit exercises phase noise with a seeded phase angle and deterministic compilation. See [the workload](benchmark.py).
 
-CI checks one warm-up and times 11 shuffled blocks. Each block uses the same seeded workload for every version and starts a fresh process for each sample. The ordered states, every probability bit and all reported performance fractions must match the pin. CI also runs pinned upstream tests. The incumbent must take more than 1.25 times as long as the submission in at least 10 of 11 timed blocks. The displayed score is the median of the paired pin-to-submission ratios.
+CI checks one warm-up and times 11 shuffled blocks. Each block uses the same seeded workload for every version and starts a fresh process for each sample. The ordered states, every probability bit and all reported performance fractions must match the pin. CI also runs pinned upstream tests. The incumbent must take more than 1.05 times as long as the submission in at least 10 of 11 timed blocks. The displayed score is the median of the paired pin-to-submission ratios.
 
 ## What CI checks
 

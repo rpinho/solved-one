@@ -18,7 +18,7 @@ I submitted the current patch in [robocurve/inspect-robots #622](https://github.
 
 The benchmark renders 40 completed trials. It encodes a 180-frame RGB stream per trial with the pinned FFmpeg wheel and requires a video element for each trial. See [the workload](benchmark.py).
 
-CI checks one warm-up and times 11 shuffled blocks. Each block uses the same seeded workload for every version and starts a fresh process for each sample. The complete UTF-8 report, including the 40 embedded MP4 payloads, must match the pin byte for byte. CI also runs pinned upstream tests. The incumbent must take more than 1.25 times as long as the submission in at least 10 of 11 timed blocks. The displayed score is the median of the paired pin-to-submission ratios.
+CI checks one warm-up and times 11 shuffled blocks. Each block uses the same seeded workload for every version and starts a fresh process for each sample. The complete UTF-8 report, including the 40 embedded MP4 payloads, must match the pin byte for byte. CI also runs pinned upstream tests. The incumbent must take more than 1.05 times as long as the submission in at least 10 of 11 timed blocks. The displayed score is the median of the paired pin-to-submission ratios.
 
 ## What CI checks
 

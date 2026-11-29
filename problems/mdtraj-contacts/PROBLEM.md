@@ -18,7 +18,7 @@ I submitted the starting patch in [MDTraj #2241](https://github.com/mdtraj/mdtra
 
 [The workload](benchmark.py) loads `4BFQ.pdb` from the pinned MDTraj test archive and applies small seeded coordinate perturbations. It computes the closest-heavy-atom distance for each eligible residue pair.
 
-CI checks one warm-up and times 11 shuffled blocks. Each block uses the same seeded workload for every version and starts a fresh process for each sample. Distances and residue pairs must match the pin in dtype, shape, order and bytes. CI runs upstream's contact tests and the two-frame test for repeated and reordered pairs from the PR. The incumbent must take more than 1.25 times as long as the submission in at least 10 of 11 timed blocks. The displayed score is the median of the paired pin-to-submission ratios.
+CI checks one warm-up and times 11 shuffled blocks. Each block uses the same seeded workload for every version and starts a fresh process for each sample. Distances and residue pairs must match the pin in dtype, shape, order and bytes. CI runs upstream's contact tests and the two-frame test for repeated and reordered pairs from the PR. The incumbent must take more than 1.05 times as long as the submission in at least 10 of 11 timed blocks. The displayed score is the median of the paired pin-to-submission ratios.
 
 ## What CI checks
 

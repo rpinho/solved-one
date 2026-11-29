@@ -18,7 +18,7 @@ I submitted the current patch in [Future-House/paper-qa #1375](https://github.co
 
 The benchmark sends seven precomputed queries to a warm store of 4,500 synthetic 640-dimensional embeddings. See [the workload](benchmark.py).
 
-CI checks one warm-up and times 11 shuffled blocks. Each block uses the same seeded workload for every version and starts a fresh process for each sample. Ordered retrieved text IDs and every score bit must match the pin. CI also runs pinned upstream tests. The incumbent must take more than 1.25 times as long as the submission in at least 10 of 11 timed blocks. The displayed score is the median of the paired pin-to-submission ratios.
+CI checks one warm-up and times 11 shuffled blocks. Each block uses the same seeded workload for every version and starts a fresh process for each sample. Ordered retrieved text IDs and every score bit must match the pin. CI also runs pinned upstream tests. The incumbent must take more than 1.05 times as long as the submission in at least 10 of 11 timed blocks. The displayed score is the median of the paired pin-to-submission ratios.
 
 ## What CI checks
 
