@@ -1,27 +1,32 @@
 #!/usr/bin/env python3
 """Render the current Solved One standings as a 1200 by 675 social card."""
 import argparse
+from functools import lru_cache
 from pathlib import Path
 
 from leaderboard import open_problem, ranked, record_origins, standings
 from problem_records import ROOT, SITE, records
 
 
-def render(path, index, origins, board):
-    from PIL import Image, ImageDraw, ImageFont
+# Use the Helvetica/Arial family and paper/ink palette of record_card.svg_card.
+@lru_cache(maxsize=256)
+def font(size, bold=False):
+    from PIL import ImageFont
 
-    # Use the Helvetica/Arial family and paper/ink palette of record_card.svg_card.
-    def font(size, bold=False):
-        face = "Bold" if bold else "Regular"
-        files = (f"/System/Library/Fonts/Supplemental/Arial{' Bold' if bold else ''}.ttf",
-                 f"/usr/share/fonts/truetype/liberation2/LiberationSans-{face}.ttf",
-                 f"DejaVuSans{'-Bold' if bold else ''}.ttf")
-        for file in files:
-            try:
-                return ImageFont.truetype(file, size)
-            except OSError:
-                continue
-        return ImageFont.load_default(size=size)
+    face = "Bold" if bold else "Regular"
+    files = (f"/System/Library/Fonts/Supplemental/Arial{' Bold' if bold else ''}.ttf",
+             f"/usr/share/fonts/truetype/liberation2/LiberationSans-{face}.ttf",
+             f"DejaVuSans{'-Bold' if bold else ''}.ttf")
+    for file in files:
+        try:
+            return ImageFont.truetype(file, size)
+        except OSError:
+            continue
+    return ImageFont.load_default(size=size)
+
+
+def render(path, index, origins, board):
+    from PIL import Image, ImageDraw
 
     image = Image.new("RGB", (1200, 675), "#f5f3eb")
     draw = ImageDraw.Draw(image)
