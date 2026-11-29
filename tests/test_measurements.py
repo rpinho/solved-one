@@ -41,14 +41,61 @@ def test_container_stdout_cannot_set_timing_or_digest(tmp_path, monkeypatch, rep
         with ZipFile(work / "outputs.zip", "w") as output:
             output.writestr("result", b"result bytes")
         stdout = json.dumps({"ns": reported_duration, "hashes": {"result": reported_digest}})
-        return CompletedProcess(args, 0, stdout.encode(), b"")
+        return CompletedProcess(args, 0, stdout.encode(), b""), 500
 
-    ticks = iter([100, 600])
-    monkeypatch.setattr(patch_check, "monotonic_ns", lambda: next(ticks))
     monkeypatch.setattr(patch_check, "run", run)
     duration, hashes = patch_check.benchmark(tmp_path, (tmp_path, None), work, "image", 15, seed=b"0" * 16)
     assert duration == 500
     assert hashes == {"result": sha256(b"result bytes").hexdigest()}
+
+
+def test_host_clock_starts_at_seed_release_and_ends_after_worker_exit(tmp_path, monkeypatch):
+    import patch_check
+
+    ready = tmp_path / "ready"
+    finished = tmp_path / "finished"
+    runtime = tmp_path / "runtime.py"
+    runtime.write_text(r"""
+from pathlib import Path
+import sys
+ready, finished = map(Path, sys.argv[-2:])
+ready.touch()
+sys.stdout.buffer.write(b"\x01")
+sys.stdout.buffer.flush()
+seed = sys.stdin.buffer.read()
+assert len(seed) == 16
+finished.write_bytes(seed)
+print('{"ns": 1}')
+""")
+    monkeypatch.setattr(patch_check, "RUNTIME", runtime)
+    ticks = iter([100, 600])
+
+    def clock():
+        assert ready.exists()
+        tick = next(ticks)
+        assert finished.exists() == (tick == 600)
+        return tick
+
+    monkeypatch.setattr(patch_check, "monotonic_ns", clock)
+    seed = bytes(range(16))
+    result, duration = patch_check.run([str(ready), str(finished)], None, 15, seed=seed)
+    assert duration == 500
+    assert finished.read_bytes() == seed
+    assert result.stdout == b'{"ns": 1}\n'
+
+
+@pytest.mark.parametrize(("script", "error"), [
+    ("pass", "missing benchmark timing"),
+    ("print('premature stdout', flush=True)", "invalid benchmark readiness signal"),
+])
+def test_sample_requires_readiness(tmp_path, monkeypatch, script, error):
+    import patch_check
+
+    runtime = tmp_path / "runtime.py"
+    runtime.write_text(script)
+    monkeypatch.setattr(patch_check, "RUNTIME", runtime)
+    with pytest.raises(CheckError, match=error):
+        patch_check.run([], None, 15, seed=bytes(16))
 
 
 @pytest.mark.parametrize(("submission_ns", "accepted", "wins"), [

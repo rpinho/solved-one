@@ -38,6 +38,10 @@ def run_sample(suite, benchmark, installed, work, seed, output_file):
 
 
 def read_seed():
+    # The host times from releasing the seed. Reach this barrier before
+    # loading the workload or any candidate modules.
+    sys.stdout.buffer.write(b"\x01")
+    sys.stdout.buffer.flush()
     seed = sys.stdin.buffer.read(16)
     if len(seed) != 16:
         raise ValueError("expected a 128-bit workload seed")

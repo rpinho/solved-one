@@ -144,15 +144,20 @@ def run(command, image, timeout, binds=(), *, build=False, seed=None):
     stdin = subprocess.DEVNULL if seed is None else subprocess.PIPE
     with subprocess.Popen(command, stdin=stdin, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
                           start_new_session=not image, env=env) as worker:
+        started_ns = None
+
+        def release(chunk):
+            nonlocal started_ns
+            if chunk != b"\x01":
+                raise CheckError("invalid benchmark readiness signal")
+            started_ns = monotonic_ns()
+            worker.stdin.write(seed)
+            worker.stdin.close()
+
         try:
-            if seed is not None:
-                try:
-                    worker.stdin.write(seed)
-                    worker.stdin.close()
-                except BrokenPipeError:
-                    pass  # Report the child's real exit and bounded diagnostics below.
-            stdout, stderr = bounded_output(worker, timeout)
-        except (OutputLimit, subprocess.TimeoutExpired, KeyboardInterrupt):
+            stdout, stderr = bounded_output(worker, timeout, first_stdout=release if seed is not None else None)
+            elapsed_ns = monotonic_ns() - started_ns if started_ns is not None else None
+        except (CheckError, OSError, OutputLimit, subprocess.TimeoutExpired, KeyboardInterrupt):
             if image:
                 subprocess.run(["docker", "rm", "-f", name], capture_output=True, timeout=10)
             else:
@@ -165,7 +170,9 @@ def run(command, image, timeout, binds=(), *, build=False, seed=None):
             raise
     if worker.returncode:
         raise CheckError("build or benchmark failed: " + stderr.decode(errors="replace")[-3500:])
-    return subprocess.CompletedProcess(command, worker.returncode, stdout, stderr)
+    if seed is not None and (elapsed_ns is None or elapsed_ns <= 0):
+        raise CheckError("missing benchmark timing")
+    return subprocess.CompletedProcess(command, worker.returncode, stdout, stderr), elapsed_ns
 
 
 def build(problem, mode, source, installed, work, image, timeout):
@@ -240,11 +247,9 @@ def benchmark(problem, installation, work, image, timeout, *, seed=None):
             output_file.chmod(0o666)
             binds += mount(output_file, "/outputs.zip", writable=True)
         args.append("/outputs.zip" if image else str(output_file))
-        started_ns = monotonic_ns()
-        run(args, image, timeout, binds, seed=seed)
-        elapsed_ns = monotonic_ns() - started_ns
+        _, elapsed_ns = run(args, image, timeout, binds, seed=seed)
         return elapsed_ns, hash_outputs(output_file)
-    proc = run(args, image, timeout, binds)
+    proc, _ = run(args, image, timeout, binds)
     result = parse_tests(proc.stdout)
     if any(counts["exit"] for counts in result.values()):
         print(proc.stderr.decode(errors="replace")[-2800:], file=sys.stderr)
