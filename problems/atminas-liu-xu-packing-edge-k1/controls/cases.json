@@ -1,0 +1,37 @@
+[
+  [
+    "symmetric-copy",
+    "symmetric-copy.json",
+    1,
+    false,
+    "packing"
+  ],
+  [
+    "edgeless",
+    "edgeless.json",
+    1,
+    false,
+    "packing"
+  ],
+  [
+    "high-degree",
+    "high-degree.json",
+    2,
+    false,
+    "maximum degree"
+  ],
+  [
+    "repeated-edge",
+    "repeated-edge.json",
+    2,
+    false,
+    "repeated edge"
+  ],
+  [
+    "bad-json",
+    "bad-json.json",
+    2,
+    false,
+    "Invalid certificate"
+  ]
+]

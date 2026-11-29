@@ -28,6 +28,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | --- | --- | --- | --- |
 | 3D Ising spin-glass ground-state search | 2 instances | [Zhang and Kamenev's benchmark](https://doi.org/10.5281/zenodo.16547191) ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) | [Family](families/ising-spin-glass.md) |
 | Alsinai–Ahmed Hamiltonian detour bound | No counterexample through order 10 | @rpinho (round-2 sweep) | [Problem](problems/alsinai-ahmed-hamiltonian-detour/PROBLEM.md) |
+| Atminas–Liu–Xu packing edge-colouring threshold k₁ | 15 ≤ k₁ ≤ 17 | Aistis Atminas, Xujun Liu and Zihui Xu | [Problem](problems/atminas-liu-xu-packing-edge-k1/PROBLEM.md) |
 | Banerjee–Smoot Conjecture 6.1, part 1 | 3000360 | @AmirMakir | [Problem](problems/banerjee-smoot-conj61-part-1/PROBLEM.md) |
 | Banerjee–Smoot Conjecture 6.1, part 2 | 3000400 | @AmirMakir | [Problem](problems/banerjee-smoot-conj61-part-2/PROBLEM.md) |
 | Covering designs | 200 instances | [La Jolla Coverings Repository](https://doi.org/10.5281/zenodo.24119701) by Daniel M. Gordon ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) | [Family](families/covering-design.md) |
