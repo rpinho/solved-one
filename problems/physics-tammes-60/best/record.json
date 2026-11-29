@@ -1,0 +1,19 @@
+{
+  "name": "Tammes problem · 60 points",
+  "value": "max cosine ≤ 0.889473567590",
+  "holder": "D. A. Kottwitz",
+  "extension": "json",
+  "active": null,
+  "improvements": [],
+  "family": "tammes",
+  "params": {
+    "N": 60
+  },
+  "source": "https://spherical-codes.org/code/3/60",
+  "data_licence": "withheld (spherical-code coordinate redistribution licence unconfirmed)",
+  "certificate": "withheld",
+  "objective": {
+    "sense": "min",
+    "threshold": "0.889473567590"
+  }
+}

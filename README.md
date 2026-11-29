@@ -110,6 +110,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Speed up warm PaperQA retrieval | 105.356× speedup over the pin | @rpinho | [Problem](problems/paperqa-retrieval/PROBLEM.md) |
 | Spherical codes | 55 instances | [Cohn's spherical codes](https://spherical-codes.org/) · [Sloane's archive](https://neilsloane.com/packings/) | [Family](families/spherical-code.md) |
 | Supkar–Yaddanapudi chromatic coefficient | 11020 | @rpinho | [Problem](problems/supkar-yaddanapudi-gamma/PROBLEM.md) |
+| Tammes problem | 2 instances | [Cohn's spherical codes](https://spherical-codes.org/) · [Kottwitz](https://doi.org/10.1107/S0108767390011370) | [Family](families/tammes.md) |
 | Tao C1a – Sidon autocorrelation constant | C1a ≤ 1.5027434868 | Atris Labs | [Problem](problems/c1a-sidon-autocorrelation/PROBLEM.md) |
 | Tao C1c – Barnard–Steinerberger autocorrelation constant | C1c ≥ 0.410378195722515456620 | @SeanSagait | [Problem](problems/c1c-barnard-steinerberger/PROBLEM.md) |
 | Tao C1d – signed autoconvolution constant | C1d ≤ 1.4513061918499* | Arhan Canli | [Problem](problems/c1d-signed-autocorrelation/PROBLEM.md) |

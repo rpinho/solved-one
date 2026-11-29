@@ -1,0 +1,30 @@
+[
+  [
+    "synthetic directions rotated and permuted",
+    "symmetry.json",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "synthetic directions at equivalent finer precision",
+    "precision-tie.json",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "coincident normalized directions",
+    "coincident.json",
+    2,
+    false,
+    "coincident normalized directions"
+  ],
+  [
+    "zero direction",
+    "zero.json",
+    2,
+    false,
+    "zero direction"
+  ]
+]

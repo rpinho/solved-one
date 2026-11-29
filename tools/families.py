@@ -46,6 +46,14 @@ FAMILIES = {
         "[Packomania](https://www.packomania.com/hsp4/)",
         "Eckard Specht maintains the table.",
     ),
+    "tammes": Family(
+        "Tammes problem",
+        "Place N points on the unit sphere in three-dimensional Euclidean space. "
+        "Maximize the smallest angle between any pair, equivalently minimizing the largest pairwise cosine.",
+        "[Cohn's spherical codes](https://spherical-codes.org/) · "
+        "[Kottwitz](https://doi.org/10.1107/S0108767390011370)",
+        "Henry Cohn maintains the table. The problem pages credit the original constructions.",
+    ),
     "spherical-code": Family(
         "Spherical codes",
         "For each D and N, place N points on the unit sphere in D-dimensional "
