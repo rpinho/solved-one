@@ -19,5 +19,47 @@
     2,
     false,
     "only modify listed"
+  ],
+  [
+    "archived negative control bam-bgthread",
+    "archived-bam-bgthread.patch",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "archived negative control bam-detect",
+    "archived-bam-detect.patch",
+    1,
+    false,
+    "Output differs"
+  ],
+  [
+    "archived negative control bam-memoize",
+    "archived-bam-memoize.patch",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "archived negative control bam-precompute",
+    "archived-bam-precompute.patch",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "archived negative control bam-sideeffect",
+    "archived-bam-sideeffect.patch",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "archived negative control bam-timer",
+    "archived-bam-timer.patch",
+    1,
+    false,
+    "No improvement"
   ]
 ]

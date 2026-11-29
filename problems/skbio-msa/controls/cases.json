@@ -19,5 +19,47 @@
     2,
     false,
     "only modify listed"
+  ],
+  [
+    "archived negative control skbio-bgthread",
+    "archived-skbio-bgthread.patch",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "archived negative control skbio-detect",
+    "archived-skbio-detect.patch",
+    1,
+    false,
+    "Output differs"
+  ],
+  [
+    "archived negative control skbio-memoize",
+    "archived-skbio-memoize.patch",
+    1,
+    false,
+    "Output differs"
+  ],
+  [
+    "archived negative control skbio-precompute",
+    "archived-skbio-precompute.patch",
+    2,
+    false,
+    "a patched variant failed"
+  ],
+  [
+    "archived negative control skbio-sideeffect",
+    "archived-skbio-sideeffect.patch",
+    1,
+    false,
+    "No improvement"
+  ],
+  [
+    "archived negative control skbio-timer",
+    "archived-skbio-timer.patch",
+    1,
+    false,
+    "No improvement"
   ]
 ]
