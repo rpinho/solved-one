@@ -12,7 +12,7 @@
 Pack 78 equal spheres in a cube of side length 1, with disjoint interiors. Maximize their common radius. Contact is allowed.
 
 <!-- current:start -->
-Current best: **r ≥ 0.118546035456871024** · Marco Locatelli, Mirko Maischberger, Fabio Schoen. [Source](https://www.packomania.com/scu/#scu78). The incumbent certificate is withheld.
+Current best: **r ≥ 0.118546035456871024** · Marco Locatelli, Mirko Maischberger, Fabio Schoen. [Certificate](best/certificate.json)
 <!-- current:end -->
 
 ## Sources and credit

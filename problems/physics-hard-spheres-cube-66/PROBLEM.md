@@ -12,7 +12,7 @@
 Pack 66 equal spheres in a cube of side length 1, with disjoint interiors. Maximize their common radius. Contact is allowed.
 
 <!-- current:start -->
-Current best: **r ≥ 0.125739648702619011** · David W. Cantrell. [Source](https://www.packomania.com/scu/#scu66). The incumbent certificate is withheld.
+Current best: **r ≥ 0.125739648702619011** · David W. Cantrell. [Certificate](best/certificate.json)
 <!-- current:end -->
 
 ## Sources and credit

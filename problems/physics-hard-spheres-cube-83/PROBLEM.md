@@ -12,7 +12,7 @@
 Pack 83 equal spheres in a cube of side length 1, with disjoint interiors. Maximize their common radius. Contact is allowed.
 
 <!-- current:start -->
-Current best: **r ≥ 0.116285160418525766** · Francesco Bagattini, Fabio Schoen and Luca Tigli. [Source](https://www.packomania.com/scu/#scu83). The incumbent certificate is withheld.
+Current best: **r ≥ 0.116285160418525766** · Francesco Bagattini, Fabio Schoen and Luca Tigli. [Certificate](best/certificate.json)
 <!-- current:end -->
 
 ## Sources and credit

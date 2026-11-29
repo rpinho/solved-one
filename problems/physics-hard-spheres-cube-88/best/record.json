@@ -3,15 +3,14 @@
   "value": "r ≥ 0.115521432463999362",
   "holder": "Eckard Specht",
   "extension": "json",
-  "active": null,
+  "active": "certificate.json",
   "improvements": [],
   "family": "hard-spheres-cube",
   "params": {
     "N": 88
   },
-  "source": "https://www.packomania.com/scu/#scu88",
-  "data_licence": "withheld",
-  "certificate": "withheld",
+  "source": "https://www.packomania.com/scu/scu88.html",
+  "data_licence": "Packomania, free use (E. Specht, email 2026-11-29)",
   "objective": {
     "sense": "max",
     "threshold": "0.115521432463999362"

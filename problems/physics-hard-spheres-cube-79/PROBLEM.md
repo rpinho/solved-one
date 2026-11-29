@@ -12,7 +12,7 @@
 Pack 79 equal spheres in a cube of side length 1, with disjoint interiors. Maximize their common radius. Contact is allowed.
 
 <!-- current:start -->
-Current best: **r ≥ 0.118014005110815108** · Marco Locatelli, Mirko Maischberger, Fabio Schoen. [Source](https://www.packomania.com/scu/#scu79). The incumbent certificate is withheld.
+Current best: **r ≥ 0.118014005110815108** · Marco Locatelli, Mirko Maischberger, Fabio Schoen. [Certificate](best/certificate.json)
 <!-- current:end -->
 
 ## Sources and credit

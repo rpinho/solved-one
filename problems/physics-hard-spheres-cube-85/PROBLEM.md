@@ -12,7 +12,7 @@
 Pack 85 equal spheres in a cube of side length 1, with disjoint interiors. Maximize their common radius. Contact is allowed.
 
 <!-- current:start -->
-Current best: **r ≥ 0.116283622527000000** · WenQi Huang, Liang Yu. [Source](https://www.packomania.com/scu/#scu85). The incumbent certificate is withheld.
+Current best: **r ≥ 0.116283622527000000** · WenQi Huang, Liang Yu. [Certificate](best/certificate.json)
 <!-- current:end -->
 
 ## Sources and credit

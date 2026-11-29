@@ -12,7 +12,7 @@
 Pack 88 equal spheres in a cube of side length 1, with disjoint interiors. Maximize their common radius. Contact is allowed.
 
 <!-- current:start -->
-Current best: **r ≥ 0.115521432463999362** · Eckard Specht. [Source](https://www.packomania.com/scu/#scu88). The incumbent certificate is withheld.
+Current best: **r ≥ 0.115521432463999362** · Eckard Specht. [Certificate](best/certificate.json)
 <!-- current:end -->
 
 ## Sources and credit

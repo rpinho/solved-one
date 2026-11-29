@@ -3,15 +3,14 @@
   "value": "r ≥ 0.121321447243515996",
   "holder": "David W. Cantrell",
   "extension": "json",
-  "active": null,
+  "active": "certificate.json",
   "improvements": [],
   "family": "hard-spheres-cube",
   "params": {
     "N": 75
   },
-  "source": "https://www.packomania.com/scu/#scu75",
-  "data_licence": "withheld",
-  "certificate": "withheld",
+  "source": "https://www.packomania.com/scu/scu75.html",
+  "data_licence": "Packomania, free use (E. Specht, email 2026-11-29)",
   "objective": {
     "sense": "max",
     "threshold": "0.121321447243515996"

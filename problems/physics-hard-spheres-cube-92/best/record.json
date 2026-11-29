@@ -3,15 +3,14 @@
   "value": "r ≥ 0.112501402436547280",
   "holder": "Marco Locatelli, Mirko Maischberger, Fabio Schoen",
   "extension": "json",
-  "active": null,
+  "active": "certificate.json",
   "improvements": [],
   "family": "hard-spheres-cube",
   "params": {
     "N": 92
   },
-  "source": "https://www.packomania.com/scu/#scu92",
-  "data_licence": "withheld",
-  "certificate": "withheld",
+  "source": "https://www.packomania.com/scu/scu92.html",
+  "data_licence": "Packomania, free use (E. Specht, email 2026-11-29)",
   "objective": {
     "sense": "max",
     "threshold": "0.112501402436547280"

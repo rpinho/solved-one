@@ -3,15 +3,14 @@
   "value": "r ≥ 0.116283622527000000",
   "holder": "WenQi Huang, Liang Yu",
   "extension": "json",
-  "active": null,
+  "active": "certificate.json",
   "improvements": [],
   "family": "hard-spheres-cube",
   "params": {
     "N": 85
   },
-  "source": "https://www.packomania.com/scu/#scu85",
-  "data_licence": "withheld",
-  "certificate": "withheld",
+  "source": "https://www.packomania.com/scu/scu85.html",
+  "data_licence": "Packomania, free use (E. Specht, email 2026-11-29)",
   "objective": {
     "sense": "max",
     "threshold": "0.116283622527000000"
