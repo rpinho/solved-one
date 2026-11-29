@@ -83,7 +83,6 @@ def test_main_like_branch_receives_its_own_status():
 
 
 @pytest.mark.parametrize("slug", ["pybedtools-bam-count", "skbio-msa"])
-def test_software_records_paused(slug):
+def test_software_records_enter_verification(slug):
     path = PATH.replace("erdos-142", slug).replace(".json", ".patch")
-    with pytest.raises(ci.Refused, match="software records are paused"):
-        ci.submission_problem(path, "contributor", BASE)
+    assert ci.submission_problem(path, "contributor", BASE).name == slug

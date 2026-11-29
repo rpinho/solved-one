@@ -220,14 +220,8 @@ def accepted(result):
     return receipt
 
 
-SOFTWARE_PAUSED = ("software records are paused: a red-team found benchmark-aware patches the speed check "
-                   "accepted, and the fix is not yet confirmed on hosted CI (see CHANGELOG.md)")
-
-
 def submission_problem(path, author, base):
     problem, _ = problem_info(path, author)
-    if (problem / "source.json").is_file():
-        raise Refused(SOFTWARE_PAUSED)
     if (problem / "best" / Path(path).name).exists():
         raise Refused("that submission number has already been used")
     if git(ROOT, "ls-tree", "-r", "-z", base, "--", f"submissions/{problem.name}/"):
