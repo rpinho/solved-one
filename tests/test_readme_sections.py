@@ -22,3 +22,15 @@ def test_long_tail_rows_leave_the_main_table():
     assert len(tail_links) == 20
     for link in tail_links:
         assert link not in main
+
+
+def test_badges_only_in_header_and_start_here():
+    from problem_records import ROOT
+    text = (ROOT / "README.md").read_text()
+    header, rest = text.split("<!-- badges:end -->")
+    start, rest = rest.split("<!-- start:end -->")
+    endpoint = f"https://img.shields.io/endpoint?url={readme_table.SITE}badges/"
+    assert header.count(endpoint) == 2
+    assert set(slug for slug, _ in readme_table.START_HERE) == {
+        part.split(".json)", 1)[0] for part in start.split(endpoint)[1:]}
+    assert endpoint not in rest

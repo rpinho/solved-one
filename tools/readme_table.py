@@ -4,7 +4,7 @@
 import argparse
 
 from families import FAMILIES, group_records
-from problem_records import ROOT, holder_text, markdown_row, natural, records
+from problem_records import ROOT, SITE, holder_text, markdown_row, natural, records
 
 START, END = "<!-- problems:start -->", "<!-- problems:end -->"
 
@@ -55,11 +55,17 @@ def table(problem_records):
     return render(rows), len(rows)
 
 
+def badge(slug, alt, target):
+    endpoint = f"https://img.shields.io/endpoint?url={SITE}badges/{slug}.json"
+    return f"[![{alt}]({endpoint})]({target})"
+
+
 def start_here(problem_records):
     rows = []
     for slug, what in START_HERE:
         record = problem_records[slug]
-        rows.append((f"[{record['name']}](problems/{slug}/PROBLEM.md)", what, record["value"],
+        rows.append((f"[{record['name']}](problems/{slug}/PROBLEM.md)", what,
+                     badge(slug, record["value"], f"{SITE}problems.html#{slug}"),
                      f"`submissions/{slug}/<github-handle>-<n>.{record['extension']}`"))
     return render(rows, ("Problem", "What it is", "Current best", "File to send"))
 
@@ -77,6 +83,10 @@ def replace_block(text, block, replacement):
 
 
 def render_readme(text, problem_records):
+    badges = (badge("records-held", "Records held", SITE) + " "
+              + badge("checked", "Submissions checked by CI", "#how-i-prevent-cheating")
+              + f" · [Leaderboard]({SITE})")
+    text = replace_block(text, "badges", badges)
     text = replace_block(text, "start", start_here(problem_records))
     text = replace_block(text, "problems", table(problem_records)[0])
     return replace_block(text, "longtail", tail_table(problem_records))
