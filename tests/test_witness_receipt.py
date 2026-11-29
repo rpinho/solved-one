@@ -10,19 +10,19 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 import ci
 
 
-def test_baseline_reports_the_fact_proved_by_the_sparse_half_fixture():
-    problem = ci.ROOT / "problems/erdos-128-sparse-half"
+def test_baseline_reports_the_fact_proved_by_the_strong_edge_colouring_fixture():
+    problem = ci.ROOT / "problems/erdos-149-strong-edge-colouring"
     witness = problem / "best/certificate.json"
     data = json.loads(witness.read_text())
     n = data["n"]
     edges = {frozenset(edge) for edge in data["edges"]}
-    minimum_half_edges = min(
-        sum(frozenset(pair) in edges for pair in combinations(half, 2))
-        for half in combinations(range(n), n // 2)
-    )
-    assert 50 * minimum_half_edges == n * n
+    maximum_degree = max(sum(vertex in edge for edge in edges) for vertex in range(n))
+    # Every pair of edges conflicts, so each edge needs its own colour.
+    for first, second in combinations(edges, 2):
+        assert first & second or any(frozenset((u, v)) in edges for u in first for v in second)
+    assert (maximum_degree, len(edges)) == (4, 20)
     settles, detail = runpy.run_path(str(problem / "verify.py"))["evaluate"](data)
-    assert not settles and detail == "minimum half density 1/50"
+    assert not settles and detail == "maximum degree 4, strong chromatic index 20"
 
 
 def test_shadow_receipt_scopes_the_inequality_to_the_finite_family():

@@ -2,12 +2,17 @@
 
 ## 2026-11-29
 
-- Removed 5 problems that Left to Solve already lists, so there is one home for each problem. Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+- Removed 10 problems that Left to Solve already lists, so there is one home for each problem. Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
   - `erdos-137-powerful-product` → [Erdos137.erdos_137](https://lefttosolve.com/p/Erdos137.erdos_137)
   - `erdos-7-odd-cover` → [Erdos7.erdos_7](https://lefttosolve.com/p/Erdos7.erdos_7)
   - `oeis-a262941-existence` → [oeis-a262941](https://lefttosolve.com/p/oeis-a262941)
   - `oeis-a270559-existence` → [oeis-a270559](https://lefttosolve.com/p/oeis-a270559)
   - `oeis-a350012-existence` → [oeis-a350012](https://lefttosolve.com/p/oeis-a350012)
+  - `erdos-128-sparse-half` → [Erdos128.erdos_128](https://lefttosolve.com/p/Erdos128.erdos_128)
+  - `c25a-mahler-volume` → [wpc-mahler-conjecture](https://lefttosolve.com/p/wpc-mahler-conjecture)
+  - `c40a-lehmer-measure` → [LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.best](https://lefttosolve.com/p/LehmerMahlerMeasureProblem.lehmer_mahler_measure_problem.variants.best)
+  - `c6a-union-closed` → [Constant6a.c6a_upper_bound_improved](https://lefttosolve.com/p/Constant6a.c6a_upper_bound_improved)
+  - `c78a-thrackle` → [wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices](https://lefttosolve.com/p/wp-conway-s-thrackle-conjecture-that-thrackles-cannot-have-more-edges-than-vertices)
 
 - Packomania data, free use, per E. Specht by email 2026-11-29. Added 62 coordinate certificates, each passing its problem's checker at the stated record radius. [65 lower-scoring coordinate files](FLAGGED.md) are listed with their checker output.
 - Perceval records are paused. On the hosted runner the current best measures about 1.04× against the pin, below the 1.05× margin, because importing Perceval and building the circuit take about 2 s per sample and the timed work about 80 ms. Perceval submissions are refused and its current-best timing control is skipped; its refusal controls still run. The 3.943× record stays as published. It reopens with more repetitions per sample once hosted CI minutes are back.

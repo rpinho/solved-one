@@ -119,9 +119,9 @@
     "No improvement"
   ],
   [
-    "c25a-mahler-volume",
-    "c25a-mahler-volume",
-    "problems/c25a-mahler-volume/best/certificate.json",
+    "c29a-kissing-five-baseline",
+    "c29a-kissing-five",
+    "problems/c29a-kissing-five/best/certificate.json",
     1,
     "No improvement"
   ],
@@ -168,9 +168,9 @@
     "duplicate atom"
   ],
   [
-    "c40a-lehmer-measure",
-    "c40a-lehmer-measure",
-    "problems/c40a-lehmer-measure/best/certificate.json",
+    "pratt-perfect-power-progressions-baseline",
+    "pratt-perfect-power-progressions",
+    "problems/pratt-perfect-power-progressions/best/certificate.json",
     1,
     "No improvement"
   ],
@@ -210,11 +210,11 @@
     "unexpected certificate fields"
   ],
   [
-    "c6a-union-closed",
-    "c6a-union-closed",
-    "problems/c6a-union-closed/controls/missing-union.json",
+    "c49-sunflower-planted-sunflower",
+    "c49-sunflower",
+    "problems/c49-sunflower/controls/sunflower.json",
     2,
-    "not union-closed"
+    "contains a sunflower"
   ],
   [
     "c73a-flatness-three",
@@ -231,11 +231,11 @@
     "degree is not two"
   ],
   [
-    "c78a-thrackle",
-    "c78a-thrackle",
-    "problems/c78a-thrackle/controls/loop.json",
+    "erdos-149-strong-edge-colouring-self-loop",
+    "erdos-149-strong-edge-colouring",
+    "problems/erdos-149-strong-edge-colouring/controls/self-loop.json",
     2,
-    "loop edge"
+    "loop or repeated edge"
   ],
   [
     "code-gf5-128-14",
@@ -336,18 +336,18 @@
     "No improvement"
   ],
   [
-    "erdos-128-sparse-half",
-    "erdos-128-sparse-half",
-    "problems/erdos-128-sparse-half/controls/duplicate-edge.json",
+    "atminas-liu-xu-packing-edge-k1-repeated-edge",
+    "atminas-liu-xu-packing-edge-k1",
+    "problems/atminas-liu-xu-packing-edge-k1/controls/repeated-edge.json",
     2,
     "repeated edge"
   ],
   [
-    "erdos-128-sparse-half-baseline",
-    "erdos-128-sparse-half",
-    "problems/erdos-128-sparse-half/best/certificate.json",
+    "atminas-liu-xu-packing-edge-k1-baseline",
+    "atminas-liu-xu-packing-edge-k1",
+    "problems/atminas-liu-xu-packing-edge-k1/best/certificate.json",
     1,
-    "minimum half density 1/50"
+    "A packing with one matching and at most sixteen induced matchings exists"
   ],
   [
     "erdos-142",

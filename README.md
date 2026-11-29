@@ -15,7 +15,6 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | --- | --- | --- | --- |
 | [Erdős #142 – progression-free sets](problems/erdos-142/PROBLEM.md) | Largest subsets of 1..N with no k-term arithmetic progression | [![r_5(117) ≥ 68](https://img.shields.io/endpoint?url=https://rpinho.github.io/solved-one/badges/erdos-142.json)](https://rpinho.github.io/solved-one/problems.html#erdos-142) | `submissions/erdos-142/<github-handle>-<n>.json` |
 | [Erdős #36, minimum overlap upper bound](problems/erdos-36-upper/PROBLEM.md) | Erdős minimum overlap problem, upper bound | [![477745309083403621075297261602751/1254400000000000000000000000000000](https://img.shields.io/endpoint?url=https://rpinho.github.io/solved-one/badges/erdos-36-upper.json)](https://rpinho.github.io/solved-one/problems.html#erdos-36-upper) | `submissions/erdos-36-upper/<github-handle>-<n>.json` |
-| [Erdős #128, sparse halves in triangle-free graphs](problems/erdos-128-sparse-half/PROBLEM.md) | Find a triangle-free graph with no sparse half | [![1/50 attained by the doubled five-cycle](https://img.shields.io/endpoint?url=https://rpinho.github.io/solved-one/badges/erdos-128-sparse-half.json)](https://rpinho.github.io/solved-one/problems.html#erdos-128-sparse-half) | `submissions/erdos-128-sparse-half/<github-handle>-<n>.json` |
 | [Erdős #112, k(3,6) lower bound](problems/erdos-112-k3-6/PROBLEM.md) | Digraph Ramsey number: no independent 3-set, no transitive 6-tournament | [![73](https://img.shields.io/endpoint?url=https://rpinho.github.io/solved-one/badges/erdos-112-k3-6.json)](https://rpinho.github.io/solved-one/problems.html#erdos-112-k3-6) | `submissions/erdos-112-k3-6/<github-handle>-<n>.json` |
 | [Electrostatics · Thomson problem with 436 charges](problems/physics-thomson-436/PROBLEM.md) | Lowest Coulomb energy of 436 charges on a sphere | [![E ≤ 90020.6812680730118265144605028870](https://img.shields.io/endpoint?url=https://rpinho.github.io/solved-one/badges/physics-thomson-436.json)](https://rpinho.github.io/solved-one/problems.html#physics-thomson-436) | `submissions/physics-thomson-436/<github-handle>-<n>.json` |
 | [Golomb ruler with 29 marks](problems/golomb-ruler-29/PROBLEM.md) | Shortest Golomb ruler with 29 marks | [![623](https://img.shields.io/endpoint?url=https://rpinho.github.io/solved-one/badges/golomb-ruler-29.json)](https://rpinho.github.io/solved-one/problems.html#golomb-ruler-29) | `submissions/golomb-ruler-29/<github-handle>-<n>.json` |
@@ -46,7 +45,6 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Erdős #112, k(3,6) lower bound | 73 | Daniel Kirtchakov (candidate) | [Problem](problems/erdos-112-k3-6/PROBLEM.md) |
 | Erdős #112, k(7,3) lower bound | 39 | Tyler Satchel Orden | [Problem](problems/erdos-112-k7-3/PROBLEM.md) |
 | Erdős #112, k(8,3) lower bound | 47 | Tyler Satchel Orden | [Problem](problems/erdos-112-k8-3/PROBLEM.md) |
-| Erdős #128, sparse halves in triangle-free graphs | 1/50 attained by the doubled five-cycle | Five-cycle and Petersen blow-up constructions | [Problem](problems/erdos-128-sparse-half/PROBLEM.md) |
 | Erdős #142 – progression-free sets | r_5(117) ≥ 68 | @rpinho | [Problem](problems/erdos-142/PROBLEM.md) |
 | Erdős #149, strong edge colouring | 20 colours attained at maximum degree 4 | Erdős–Nešetřil five-cycle construction | [Problem](problems/erdos-149-strong-edge-colouring/PROBLEM.md) |
 | Erdős #1182, eventual Ramsey-size threshold | 99/20 | @rpinho (candidate) | [Problem](problems/erdos-1182-slope/PROBLEM.md) |
@@ -129,21 +127,18 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Tao C3c, four-slope sum-difference exponent | 1674894211307116228764343737060957167779440390811/1000000000000000000000000000000000000000000000000 | Manvir Jaswal | [Problem](problems/tao-c3c-lower/PROBLEM.md) |
 | Tao C3e · Unnormalized sum–difference exponent | C3e ≥ 1.27255802020997 | mizopl and Gemini | [Problem](problems/tao-c3e-sum-difference/PROBLEM.md) |
 | Tao C5b – Sidon density in (4,5)-sets | C5b ≤ 4/7 | Jie Ma and Quanyu Tang | [Problem](problems/c5b-sidon-in-weak-sidon/PROBLEM.md) |
-| Tao C6a – union-closed sets | C6a ≤ 1/2 | Folklore, matching Frankl’s conjecture | [Problem](problems/c6a-union-closed/PROBLEM.md) |
 | Tao C10c – Spencer discrepancy constant | C10c ≥ 5/sqrt(8) | Y. H. | [Problem](problems/c10c-spencer-discrepancy/PROBLEM.md) |
 | Tao C18a – Marton’s polynomial Freiman–Ruzsa exponent | C18a ≥ 1.46601 | Ben Green and Terence Tao | [Problem](problems/c18a-polynomial-freiman-ruzsa/PROBLEM.md) |
 | Tao C19a – i.i.d. Berry–Esseen constant | C19a ≥ (sqrt(10)+3)/(6 sqrt(2 pi)) | Carl-Gustav Esseen | [Problem](problems/c19a-berry-esseen/PROBLEM.md) |
 | Tao C20b – isotropic constant of a log-concave measure | C20b ≥ 1/e | Classical | [Problem](problems/c20b-isotropic-constant/PROBLEM.md) |
 | Tao C20c – KLS inverse Cheeger constant | C20c ≥ sqrt(3) | V. Patankar | [Problem](problems/c20c-kls/PROBLEM.md) |
 | Tao C24a – Komlós discrepancy constant | C24a ≥ 1+sqrt(2) | Dmitriy Kunisky | [Problem](problems/c24a-komlos/PROBLEM.md) |
-| Tao C25a – symmetric Mahler volume product | C25a ≤ 4 | Classical cube construction | [Problem](problems/c25a-mahler-volume/PROBLEM.md) |
 | Tao C27a – chromatic number of the plane | C27a ≥ 5 | Aubrey de Grey, with Heule’s 529-vertex witness (explicit finite witness) | [Problem](problems/c27a-plane-chromatic/PROBLEM.md) |
 | Tao C27b – chromatic number of biplanar graphs | C27b ≥ 9 | Sulanke | [Problem](problems/c27b-biplanar-chromatic/PROBLEM.md) |
 | Tao C29a – kissing number in dimension five | C29a ≥ 40 | Korkine and Zolotareff | [Problem](problems/c29a-kissing-five/PROBLEM.md) |
 | Tao C30, 1324-avoiding permutations | 521/50 | @rpinho (conditional candidate) | [Problem](problems/tao-c30-lower/PROBLEM.md) |
 | Tao C36a – sphere packing density in four dimensions | C36a ≥ pi^2/16 | Classical D4 lattice, recorded by de Laat, de Oliveira Filho and Vallentin | [Problem](problems/c36a-packing-four/PROBLEM.md) |
 | Tao C39a – Hadwiger illumination number in three dimensions | C39a ≥ 8 | Classical cube construction | [Problem](problems/c39a-illumination-three/PROBLEM.md) |
-| Tao C40a – Lehmer’s Mahler measure constant | C40a ≤ 1.176280… | D. H. Lehmer | [Problem](problems/c40a-lehmer-measure/PROBLEM.md) |
 | Tao C42, Turán power-sum lower bound | 501/1000 | Jinhao Huang (candidate) | [Problem](problems/tao-c42-lower/PROBLEM.md) |
 | Tao C44, degree-5 relevant variables | 46 | Chiarelli, Hatami and Saks (bound); @rpinho (explicit replay) | [Problem](problems/tao-c44-r5-lower/PROBLEM.md) |
 | Tao C44, degree-6 relevant variables | 94 | Chiarelli, Hatami and Saks (bound); @rpinho (explicit replay) | [Problem](problems/tao-c44-r6-lower/PROBLEM.md) |
@@ -156,7 +151,6 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Tao C70, reverse Brunn–Minkowski constant | 120194336847/100000000000 | @rpinho (candidate) | [Problem](problems/tao-c70-lower/PROBLEM.md) |
 | Tao C73a – flatness constant in three dimensions | C73a ≥ 2+sqrt(2) | Codenotti and Santos | [Problem](problems/c73a-flatness-three/PROBLEM.md) |
 | Tao C75a – metric TSP subtour-LP integrality gap | C75a ≥ 4/3 | Classical three-path construction, recorded by Hougardy | [Problem](problems/c75a-metric-tsp-gap/PROBLEM.md) |
-| Tao C78a – Conway’s thrackle constant | C78a ≥ 1 | Classical odd-cycle construction | [Problem](problems/c78a-thrackle/PROBLEM.md) |
 | Tao C89b, Ramsey multiplicity of K5 | 62996970773869175491/38208246329257435856896 | @cybergenesis621 (candidate) | [Problem](problems/tao-c89b-upper/PROBLEM.md) |
 | Tetrahedron directionwise cylinder covering | 22336112365621112513451/50000000000000000000000 | @rpinho (candidate) | [Problem](problems/tetrahedron-cylinder-cover-directionwise/PROBLEM.md) |
 | Thomson problem | 6 instances | [Cambridge Cluster Database](https://www-wales.ch.cam.ac.uk/~wales/CCD/Thomson/site/s_1/) · [Wayne Deeter's table](https://deetour.net/oppp/thomson/) | [Family](families/thomson.md) |
