@@ -13,7 +13,7 @@
     "alphabet": "DNA"
   },
   "source": "https://doi.org/10.1186/s12862-018-1131-3",
-  "data_licence": "CC BY 2.0 source alignment, Stuart C. Willis, Jason Macrander, Izeni P. Farias and Guillermo Ortí, https://doi.org/10.1186/1471-2148-12-96; independently inferred tree",
+  "data_licence": "Public-domain alignment under TreeBASE reuse policy, https://www.treebase.org/treebase-web/dataMan.html; independently inferred tree",
   "objective": {
     "sense": "min",
     "threshold": "1336"

@@ -1,0 +1,21 @@
+{
+  "name": "Maximum parsimony · TreeBASE M11762",
+  "value": "3466",
+  "holder": "Hoang et al. (all five reported methods)",
+  "extension": "json",
+  "active": "certificate.json",
+  "improvements": [],
+  "family": "treebase-parsimony",
+  "params": {
+    "matrix": "M11762",
+    "taxa": 208,
+    "sites": 2468,
+    "alphabet": "DNA"
+  },
+  "source": "https://doi.org/10.1186/s12862-018-1131-3",
+  "data_licence": "Public-domain alignment under TreeBASE reuse policy, https://www.treebase.org/treebase-web/dataMan.html; independently inferred tree",
+  "objective": {
+    "sense": "min",
+    "threshold": "3466"
+  }
+}

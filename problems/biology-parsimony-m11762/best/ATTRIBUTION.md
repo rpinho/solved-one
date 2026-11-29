@@ -1,0 +1,5 @@
+# Data attribution
+
+The tibetan stream salamander alignment alignment is by Bin Lu, Yuchi Zheng, Robert W. Murphy and Xiaomao Zeng. The archived matrix contains 425 rows before identical sequences are removed. [Original article](https://doi.org/10.1111/j.1365-294X.2012.05606.x) · [TreeBASE matrix M11762 in study S12425](https://github.com/TreeBASE/supertreebase/blob/d9efa865257b67ed982fef85a4db0cff5a41d14c/data/treebase/S12425.xml) · [TreeBASE public-domain reuse policy](https://www.treebase.org/treebase-web/dataMan.html).
+
+The repository transcribes the matrix to TSV. The first field assigns a stable Newick alias, the second preserves the deposited OTU label with surrounding whitespace removed, and the third records the sequence in uppercase. From 425 deposited rows, the transcription keeps the first archive row for each of the 208 identical-sequence classes. The active topology was independently inferred using MPBoot SPR3 and ties the benchmark. [MPBoot and reported scores](https://doi.org/10.1186/s12862-018-1131-3).
