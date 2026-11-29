@@ -13,6 +13,7 @@ import tempfile
 from tokenize import TokenError
 from time import monotonic, monotonic_ns
 import uuid
+from zipfile import BadZipFile, ZIP_STORED, ZipFile
 
 from implementation_identity import same_implementation
 from paired_timing import OutputMismatch, collect, speedup_value, timing_decision
@@ -24,6 +25,8 @@ RUNNER = ROOT / "tools" / "benchmark_suite.py"
 RUNTIME = ROOT / "tools" / "benchmark_runtime.py"
 PIN = re.compile(r"[0-9a-f]{40}")
 REPO = re.compile(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+")
+OUTPUT_FILE_LIMIT = 128 * 1024**2
+OUTPUT_NAME = re.compile(r"[A-Za-z0-9_.-]{1,80}")
 
 
 class CheckError(Exception):
@@ -125,12 +128,13 @@ def run(command, image, timeout, binds=(), *, build=False, seed=None):
     env = {"PATH": os.environ["PATH"], "PYTHONHASHSEED": "0"}
     if image:
         user = f"{os.getuid()}:{os.getgid()}" if build else "65534:65534"
+        sample_options = ["-i", "--ulimit", f"fsize={OUTPUT_FILE_LIMIT}"] if seed is not None else []
         command = [
             "docker", "run", "--rm", "--name", name, "--network", "none",
             "--read-only", "--cap-drop", "ALL", "--security-opt", "no-new-privileges",
             "--user", user, "--pids-limit", "128", "--cpus", "2", "--memory", "3g",
             "--log-driver", "none", "--tmpfs", "/tmp:rw,exec,nosuid,nodev,mode=1777,size=2g",
-            "--env", "PYTHONHASHSEED=0", *(["-i"] if seed is not None else []),
+            "--env", "PYTHONHASHSEED=0", *sample_options,
             *mount(RUNTIME, "/input/runtime.py"), *mount(RUNNER, "/input/suite.py"),
             *binds, image, "python", "-s", "-P", "-B", "/input/runtime.py", "/input/suite.py", *command,
         ]
@@ -174,21 +178,25 @@ def build(problem, mode, source, installed, work, image, timeout):
     run(args, image, timeout, binds, build=True)
 
 
-def parse_sample(raw, elapsed_ns):
-    result = json.loads(raw)
-    if type(result) is not dict or set(result) != {"ns", "hashes"}:
-        raise CheckError("missing or invalid benchmark measurements")
-    duration, hashes = result["ns"], result["hashes"]
-    if type(duration) is not int or duration <= 0:
-        raise CheckError("invalid timing sample")
-    if duration > elapsed_ns:
-        raise CheckError("timed sample exceeds the host elapsed time")
-    if (type(hashes) is not dict or not hashes or any(
-        type(value) is not str or not re.fullmatch(r"[0-9a-f]{64}", value)
-        for value in hashes.values()
-    )):
-        raise CheckError("invalid output digests")
-    return duration, hashes
+def hash_outputs(output_file):
+    if output_file.stat().st_size > OUTPUT_FILE_LIMIT:
+        raise CheckError("benchmark output file exceeds its size limit")
+    try:
+        with ZipFile(output_file) as archive:
+            entries = archive.infolist()
+            if not 1 <= len(entries) <= 256 or sum(entry.file_size for entry in entries) > OUTPUT_FILE_LIMIT:
+                raise CheckError("invalid benchmark output file")
+            hashes = {}
+            for entry in entries:
+                name = entry.filename
+                if (not OUTPUT_NAME.fullmatch(name) or name in hashes or entry.compress_type != ZIP_STORED
+                        or entry.compress_size != entry.file_size or entry.flag_bits):
+                    raise CheckError("invalid benchmark output entry")
+                with archive.open(entry) as payload:
+                    hashes[name] = hashlib.file_digest(payload, "sha256").hexdigest()
+            return hashes
+    except BadZipFile as exc:
+        raise CheckError("invalid benchmark output file") from exc
 
 
 def parse_tests(raw):
@@ -223,11 +231,20 @@ def benchmark(problem, installation, work, image, timeout, *, seed=None):
         binds = []
         args = [mode, problem.name, str(problem / "benchmark.py"), str(installed), str(work),
                 str(compiled) if compiled else ""]
-    started_ns = monotonic_ns()
-    proc = run(args, image, timeout, binds, seed=seed)
-    elapsed_ns = monotonic_ns() - started_ns
     if seed is not None:
-        return parse_sample(proc.stdout, elapsed_ns)
+        work.mkdir(parents=True, exist_ok=True)
+        output_file = work / "outputs.zip"
+        output_file.touch(exist_ok=False)
+        if image:
+            # Only this host-owned file is writable from the worker.
+            output_file.chmod(0o666)
+            binds += mount(output_file, "/outputs.zip", writable=True)
+        args.append("/outputs.zip" if image else str(output_file))
+        started_ns = monotonic_ns()
+        run(args, image, timeout, binds, seed=seed)
+        elapsed_ns = monotonic_ns() - started_ns
+        return elapsed_ns, hash_outputs(output_file)
+    proc = run(args, image, timeout, binds)
     result = parse_tests(proc.stdout)
     if any(counts["exit"] for counts in result.values()):
         print(proc.stderr.decode(errors="replace")[-2800:], file=sys.stderr)

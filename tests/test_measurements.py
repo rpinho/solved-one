@@ -1,12 +1,15 @@
+from hashlib import sha256
 import json
 from pathlib import Path
+from subprocess import CompletedProcess
 import sys
+from zipfile import ZipFile
 
 import pytest
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 from paired_timing import PAIRS, OutputMismatch, collect, speedup_value, timing_decision
-from patch_check import CheckError, parse_sample, parse_tests
+from patch_check import CheckError, parse_tests
 
 
 def test_test_measurements_preserve_real_test_failures():
@@ -23,19 +26,29 @@ def test_invalid_test_measurement(counts):
         parse_tests(json.dumps({"tests": {"upstream": counts}}))
 
 
-@pytest.mark.parametrize(("ns", "hashes", "reason"), [
-    (True, {"result": "a" * 64}, "invalid timing sample"),
-    (1, {"result": "short"}, "invalid output digests"),
-    (501, {"result": "a" * 64}, "timed sample exceeds the host elapsed time"),
+@pytest.mark.parametrize(("reported_duration", "reported_digest"), [
+    (1, sha256(b"result bytes").hexdigest()),
+    (500, "0" * 64),
 ])
-def test_invalid_sample(ns, hashes, reason):
-    with pytest.raises(CheckError, match=reason):
-        parse_sample(json.dumps({"ns": ns, "hashes": hashes}), 500)
+def test_container_stdout_cannot_set_timing_or_digest(tmp_path, monkeypatch, reported_duration, reported_digest):
+    import patch_check
 
+    work = tmp_path / "sample"
 
-def test_host_interval_boundary():
-    hashes = {"result": "a" * 64}
-    assert parse_sample(json.dumps({"ns": 500, "hashes": hashes}), 500) == (500, hashes)
+    def run(args, image, timeout, binds, *, seed):
+        assert args[-1] == "/outputs.zip"
+        assert f"type=bind,src={work / 'outputs.zip'},dst=/outputs.zip" in binds
+        with ZipFile(work / "outputs.zip", "w") as output:
+            output.writestr("result", b"result bytes")
+        stdout = json.dumps({"ns": reported_duration, "hashes": {"result": reported_digest}})
+        return CompletedProcess(args, 0, stdout.encode(), b"")
+
+    ticks = iter([100, 600])
+    monkeypatch.setattr(patch_check, "monotonic_ns", lambda: next(ticks))
+    monkeypatch.setattr(patch_check, "run", run)
+    duration, hashes = patch_check.benchmark(tmp_path, (tmp_path, None), work, "image", 15, seed=b"0" * 16)
+    assert duration == 500
+    assert hashes == {"result": sha256(b"result bytes").hexdigest()}
 
 
 @pytest.mark.parametrize(("submission_ns", "accepted", "wins"), [
@@ -77,8 +90,6 @@ def test_warmup_output_must_match_even_when_timings_are_discarded():
 
 
 def test_native_supervisor_starts_fresh_workers(tmp_path, monkeypatch):
-    from hashlib import sha256
-
     import patch_check
 
     problem = tmp_path / "example"

@@ -2,7 +2,6 @@
 
 The timing and process layout follow the Solved One software seeds.
 """
-import hashlib
 import os
 from pathlib import Path
 import shutil
@@ -34,21 +33,6 @@ def compile_variant(source, installed, work, env):
     build = work / "build"
     shutil.copytree(source, build, symlinks=True)
     install(build, installed, env)
-
-
-def digest(output):
-    checksum = hashlib.sha256()
-    if type(output) is bytes:
-        checksum.update(output)
-    elif isinstance(output, Path):
-        with output.open("rb") as stream:
-            return hashlib.file_digest(stream, "sha256").hexdigest()
-    else:
-        for array in output:
-            header = repr((array.dtype.descr, array.shape))
-            checksum.update(header.encode("ascii") + b"\0")
-            checksum.update(array.tobytes(order="C"))
-    return checksum.hexdigest()
 
 
 def run_tests(installed, work, project, regression, env):

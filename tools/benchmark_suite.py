@@ -1,5 +1,4 @@
 """Build a trusted pin, or run a single installed benchmark variant."""
-import hashlib
 import os
 from pathlib import Path
 import shutil
@@ -7,6 +6,9 @@ import subprocess
 import sys
 import tarfile
 import xml.etree.ElementTree as ET
+
+
+ARRAY_DTYPE = "str"
 
 
 def prepare(source, installed, work, project, env):
@@ -33,19 +35,6 @@ def prepare(source, installed, work, project, env):
                      "1vii_sustiva_water.pdb", "1am7_protein.pdb")
             archive.extractall(tests, members=[archive.getmember(f"data/{name}") for name in names],
                                filter="data")
-
-
-def digest(output):
-    if type(output) is bytes:
-        return hashlib.sha256(output).hexdigest()
-    if isinstance(output, Path):
-        with output.open("rb") as stream:
-            return hashlib.file_digest(stream, "sha256").hexdigest()
-    checksum = hashlib.sha256()
-    for array in output:
-        checksum.update(repr((array.dtype.str, array.shape)).encode("ascii") + b"\0")
-        checksum.update(array.tobytes(order="C"))
-    return checksum.hexdigest()
 
 
 def run_tests(installed, work, project, regression, env):
