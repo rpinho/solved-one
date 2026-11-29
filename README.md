@@ -33,7 +33,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Banerjee–Smoot Conjecture 6.1, part 2 | 3000400 | @AmirMakir | [Problem](problems/banerjee-smoot-conj61-part-2/PROBLEM.md) |
 | Constant-GC reverse-complement DNA codes | 3 instances | [King's definition](https://doi.org/10.37236/1726) · [Gaborit and King's bounds table](https://rambutan.umassmed.edu/king/dnacodes.html) | [Family](families/dna-gc-rc.md) |
 | Covering designs | 200 instances | [La Jolla Coverings Repository](https://doi.org/10.5281/zenodo.24119701) by Daniel M. Gordon ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)) | [Family](families/covering-design.md) |
-| deepTools – BigWig rebinning | 3.231× speedup over the pin | @rpinho | [Problem](problems/deeptools-bigwig/PROBLEM.md) |
+| deepTools – BigWig rebinning | 3.137× speedup over the pin | @rpinho | [Problem](problems/deeptools-bigwig/PROBLEM.md) |
 | Equal balls in a four-dimensional ball | 9 instances | [Packomania](https://www.packomania.com/hsp4/) | [Family](families/hard-balls-4d.md) |
 | Equal circles in a disk | 41 instances | [Packomania](https://www.packomania.com/cci/) | [Family](families/equal-circles-circle.md) |
 | Equal circles in a square | 69 instances | [Packomania](https://www.packomania.com/csq/) | [Family](families/equal-circles-square.md) |
@@ -83,7 +83,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Luca–Marques consecutive Fibonacci means | No triple with starting index through 200,000 in the candidate probe | Florian Luca, Diego Marques and @rpinho (question and candidate sweep) | [Problem](problems/luca-marques-fibonacci-means/PROBLEM.md) |
 | Matchstick squares | 17 instances | [The On-Line Encyclopedia of Integer Sequences, A294249](https://oeis.org/A294249). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). | [Family](families/oeis-a294249.md) |
 | Maximum parsimony on TreeBASE alignments | 3 instances | [MPBoot Additional file 2](https://doi.org/10.1186/s12862-018-1131-3) · [TreeBASE](https://treebase.org/) | [Family](families/treebase-parsimony.md) |
-| MDTraj – residue contact maps | 5.769× speedup over the pin | @rpinho | [Problem](problems/mdtraj-contacts/PROBLEM.md) |
+| MDTraj – residue contact maps | 5.906× speedup over the pin | @rpinho | [Problem](problems/mdtraj-contacts/PROBLEM.md) |
 | Mondrian art puzzle | 19 instances | [The On-Line Encyclopedia of Integer Sequences, A276523](https://oeis.org/A276523). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). | [Family](families/oeis-a276523.md) |
 | Monomial inflation · first zero of deceleration at n=2 | endpoint interval width ≤ 0.0000002517269303440419553158101252797592 | @rpinho (AI-assisted) | [Problem](problems/physics-monomial-inflation-endpoint-n2/PROBLEM.md) |
 | Monomial inflation · first zero of deceleration at n=20 | endpoint interval width ≤ 0.0000000000000001704439212915110604506984 | @rpinho (AI-assisted) | [Problem](problems/physics-monomial-inflation-endpoint-n20/PROBLEM.md) |
@@ -100,23 +100,23 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Rich-neighbour five-colouring | No counterexample through order 20 | @rpinho | [Problem](problems/rich-neighbour/PROBLEM.md) |
 | Rosenfeld square-free words from lists | No deficit through length 7 on a four-symbol alphabet | Matthieu Rosenfeld and @rpinho (paper and candidate sweep) | [Problem](problems/rosenfeld-squarefree-list-count/PROBLEM.md) |
 | Rossi adjacent permutohedron ranks | No ordinary Hall deficit through order 32 | Giovanni Rossi and @rpinho (paper and round-2 sweep) | [Problem](problems/rossi-permutohedron-hall/PROBLEM.md) |
-| scikit-bio – alignment column operations | 26.826× speedup over the pin | @rpinho | [Problem](problems/skbio-msa/PROBLEM.md) |
-| Speed up cell-eval clustering centroids | 27.463× speedup over the pin | @rpinho | [Problem](problems/celleval-centroids/PROBLEM.md) |
-| Speed up dense Cooler contact windows | 16.670× speedup over the pin | @rpinho | [Problem](problems/cooler-dense/PROBLEM.md) |
-| Speed up Inspect Robots HTML reports | 7.847× speedup over the pin | @rpinho | [Problem](problems/inspectrobots-html/PROBLEM.md) |
+| scikit-bio – alignment column operations | 31.987× speedup over the pin | @rpinho | [Problem](problems/skbio-msa/PROBLEM.md) |
+| Speed up cell-eval clustering centroids | 29.365× speedup over the pin | @rpinho | [Problem](problems/celleval-centroids/PROBLEM.md) |
+| Speed up dense Cooler contact windows | 11.659× speedup over the pin | @rpinho | [Problem](problems/cooler-dense/PROBLEM.md) |
+| Speed up Inspect Robots HTML reports | 9.028× speedup over the pin | @rpinho | [Problem](problems/inspectrobots-html/PROBLEM.md) |
 | Speed up Inspect Robots video reports | 1.114× speedup over the pin | @rpinho | [Problem](problems/inspectrobots-video/PROBLEM.md) |
-| Speed up NiBabel TCK writing | 3.553× speedup over the pin | @rpinho | [Problem](problems/nibabel-tck/PROBLEM.md) |
-| Speed up Pairtools streaming selection | 1.605× speedup over the pin | @rpinho | [Problem](problems/pairtools-select/PROBLEM.md) |
-| Speed up partitioned PaperQA retrieval | 14.740× speedup over the pin | @rpinho | [Problem](problems/paperqa-partitioned/PROBLEM.md) |
-| Speed up Perceval strong simulation | 3.367× speedup over the pin | @rpinho | [Problem](problems/perceval-probabilities/PROBLEM.md) |
-| Speed up PyBedTools BAM counts | 29.100× speedup over the pin | @rpinho | [Problem](problems/pybedtools-bam-count/PROBLEM.md) |
-| Speed up PyBedTools CRAM counts | 13.771× speedup over the pin | @rpinho | [Problem](problems/pybedtools-cram-count/PROBLEM.md) |
-| Speed up Pyteomics FDR filtering | 2.473× speedup over the pin | @rpinho | [Problem](problems/pyteomics-filter/PROBLEM.md) |
-| Speed up Pyteomics q-values | 2.437× speedup over the pin | @rpinho | [Problem](problems/pyteomics-qvalues/PROBLEM.md) |
-| Speed up sparse cell-eval pseudobulk aggregation | 14.452× speedup over the pin | @rpinho | [Problem](problems/celleval-pseudobulk/PROBLEM.md) |
-| Speed up spglib Hall setting searches | 11.921× speedup over the pin | @rpinho | [Problem](problems/spglib-hall/PROBLEM.md) |
-| Speed up stored Cooler pixel queries | 18.757× speedup over the pin | @rpinho | [Problem](problems/cooler-pixels/PROBLEM.md) |
-| Speed up warm PaperQA retrieval | 37.269× speedup over the pin | @rpinho | [Problem](problems/paperqa-retrieval/PROBLEM.md) |
+| Speed up NiBabel TCK writing | 3.530× speedup over the pin | @rpinho | [Problem](problems/nibabel-tck/PROBLEM.md) |
+| Speed up Pairtools streaming selection | 1.616× speedup over the pin | @rpinho | [Problem](problems/pairtools-select/PROBLEM.md) |
+| Speed up partitioned PaperQA retrieval | 16.274× speedup over the pin | @rpinho | [Problem](problems/paperqa-partitioned/PROBLEM.md) |
+| Speed up Perceval strong simulation | 3.943× speedup over the pin | @rpinho | [Problem](problems/perceval-probabilities/PROBLEM.md) |
+| Speed up PyBedTools BAM counts | 29.630× speedup over the pin | @rpinho | [Problem](problems/pybedtools-bam-count/PROBLEM.md) |
+| Speed up PyBedTools CRAM counts | 12.847× speedup over the pin | @rpinho | [Problem](problems/pybedtools-cram-count/PROBLEM.md) |
+| Speed up Pyteomics FDR filtering | 2.006× speedup over the pin | @rpinho | [Problem](problems/pyteomics-filter/PROBLEM.md) |
+| Speed up Pyteomics q-values | 1.987× speedup over the pin | @rpinho | [Problem](problems/pyteomics-qvalues/PROBLEM.md) |
+| Speed up sparse cell-eval pseudobulk aggregation | 14.070× speedup over the pin | @rpinho | [Problem](problems/celleval-pseudobulk/PROBLEM.md) |
+| Speed up spglib Hall setting searches | 12.138× speedup over the pin | @rpinho | [Problem](problems/spglib-hall/PROBLEM.md) |
+| Speed up stored Cooler pixel queries | 23.118× speedup over the pin | @rpinho | [Problem](problems/cooler-pixels/PROBLEM.md) |
+| Speed up warm PaperQA retrieval | 105.356× speedup over the pin | @rpinho | [Problem](problems/paperqa-retrieval/PROBLEM.md) |
 | Spherical codes | 55 instances | [Cohn's spherical codes](https://spherical-codes.org/) · [Sloane's archive](https://neilsloane.com/packings/) | [Family](families/spherical-code.md) |
 | Supkar–Yaddanapudi chromatic coefficient | 11020 | @rpinho | [Problem](problems/supkar-yaddanapudi-gamma/PROBLEM.md) |
 | Tammes problem | 2 instances | [Cohn's spherical codes](https://spherical-codes.org/) · [Kottwitz](https://doi.org/10.1107/S0108767390011370) | [Family](families/tammes.md) |

@@ -11,7 +11,7 @@
 Speed up the pseudobulk aggregation used before perturbation metrics in `PerturbationAnndataPair`. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/ArcInstitute/cell-eval/tree/6928cf8bd7a706040ccfd13119e4085726dee64a). Edit only `src/cell_eval/_types/_anndata.py`, `src/cell_eval/utils.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/celleval-pseudobulk/<github-handle>-<n>.patch`.
 
 <!-- current:start -->
-Current best: **14.452× speedup over the pin** · @rpinho (recorded on Ubuntu 24.04). [Patch](best/rpinho-250.patch)
+Current best: **14.070× speedup over the pin** · @rpinho (recorded on Ubuntu 24.04). [Patch](best/rpinho-250.patch)
 <!-- current:end -->
 
 I submitted the current patch in [ArcInstitute/cell-eval #250](https://github.com/ArcInstitute/cell-eval/pull/250). The [patch source](https://github.com/ArcInstitute/cell-eval/commit/509b6fbafa5490212fbd41bacdc3c04aae940bf5) was first proposed on 2026-11-17. Credit to the cell-eval contributors who wrote and maintained the pinned implementation. The source patch retains the upstream [license](LICENSE).

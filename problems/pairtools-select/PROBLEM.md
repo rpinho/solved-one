@@ -11,7 +11,7 @@
 Speed up projected .pairs output when a condition discards most rows. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/open2c/pairtools/tree/677b90858a36305d5092a02ed314b319f0a7eb34). Edit only `pairtools/cli/select.py`, `pairtools/lib/select.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/pairtools-select/<github-handle>-<n>.patch`.
 
 <!-- current:start -->
-Current best: **1.605× speedup over the pin** · @rpinho (recorded on Ubuntu 24.04). [Patch](best/rpinho-289.patch)
+Current best: **1.616× speedup over the pin** · @rpinho (recorded on Ubuntu 24.04). [Patch](best/rpinho-289.patch)
 <!-- current:end -->
 
 I submitted the current patch in [open2c/pairtools #289](https://github.com/open2c/pairtools/pull/289). The [patch source](https://github.com/open2c/pairtools/commit/e965b9f505a40457c319c639961e143663ac47b3) was first proposed on 2026-11-26. Credit to the pairtools contributors who wrote and maintained the pinned implementation. The source patch retains the upstream [license](LICENSE).

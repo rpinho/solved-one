@@ -11,7 +11,7 @@
 Speed up the repeated, unpartitioned cosine search used by PaperQA retrieval. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/Future-House/paper-qa/tree/c692d0dfeac4a0296599f7fe21a253a58b7ac12a). Edit only `src/paperqa/llms.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/paperqa-retrieval/<github-handle>-<n>.patch`.
 
 <!-- current:start -->
-Current best: **37.269× speedup over the pin** · @rpinho (recorded on Ubuntu 24.04). [Patch](best/rpinho-1375.patch)
+Current best: **105.356× speedup over the pin** · @rpinho (recorded on Ubuntu 24.04). [Patch](best/rpinho-1375.patch)
 <!-- current:end -->
 
 I submitted the current patch in [Future-House/paper-qa #1375](https://github.com/Future-House/paper-qa/pull/1375). The [patch source](https://github.com/Future-House/paper-qa/commit/89b1955ee59260e22470573325ac3e3ef9e4a9c2) was first proposed on 2026-11-17. Credit to [the PaperQA research team](https://arxiv.org/abs/2409.13740v1) and the PaperQA contributors who wrote and maintained the pinned implementation. The source patch retains the upstream [license](LICENSE).

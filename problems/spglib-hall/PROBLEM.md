@@ -11,7 +11,7 @@
 Speed up finding a space-group dataset when a requested Hall setting is incompatible with the cell. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/spglib/spglib/tree/5245d5d315fdcaf79dcb2a5468fecb650fdc177f). Edit only `src/symmetry.c`. Upstream pull requests do not enter this challenge. Name the file `submissions/spglib-hall/<github-handle>-<n>.patch`.
 
 <!-- current:start -->
-Current best: **11.921× speedup over the pin** · @rpinho (recorded on Ubuntu 24.04). [Patch](best/rpinho-653.patch)
+Current best: **12.138× speedup over the pin** · @rpinho (recorded on Ubuntu 24.04). [Patch](best/rpinho-653.patch)
 <!-- current:end -->
 
 I submitted the current patch in [spglib/spglib #653](https://github.com/spglib/spglib/pull/653). The [patch source](https://github.com/spglib/spglib/commit/5666016b3c3774b4cdd8e2cc8e5ddd840cf572d0) was first proposed on 2026-11-18. Credit to [Atsushi Togo, Kohei Shinohara, Isao Tanaka](https://arxiv.org/abs/1808.01590v1) and the spglib contributors who wrote and maintained the pinned implementation. The source patch retains the upstream [license](LICENSE).

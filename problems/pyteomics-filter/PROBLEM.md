@@ -11,7 +11,7 @@
 Speed up `auxiliary.filter` when returning a table of matches at a target FDR. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/levitsky/pyteomics/tree/43055cccd5b866f702f2f59ff3166d26a0c57571). Edit only `pyteomics/auxiliary/target_decoy.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/pyteomics-filter/<github-handle>-<n>.patch`.
 
 <!-- current:start -->
-Current best: **2.473× speedup over the pin** · @rpinho (recorded on Ubuntu 24.04). [Patch](best/rpinho-243.patch)
+Current best: **2.006× speedup over the pin** · @rpinho (recorded on Ubuntu 24.04). [Patch](best/rpinho-243.patch)
 <!-- current:end -->
 
 I submitted the current patch in [levitsky/pyteomics #243](https://github.com/levitsky/pyteomics/pull/243). The [patch source](https://github.com/levitsky/pyteomics/commit/3ee6a1664dc44cc5efdd6e064da712581335b5e6) was first proposed on 2026-11-18. Credit to the pyteomics contributors who wrote and maintained the pinned implementation. The source patch retains the upstream [license](LICENSE) and [notices](NOTICE).

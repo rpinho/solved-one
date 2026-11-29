@@ -11,7 +11,7 @@
 Speed up dense, unbalanced window queries on a symmetric-upper Cooler contact map. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/open2c/cooler/tree/6a041d9c7a24e6589c156fe5b3054d433c4b3103). Edit only `src/cooler/api.py`, `src/cooler/core/_rangequery.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/cooler-dense/<github-handle>-<n>.patch`.
 
 <!-- current:start -->
-Current best: **16.670× speedup over the pin** · @rpinho (recorded on Ubuntu 24.04). [Patch](best/rpinho-547.patch)
+Current best: **11.659× speedup over the pin** · @rpinho (recorded on Ubuntu 24.04). [Patch](best/rpinho-547.patch)
 <!-- current:end -->
 
 I submitted the current patch in [open2c/cooler #547](https://github.com/open2c/cooler/pull/547). The [patch source](https://github.com/open2c/cooler/commit/9d027d5e14d9701c4a18658843d3471c3e985bab) was first proposed on 2026-11-18. Credit to [Nezar Abdennur, Leonid Mirny](https://github.com/open2c/cooler/blob/6a041d9c7a24e6589c156fe5b3054d433c4b3103/README.md) and the Cooler contributors who wrote and maintained the pinned implementation. The source patch retains the upstream [license](LICENSE).

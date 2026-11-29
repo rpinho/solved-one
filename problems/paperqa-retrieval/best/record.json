@@ -2,7 +2,7 @@
   "name": "Speed up warm PaperQA retrieval",
   "extension": "patch",
   "active": "rpinho-1375.patch",
-  "value": "37.269× speedup over the pin",
+  "value": "105.356× speedup over the pin",
   "holder": "@rpinho",
   "settled": false,
   "improvements": [],

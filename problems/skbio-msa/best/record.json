@@ -2,7 +2,7 @@
   "name": "scikit-bio – alignment column operations",
   "extension": "patch",
   "active": "rpinho-2676.patch",
-  "value": "26.826× speedup over the pin",
+  "value": "31.987× speedup over the pin",
   "holder": "@rpinho",
   "settled": false,
   "improvements": [],

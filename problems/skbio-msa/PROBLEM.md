@@ -11,7 +11,7 @@
 Speed up `TabularMSA.iter_positions(ignore_metadata=True)` and the alignment statistics that use it. Submit one `.patch` against [scikit-bio at e7b1916baa](https://github.com/scikit-bio/scikit-bio/tree/e7b1916baacc68dfa6de69a3a0602be588da9ab4). Edit only `skbio/alignment/_tabular_msa.py`.
 
 <!-- current:start -->
-Current best: **26.826× speedup over the pin** · @rpinho (recorded on Ubuntu 24.04). [Patch](best/rpinho-2676.patch)
+Current best: **31.987× speedup over the pin** · @rpinho (recorded on Ubuntu 24.04). [Patch](best/rpinho-2676.patch)
 <!-- current:end -->
 
 I submitted the starting patch in [scikit-bio #2676](https://github.com/scikit-bio/scikit-bio/pull/2676). The issue is [scikit-bio #1642](https://github.com/scikit-bio/scikit-bio/issues/1642). Credit to the scikit-bio developers and maintainers. The patch retains the project's [BSD 3-Clause license](LICENSE).
