@@ -23,3 +23,10 @@ Data from The On-Line Encyclopedia of Integer Sequences and adapted witness data
 
 Use {"rectangles":[[x,y,width,height],...]} with integer coordinates for the lower left corner and positive integer lengths.
 A submission must strictly improve the current best score.
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Proof verification upper bound on the Mondrian Art Problem](https://lefttosolve.com/p/mse-3398377).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

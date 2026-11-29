@@ -24,3 +24,10 @@ Submit a JSON rank word, integer upper bound and two base64-encoded gzip proof t
 ## What CI checks
 
 CI checks the submitted proof trees: they must exhaust the weighted-poset representation of sublattices, and each resolution step is replayed exactly. It does not check that this representation captures every closed family. That equivalence, and the window lemma behind the published endpoints, are premises from the cited manuscripts and are not refereed here.
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Erdős Problem 1183 — i](https://lefttosolve.com/p/Erdos1183.erdos_1183.parts.i).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

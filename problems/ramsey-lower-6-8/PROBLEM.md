@@ -22,3 +22,10 @@ Published in arXiv:2610.12122, with a CC BY 4.0 witness.
 [Published source](https://github.com/fritzcremer/ramsey-lower-bounds/blob/9382a5eb8e6ec634873cea0850b133764e0eecbf/R6_8/n134-gpt-6.1-sol.g6)
 
 [Author licence](https://github.com/fritzcremer/ramsey-lower-bounds/blob/9382a5eb8e6ec634873cea0850b133764e0eecbf/LICENSE). Converted to hexadecimal adjacency rows.
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [What is the complexity of determining Ramsey Number?](https://lefttosolve.com/p/mo-204254).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

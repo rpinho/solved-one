@@ -30,3 +30,10 @@ Submit exact rational `scale` and `angle`, a truncation index `terms` between 3 
 ## What CI checks
 
 CI bounds the modulus of the submitted bilateral series using finite coefficients and a uniform tail bound. The conclusion for the liminf of the entire-function ratio uses He–Tang's construction in Theorem 2.8.
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Erdős Problem 513](https://lefttosolve.com/p/Erdos513.erdos_513).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

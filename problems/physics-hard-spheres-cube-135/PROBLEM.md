@@ -24,3 +24,10 @@ Eckard Specht maintains the Packomania table. Lu Peng held the earlier table ent
 Submit a JSON object with `centres`, a list of 135 points of dimension 3. Encode coordinates as integers in units of 10^-24. The cube uses the corner at the origin. The checker computes the limiting wall distance and half the minimum pair distance using exact integer arithmetic. It rounds the certified radius down to a multiple of 10^-24. The new certified radius must be strictly larger.
 
 The coordinates are published by Meadows under [CC0 1.0](https://github.com/TheBenMeadows/packing-records/blob/46ff715485e325fb92413a5eb4458fd54587a1fb/LICENSE).
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3)).](https://lefttosolve.com/p/oeis-a084824).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

@@ -27,3 +27,10 @@ that their union has size `binom(19,6)`.
 ## Source
 
 The published design is by **Chanhun Jeong**. The certificate encodes the source's block list as JSON. [Commit-pinned construction](https://github.com/keyolk/covering-designs/blob/b42aad566c3f1ceb726fc65b26fd153deb51d5eb/covers/C_19_10_6_229.txt). [Archived source row](best/jeong-2026-11-28.json).
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Combinatorial covering designs](https://lefttosolve.com/p/opg-covering-designs).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

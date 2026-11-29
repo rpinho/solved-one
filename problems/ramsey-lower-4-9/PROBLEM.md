@@ -20,3 +20,10 @@ Supply JSON with vertices and red_rows_hex, one lowercase hexadecimal integer pe
 Incumbent from Exoo’s published Ramsey constructions and Table Ia of the dynamic survey. The published entries equal to one denote red edges in this certificate.
 
 [Published source](https://cs.indstate.edu/ge/RAMSEY/r4.9.72)
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [What is the complexity of determining Ramsey Number?](https://lefttosolve.com/p/mo-204254).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

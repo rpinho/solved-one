@@ -20,3 +20,10 @@ Supply JSON with vertices and red_rows_hex, one lowercase hexadecimal integer pe
 Leaps in Bounds source attribution: exoo-tatarevic-2015. Witness archived there by daniel-munro. The graph6 edges are blue in this submission format.
 
 [Published source](https://github.com/daniel-munro/leaps-in-bounds/blob/c563a3eaae9e1b26f07db508a6b2f9857cc3872f/certificates/ramsey/ramsey-5-10-lower-149.yml)
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [What is the complexity of determining Ramsey Number?](https://lefttosolve.com/p/mo-204254).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

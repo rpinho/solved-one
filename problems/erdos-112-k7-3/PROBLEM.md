@@ -22,3 +22,10 @@ Submit `vertices` at most 150 and `arcs` as ordered pairs of distinct zero-based
 [Problem](https://www.erdosproblems.com/112) · [Pinned certificate](https://github.com/05oz/certify/blob/3b61218c773c717839bc773bacbe7e66c55cef68/k36/certificates/k73_N38.json)
 
 Certificate data licence: [CC-BY-4.0 (Orden)](https://doi.org/10.5281/zenodo.24390891).
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Erdős Problem 112](https://lefttosolve.com/p/erdos-112).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

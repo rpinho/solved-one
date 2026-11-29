@@ -22,3 +22,10 @@ The [Cambridge Cluster Database, Riesz s = 1](https://www-wales.ch.cam.ac.uk/~wa
 ## Submission
 
 Submit a JSON object with `directions` containing 1382 vectors of three integers each. Each vector must be nonzero and each integer must have absolute value below 10^50. The checker normalizes each direction mathematically and encloses all pair energies using integer square roots and outward rounding. Coincident directions and pairs too close to separate at the checker's 10^-28 interval precision are invalid. The checker rounds the upper energy bound upward to seven decimal places. The certified value must be strictly below the current best at that precision.
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Thomson problem](https://lefttosolve.com/p/wp-thomson-problem).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

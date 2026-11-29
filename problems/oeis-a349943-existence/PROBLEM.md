@@ -20,3 +20,10 @@ Zhi-Wei Sun stated the conjecture and supplied the original sequence data. The p
 Submit one UTF-8 JSON file. Use one integer key `n` between 0 and 20,000,000. The checker clears the denominator and exhausts the fourth powers. By Fermat's two-square theorem, a positive residual is a sum of two squares exactly when every prime congruent to 3 modulo 4 has even valuation. The checker uses exact trial division. A square pair can be sorted and zero also qualifies. The checker accepts only if the search is exhaustive and no representation exists. The upper input limit bounds the verification work.
 
 Sequence data from The On-Line Encyclopedia of Integer Sequences, [CC BY-SA 4.0](https://oeis.org/wiki/The_OEIS_End-User_License_Agreement).
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [A349943: Number of ways to write n as a^4 + (b^4 + c^2 + d^2)/9, where a,b,c,d are nonnegative integers with c <= d.](https://lefttosolve.com/p/oeis-a349943).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

@@ -20,3 +20,10 @@ Supply JSON with vertices and red_rows_hex, one lowercase hexadecimal integer pe
 Leaps in Bounds source attribution: exoo-2013. Witness archived there by daniel-munro. The graph6 edges are blue in this submission format.
 
 [Published source](https://github.com/daniel-munro/leaps-in-bounds/blob/c563a3eaae9e1b26f07db508a6b2f9857cc3872f/certificates/ramsey/ramsey-3-11-lower-47.yml)
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Erdős Problem 165](https://lefttosolve.com/p/Erdos165.erdos_165).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

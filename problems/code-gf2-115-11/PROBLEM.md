@@ -20,3 +20,10 @@ Submit a JSON generator matrix in generator and its exact minimum Hamming distan
 CodeTables publishes a lower bound of 51 and an upper bound of 52. Credit follows the source when it identifies a constructor. The CodeTables project is maintained by Markus Grassl.
 
 [Published source](https://www.codetables.de/BKLC/BKLC.php?q=2&n=115&k=11)
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Relations between the parameters of the Best Linear Code](https://lefttosolve.com/p/mo-233553).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

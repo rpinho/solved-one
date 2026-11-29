@@ -30,3 +30,10 @@ Certificate data licence: [CC-BY-4.0 (Mosaic Intelligence)](https://doi.org/10.5
 ## What CI checks
 
 CI checks the pushforward distributions and the certified entropy ratio. The cardinality lower bound uses the typical-set transfer for independent repetitions of the laws, as in the entropy formulation cited above.
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Arithmetic Kakeya conjecture (Katz–Tao)](https://lefttosolve.com/p/aist-arithmetic-kakeya-conjecture).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

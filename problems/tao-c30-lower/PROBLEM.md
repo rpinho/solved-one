@@ -24,3 +24,10 @@ Submit a JSON object with `mean_certificate` and `profile_certificate` fields as
 ## What CI checks
 
 CI checks the numerical hypotheses for the root enclosure, the leaf-count profile and the exponent in the cited two-leaf argument. The implication for permutations avoiding 1324 rests on the combinatorial argument in the linked derivation.
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Residual structure and growing inversion-monotonicity regions for 1324-avoiding permutations](https://lefttosolve.com/p/arxiv-2609.06717).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

@@ -26,3 +26,10 @@ I converted the pinned Atris height fractions to common-denominator integer heig
 Submit `heights` as 2 to 120,000 nonnegative integers up to 2^60, with positive sum. They give equal cells covering [−1/4,1/4]. The convolution interpolates between grid knots, whose values are cell width times the coefficients of the square of the height polynomial. The checker computes all coefficients, then divides the maximum by the square of the integral.
 
 Certificate data licence: [MIT (Atris Labs)](https://github.com/atrislabs/records/blob/1fa857a021ddbb4064708daf336758b866f75cb4/LICENSE).
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Tao's Optimization constant 1a / An autocorrelation constant related to Sidon sets — mem Ico c1a](https://lefttosolve.com/p/Constant1a.mem_Ico_c1a).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

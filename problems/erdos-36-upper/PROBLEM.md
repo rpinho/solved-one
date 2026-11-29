@@ -22,3 +22,10 @@ Submit a common integer `denominator` d and a list `values` of between 2 and 120
 [Tao definition](https://github.com/teorth/optimizationproblems/blob/83e93c372e2e4889b12e5ada3a7c3422521e7baf/constants/1b.md) · [Erdős statement](https://www.erdosproblems.com/36) · [Samar's pinned profile](https://github.com/jsamar/erdos-min-overlap-record/tree/3d74740267b1895147cc0fd054e4654cc54977eb/c1b_37632)
 
 Certificate data licence: [MIT (Samar)](https://github.com/jsamar/erdos-min-overlap-record/blob/3d74740267b1895147cc0fd054e4654cc54977eb/LICENSE).
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Erdős Problem 36 — upper](https://lefttosolve.com/p/Erdos36.erdos_36.variants.upper).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

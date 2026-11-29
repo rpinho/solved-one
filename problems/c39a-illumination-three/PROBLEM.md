@@ -24,3 +24,10 @@ I rebuilt the cube. Opposing face normals make each pair of distinct vertices in
 ## Submission
 
 Submit bounded-polytope data using `planes` as [nx,ny,nz,b] for inequalities n·x≤b, with b positive. The checker may intersect with a box strictly containing the listed `vertices`. Give a claimed `colors` lower bound and `obstructions` with two to four vertex indices and positive `terms` [active plane index, multiplier]. The weighted normals must sum to zero. A direction cannot illuminate an entire obstructed subset. The checker exhausts partitions to show fewer directions cannot suffice.
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Illumination (Levi–Hadwiger–Gohberg–Markus) conjecture](https://lefttosolve.com/p/wpc-illumination-conjecture).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

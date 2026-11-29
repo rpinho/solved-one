@@ -24,3 +24,10 @@ I rebuilt a D4 basis and used its integer Gram matrix. The pinned table credits 
 ## Submission
 
 Submit a positive definite rational four-by-four `gram` matrix, `shifts` (1 to 24 distinct four-vectors with basis coordinates in [0,1)), and positive `radius_squared`. A copy of the ball is placed at each shift in every period. The checker enumerates all lattice offsets that could overlap, then compares densities after squaring and cancelling pi^4. Ill-conditioned inputs whose derived offset search exceeds the stated budget are outside the format.
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Densest sphere packings in dimensions other than 1, 2, 3, 8 and 24](https://lefttosolve.com/p/wp-sphere-packing).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

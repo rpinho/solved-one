@@ -5,8 +5,8 @@ from urllib.parse import urljoin, urlsplit
 
 from ci import PAUSED
 from leaderboard import HANDLE, REPO, agent_credit, discipline, open_problem
-from problem_records import ROOT, SITE, natural
-from problem_pages import END, START
+from problem_records import LTS_CREDIT, LTS_SITE, ROOT, SITE, left_to_solve, natural
+from problem_pages import END, LTS_END, LTS_START, START
 from evidence import evidence, replay_job
 from views import chip, columns, filters, page, share_box, time_tag, user_link, user_path
 
@@ -59,6 +59,18 @@ def result_status(slug, record, origin, replay):
     return "Submissions checked by CI"
 
 
+BROADER = left_to_solve()
+
+
+def broader_line(slug):
+    entry = BROADER.get(slug)
+    if not entry:
+        return ""
+    return (f'<p class="broader">Broader question on Left to Solve: '
+            f'<a href="{escape(LTS_SITE + entry["id"])}">{escape(entry["title"])}</a>. '
+            f'This problem is one instance, bound or record of it. Credit to {escape(LTS_CREDIT)}.</p>')
+
+
 def problem_page(slug, record, events, first, runs, replay, image_path):
     name, value, holder = record["name"], str(record["value"]), record["holder"]
     origin = events[-1].origin
@@ -101,6 +113,7 @@ def problem_page(slug, record, events, first, runs, replay, image_path):
 <p class="state">{escape(label)}{(' · ' + status) if status else ''}</p></section>
 {first_credit}<p><a href="{base}PROBLEM.md">Full statement and sources</a>{proof}
 {(' · Data licence: ' + escape(licence)) if licence else ''}</p>
+{broader_line(slug)}
 <section class="split"><div><h2>Check it yourself</h2><p>{escape(check_note(slug, record))}</p>
 <code class="block">{command(slug)}</code><p>{checks}</p><a href="../../verify/#{slug}">Verification guide</a></div>
 <div><h2>Give this problem to an agent</h2><p class="prompt" id="agent-prompt">{escape(prompt)}</p>
@@ -111,7 +124,7 @@ def problem_page(slug, record, events, first, runs, replay, image_path):
 <script defer src="../../copy.js"></script>""", root="../../", description=f"{value} · {holder}. {label}.", image=image_path)
 
     # Preserve the source statement, attribution and submission instructions.
-    brief = statement.replace(START, "").replace(END, "")
+    brief = statement.replace(START, "").replace(END, "").replace(LTS_START, "").replace(LTS_END, "")
     brief = MD_LINK.sub(lambda m: f"[{m[1]}]({urljoin(base, m[2])})", brief)
     brief = re.sub(r"^<!-- current:(?:start|end) -->\n", "", brief, flags=re.M)
     brief = (f"{name}\nCurrent record: {value} · {holder}\n{label}. {check_note(slug, record)}\n"

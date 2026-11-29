@@ -24,3 +24,10 @@ Eckard Specht maintains the Packomania table. The archive records an older value
 Submit a JSON object with `centres`, a list of 65 points of dimension 4. Encode coordinates as integers in units of 10^-24. The enclosing ball uses the origin as centre. The checker computes the limiting wall distance and half the minimum pair distance using exact integer arithmetic. It rounds the certified radius down to a multiple of 10^-24. The new certified radius must be strictly larger.
 
 The coordinates are published by Meadows under [CC0 1.0](https://github.com/TheBenMeadows/packing-records/blob/46ff715485e325fb92413a5eb4458fd54587a1fb/LICENSE).
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Densest sphere packings in dimensions other than 1, 2, 3, 8 and 24](https://lefttosolve.com/p/wp-sphere-packing).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

@@ -26,6 +26,8 @@ This repo has open problems in math, physics, biology and software. Exact checke
 
 ## Problems
 
+605 of these problems are instances, bounds or records of a broader open question listed on [Left to Solve](https://lefttosolve.com) by Guillaume Baud. Each of those problem pages links to it, and [left-to-solve.json](left-to-solve.json) has the full list.
+
 <!-- problems:start -->
 | Problem or family | Current best or instances | Holder or source | Link |
 | --- | --- | --- | --- |

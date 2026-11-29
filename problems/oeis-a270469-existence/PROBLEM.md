@@ -20,3 +20,10 @@ Zhi-Wei Sun stated the conjecture and supplied the original sequence data. The p
 Submit one UTF-8 JSON file. Use one integer key `n` between 1 and 130,000,000. The checker clears denominators, enumerates every possible value of the bounded summands and tests the residual quadratic with its exact integer discriminant and root conditions. The checker accepts only if the search is exhaustive and no representation exists. The upper input limit bounds the verification work.
 
 Sequence data from The On-Line Encyclopedia of Integer Sequences, [CC BY-SA 4.0](https://oeis.org/wiki/The_OEIS_End-User_License_Agreement).
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [A270469: Number of ordered ways to write n = x^3 + y\*(y+1) + z\*(3\*z+2), where x and y are nonnegative integers and z is a nonzero integer.](https://lefttosolve.com/p/oeis-a270469).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

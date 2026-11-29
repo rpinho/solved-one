@@ -22,3 +22,10 @@ Submit a JSON object with `factors` and `products`. Each factor is a list of 10-
 The checker tests containment and equal pairwise intersections coordinate by coordinate. In a Sperner family, an intersection-equal triple with a repeated set must be constant. This lets the checker handle repeated boxes and repeated product labels without expanding billions of sets. It recomputes the four port counts from the mask data and compares exact algebraic rates.
 
 To iterate, pair opposite port memberships and erase the two glued points. A containment lifts to a strict containment on one side if the glued bits differ. With equal bits, both sides must agree. For an intersection-equal triple, one side has zero, one or three restored ones. That side still has equal pairwise intersections and must be constant. The opposite memberships force the other side to be constant too. This preserves the antichain and sunflower-free properties and makes the chain count injective. Each new block adds 52 points. With counts in order `N00,N01,N10,N11`, the transfer matrix has rows `(N01,N00)` and `(N11,N10)`. The lower bound is its Perron root raised to the power `1/52`. The displayed decimal is rounded down and acceptance uses the exact Perron root. [Gluing and transfer-count references](https://github.com/teorth/optimizationproblems/blob/main/constants/49a.md)
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Sunflower conjecture](https://lefttosolve.com/p/wp-sunflower-conjecture).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

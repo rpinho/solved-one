@@ -24,3 +24,10 @@ I rebuilt a planar-layer decomposition of the join of a six-clique and a five-cy
 ## Submission
 
 Submit two `layers`, each an array of clockwise neighbor lists for the same 1 to 40 vertices. Reciprocal lists define a rotation system. The checker traverses the facial boundary walks and tests Euler characteristic two in each connected component. It computes the chromatic number of the union by exact search.
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Earth–Moon problem](https://lefttosolve.com/p/wp-earth-moon-problem).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

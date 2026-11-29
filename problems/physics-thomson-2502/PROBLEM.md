@@ -22,3 +22,10 @@ Tao Wang's [open dataset](https://doi.org/10.5281/zenodo.24028585) publishes a c
 ## Submission
 
 Submit a JSON object with `directions` containing 2502 vectors of three integers each. Each vector must be nonzero and each integer must have absolute value below 10^50. The checker normalizes each direction mathematically and encloses all pair energies using integer square roots and outward rounding. Coincident directions and pairs too close to separate at the checker's 10^-28 interval precision are invalid. A candidate's upper energy endpoint must be below the incumbent's lower endpoint.
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Thomson problem](https://lefttosolve.com/p/wp-thomson-problem).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

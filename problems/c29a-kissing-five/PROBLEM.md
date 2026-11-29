@@ -24,3 +24,10 @@ I rebuilt the forty roots of the D5 lattice from the pinned table’s Korkine–
 ## Submission
 
 Submit `points`, an array of at most 100 distinct five-dimensional integer or rational vectors. All must have the same positive squared norm. Their pairwise dot products must be at most half that norm. A common rescaling gives the kissing configuration.
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Kissing number problem for dimensions other than 1, 2, 3, 4, 8 and 24](https://lefttosolve.com/p/wp-kissing-number-problem-for-dimensions-other-than-1-2-3-4-8-and-24).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

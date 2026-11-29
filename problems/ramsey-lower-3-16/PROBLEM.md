@@ -20,3 +20,10 @@ Supply JSON with vertices and red_rows_hex, one lowercase hexadecimal integer pe
 Incumbent from Exoo’s published Ramsey constructions and the dynamic survey.
 
 [Published source](https://cs.indstate.edu/ge/RAMSEY/cay316.81.5.34)
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Erdős Problem 165](https://lefttosolve.com/p/Erdos165.erdos_165).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

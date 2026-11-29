@@ -27,3 +27,10 @@ that their union has size `binom(15,5)`.
 ## Source
 
 The La Jolla Coverings Repository archive, maintained by Daniel M. Gordon, credits **Jan de Heer**. [Version 1.2.1 source bounds and block lists](https://doi.org/10.5281/zenodo.24119701). The archived block list is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Certificate attribution](best/ATTRIBUTION.md).
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Combinatorial covering designs](https://lefttosolve.com/p/opg-covering-designs).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

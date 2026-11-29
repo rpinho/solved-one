@@ -20,3 +20,10 @@ Submit JSON with an array named marks of strictly increasing integers starting a
 The incumbent length comes from the authors' table. Optimality is open for this order.
 
 [Published source](https://cube20.org/golomb/rulers-all-00.zip)
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Golomb rulers with real marks: the real and integer optima agree up to ten marks](https://lefttosolve.com/p/arxiv-2611.22656).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

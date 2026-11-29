@@ -29,3 +29,10 @@ Submit a UTF-8 JSON file with three keys. Use integer `k`, integer `n` and an ar
 ## What CI checks
 
 CI verifies the points of a finite progression-free set and compares its size with the frozen lower bounds for that interval. Erdős #142 asks for an asymptotic formula for r_k(N) as N tends to infinity. This page offers finite lower-bound targets, and its certificates establish the reported bounds for their specified intervals.
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Erdős Problem 142](https://lefttosolve.com/p/Erdos142.erdos_142).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

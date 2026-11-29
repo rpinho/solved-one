@@ -2,6 +2,7 @@
 
 ## 2026-11-29
 
+- Added a "Broader question on Left to Solve" link to 605 problem pages. Each of these problems is one instance, bound or record of an open question that Left to Solve lists, and all 605 stay here. The list is in [left-to-solve.json](left-to-solve.json). Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
 - Removed 10 problems that Left to Solve already lists, so there is one home for each problem. Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
   - `erdos-137-powerful-product` → [Erdos137.erdos_137](https://lefttosolve.com/p/Erdos137.erdos_137)
   - `erdos-7-odd-cover` → [Erdos7.erdos_7](https://lefttosolve.com/p/Erdos7.erdos_7)

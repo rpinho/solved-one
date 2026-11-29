@@ -20,3 +20,10 @@ Supply JSON with colors, an ordered string with one symbol per position from 012
 Published by Leaps in Bounds on 2026-11-24, crediting Luca Amaru and Synopsys.
 
 [Published source](https://github.com/daniel-munro/leaps-in-bounds/blob/c563a3eaae9e1b26f07db508a6b2f9857cc3872f/certificates/van-der-waerden/van-der-waerden-8-3-lower-535.yml)
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Values of the Van der Waerden numbers](https://lefttosolve.com/p/wp-values-of-the-van-der-waerden-numbers).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

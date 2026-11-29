@@ -26,3 +26,10 @@ Coordinates by Vidit Patankar under the [MIT License](best/UPSTREAM-LICENSE.txt)
 ## Submission
 
 Submit `centres`, a JSON array of 1089 points with 2 integer coordinates each, with one unit equal to 10⁻³⁶. The origin is the centre of the container. The checker uses the squared distances between all pairs and the wall clearances to compute a certified radius rounded down to 18 decimal places. The new certified radius must be strictly larger.
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n.](https://lefttosolve.com/p/oeis-a023393).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

@@ -36,3 +36,10 @@ positive radial normalization. The checker compares dot products divided by
 the product of vector norms using exact signed integer comparisons. It
 rounds the largest cosine upward to twelve decimal places. A submission
 must give a strictly smaller certified cosine.
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Tammes problem for numbers of nodes greater than 14 (except 24).](https://lefttosolve.com/p/wp-tammes-problem-for-numbers-of-nodes-greater-than-14-except-24).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

@@ -24,3 +24,10 @@ I used Heule’s coordinates and edges and rebuilt the three symmetry-breaking u
 ## Submission
 
 Submit `radicands` (distinct small primes), a positive common `denominator`, two coordinates per entry in `vertices`, and zero-based `edges`. A coordinate lists coefficients on square roots of products of the radicands in bit-mask order. Give `colors` (the number ruled out), a symmetry-breaking `clique`, and `proof` as base85 of an XZ-compressed textual reverse-unit-propagation refutation with optional clause deletions. The checker reconstructs the coloring clauses, verifies each edge length, and tests the proof through the empty clause.
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Erdős Problem 508 — HadwigerNelsonProblem](https://lefttosolve.com/p/Erdos508.HadwigerNelsonProblem).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

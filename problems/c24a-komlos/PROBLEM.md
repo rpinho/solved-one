@@ -24,3 +24,10 @@ I rebuilt Kunisky’s complete binary-tree scheme. Give each branching node its 
 ## Submission
 
 Submit `matrix` with order up to 17 and integer or rational entries whose common denominator fits in 4,096 bits. The checker enumerates all signings up to global reversal. The incumbent uses `branches` (two opposite unit signs) and a unit `dummy` sign to specify the exact infinite family.
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Optimal constant in the Komlós vector-balancing theorem](https://lefttosolve.com/p/aist-optimal-komlos-constant).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

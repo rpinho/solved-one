@@ -1,0 +1,2422 @@
+{
+ "c1a-sidon-autocorrelation": {
+  "id": "Constant1a.mem_Ico_c1a",
+  "title": "Tao's Optimization constant 1a / An autocorrelation constant related to Sidon sets — mem Ico c1a"
+ },
+ "c24a-komlos": {
+  "id": "aist-optimal-komlos-constant",
+  "title": "Optimal constant in the Komlós vector-balancing theorem"
+ },
+ "c27a-plane-chromatic": {
+  "id": "Erdos508.HadwigerNelsonProblem",
+  "title": "Erdős Problem 508 — HadwigerNelsonProblem"
+ },
+ "c27b-biplanar-chromatic": {
+  "id": "wp-earth-moon-problem",
+  "title": "Earth–Moon problem"
+ },
+ "c29a-kissing-five": {
+  "id": "wp-kissing-number-problem-for-dimensions-other-than-1-2-3-4-8-and-24",
+  "title": "Kissing number problem for dimensions other than 1, 2, 3, 4, 8 and 24"
+ },
+ "c36a-packing-four": {
+  "id": "wp-sphere-packing",
+  "title": "Densest sphere packings in dimensions other than 1, 2, 3, 8 and 24"
+ },
+ "c39a-illumination-three": {
+  "id": "wpc-illumination-conjecture",
+  "title": "Illumination (Levi–Hadwiger–Gohberg–Markus) conjecture"
+ },
+ "c3b-kakeya-sum-difference": {
+  "id": "aist-arithmetic-kakeya-conjecture",
+  "title": "Arithmetic Kakeya conjecture (Katz–Tao)"
+ },
+ "c49-sunflower": {
+  "id": "wp-sunflower-conjecture",
+  "title": "Sunflower conjecture"
+ },
+ "c51a-erdos-maximum-term": {
+  "id": "Erdos513.erdos_513",
+  "title": "Erdős Problem 513"
+ },
+ "code-gf2-100-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-101-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-102-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-104-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-105-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-108-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-109-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-110-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-111-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-112-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-113-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-114-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-115-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-116-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-117-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-117-9": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-118-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-119-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-121-9": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-122-10": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-122-9": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-35-10": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-36-10": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-36-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-37-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-43-10": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-44-10": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-44-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-45-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-47-10": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-52-10": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-55-10": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-68-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-69-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-74-9": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-75-9": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-77-9": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-78-9": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-79-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-80-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-82-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-84-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-85-9": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-90-9": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-91-10": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-91-9": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-92-10": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-92-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-92-9": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-93-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-93-9": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-94-10": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-94-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-94-9": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-95-10": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-95-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-96-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-97-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-97-9": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "code-gf2-98-11": {
+  "id": "mo-233553",
+  "title": "Relations between the parameters of the Best Linear Code"
+ },
+ "covering-design-11-6-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-12-7-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-12-7-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-13-5-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-13-6-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-13-7-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-13-8-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-13-8-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-13-8-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-13-9-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-13-9-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-14-10-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-14-10-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-14-5-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-14-6-3": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-14-7-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-14-7-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-14-8-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-14-8-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-14-8-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-14-9-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-14-9-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-14-9-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-15-10-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-15-10-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-15-10-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-15-10-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-15-11-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-15-5-3": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-15-5-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-15-6-3": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-15-6-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-15-6-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-15-7-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-15-7-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-15-8-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-15-8-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-15-8-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-15-8-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-15-9-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-15-9-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-15-9-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-15-9-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-10-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-10-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-10-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-10-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-10-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-11-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-11-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-11-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-11-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-12-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-5-3": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-5-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-6-3": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-6-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-6-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-7-3": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-7-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-7-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-7-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-8-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-8-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-8-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-9-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-9-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-9-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-16-9-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-10-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-10-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-10-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-10-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-10-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-11-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-11-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-11-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-11-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-11-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-12-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-12-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-13-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-5-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-6-3": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-6-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-6-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-7-3": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-7-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-7-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-7-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-8-3": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-8-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-8-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-8-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-8-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-9-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-9-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-9-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-9-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-17-9-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-10-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-10-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-10-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-10-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-10-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-11-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-11-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-11-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-11-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-11-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-12-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-12-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-12-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-13-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-13-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-13-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-5-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-6-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-6-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-7-3": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-7-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-7-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-7-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-8-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-8-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-8-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-9-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-9-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-9-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-9-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-18-9-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-10-3": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-10-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-10-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-10-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-10-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-10-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-11-3": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-11-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-11-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-11-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-11-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-11-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-12-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-12-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-12-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-12-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-12-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-13-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-13-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-13-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-13-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-14-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-14-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-14-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-4-3": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-5-3": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-5-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-6-3": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-6-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-6-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-7-3": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-7-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-7-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-7-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-8-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-8-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-8-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-8-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-9-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-9-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-9-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-9-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-19-9-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-10-3": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-10-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-10-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-10-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-10-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-10-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-11-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-5-3": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-5-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-6-3": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-6-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-6-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-7-3": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-7-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-7-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-7-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-8-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-8-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-8-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-8-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-9-3": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-9-4": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-9-5": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-9-6": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-9-7": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "covering-design-20-9-8": {
+  "id": "opg-covering-designs",
+  "title": "Combinatorial covering designs"
+ },
+ "erdos-112-k3-6": {
+  "id": "erdos-112",
+  "title": "Erdős Problem 112"
+ },
+ "erdos-112-k7-3": {
+  "id": "erdos-112",
+  "title": "Erdős Problem 112"
+ },
+ "erdos-112-k8-3": {
+  "id": "erdos-112",
+  "title": "Erdős Problem 112"
+ },
+ "erdos-1182-slope": {
+  "id": "Erdos1182.erdos_1182.variants.brandt_expects",
+  "title": "Erdős Problem 1182 — brandt expects"
+ },
+ "erdos-1183-f20": {
+  "id": "Erdos1183.erdos_1183.parts.i",
+  "title": "Erdős Problem 1183 — i"
+ },
+ "erdos-1183-f22": {
+  "id": "Erdos1183.erdos_1183.parts.i",
+  "title": "Erdős Problem 1183 — i"
+ },
+ "erdos-1183-f23": {
+  "id": "Erdos1183.erdos_1183.parts.i",
+  "title": "Erdős Problem 1183 — i"
+ },
+ "erdos-142": {
+  "id": "Erdos142.erdos_142",
+  "title": "Erdős Problem 142"
+ },
+ "erdos-149-strong-edge-colouring": {
+  "id": "opg-strong-edge-colouring-conjecture",
+  "title": "Strong edge colouring conjecture"
+ },
+ "erdos-36-upper": {
+  "id": "Erdos36.erdos_36.variants.upper",
+  "title": "Erdős Problem 36 — upper"
+ },
+ "golomb-ruler-29": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-30": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-31": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-32": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-33": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-34": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-35": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-36": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-37": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-38": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-39": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-40": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-41": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-42": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-43": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-44": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-45": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-46": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-47": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-48": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-49": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-50": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-51": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-52": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-53": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-54": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-55": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-56": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-57": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-58": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-59": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-60": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-61": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-62": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-63": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-64": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-65": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-66": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-67": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-68": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-69": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-70": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-71": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-72": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-73": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-74": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-75": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-76": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-77": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-78": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-79": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-80": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-81": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-82": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-83": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-84": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-85": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-86": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-87": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "golomb-ruler-88": {
+  "id": "arxiv-2611.22656",
+  "title": "Golomb rulers with real marks: the real and integer optima agree up to ten marks"
+ },
+ "oeis-a250000-n21": {
+  "id": "oeis-a308632",
+  "title": "A308632: Largest aggressor for the maximum number of peaceable coexisting queens as given in A250000."
+ },
+ "oeis-a250000-n22": {
+  "id": "oeis-a308632",
+  "title": "A308632: Largest aggressor for the maximum number of peaceable coexisting queens as given in A250000."
+ },
+ "oeis-a250000-n23": {
+  "id": "oeis-a308632",
+  "title": "A308632: Largest aggressor for the maximum number of peaceable coexisting queens as given in A250000."
+ },
+ "oeis-a250000-n24": {
+  "id": "oeis-a308632",
+  "title": "A308632: Largest aggressor for the maximum number of peaceable coexisting queens as given in A250000."
+ },
+ "oeis-a250000-n25": {
+  "id": "oeis-a308632",
+  "title": "A308632: Largest aggressor for the maximum number of peaceable coexisting queens as given in A250000."
+ },
+ "oeis-a250000-n26": {
+  "id": "oeis-a308632",
+  "title": "A308632: Largest aggressor for the maximum number of peaceable coexisting queens as given in A250000."
+ },
+ "oeis-a250000-n27": {
+  "id": "oeis-a308632",
+  "title": "A308632: Largest aggressor for the maximum number of peaceable coexisting queens as given in A250000."
+ },
+ "oeis-a250000-n28": {
+  "id": "oeis-a308632",
+  "title": "A308632: Largest aggressor for the maximum number of peaceable coexisting queens as given in A250000."
+ },
+ "oeis-a250000-n29": {
+  "id": "oeis-a308632",
+  "title": "A308632: Largest aggressor for the maximum number of peaceable coexisting queens as given in A250000."
+ },
+ "oeis-a250000-n30": {
+  "id": "oeis-a308632",
+  "title": "A308632: Largest aggressor for the maximum number of peaceable coexisting queens as given in A250000."
+ },
+ "oeis-a262944-existence": {
+  "id": "oeis-a262944",
+  "title": "A262944: Number of ordered pairs (x,y) with x >= 0 and y > 0 such that n - x^4 - y*(y+1)/2 is a square or a pentagonal number."
+ },
+ "oeis-a262954-existence": {
+  "id": "oeis-a262954",
+  "title": "A262954: Number of ordered pairs (x,y) with x >= 0 and y > 0 such that n - x^4 - y*(y+1)/2 has the form z^2 or 8*z^2."
+ },
+ "oeis-a262955-existence": {
+  "id": "oeis-a262955",
+  "title": "A262955"
+ },
+ "oeis-a270469-existence": {
+  "id": "oeis-a270469",
+  "title": "A270469: Number of ordered ways to write n = x^3 + y*(y+1) + z*(3*z+2), where x and y are nonnegative integers and z is a nonzero integer."
+ },
+ "oeis-a270488-existence": {
+  "id": "oeis-a270488",
+  "title": "A270488: Number of ordered ways to write n = x^2 + y*(y+1) + z*(z^2+1), where x, y and z are nonnegative integers."
+ },
+ "oeis-a270516-existence": {
+  "id": "oeis-a270516",
+  "title": "A270516: Number of ordered ways to write n = x^3*(x+1) + y*(y+1)/2 + z*(3z+2), where x and y are nonnegative integers, and z is an integer."
+ },
+ "oeis-a270533-existence": {
+  "id": "oeis-a270533",
+  "title": "A270533: Number of ordered ways to write n = x^4 + x^3 + y^2 + z*(3z-1)/2, where x and y are nonnegative integers, and z is an integer."
+ },
+ "oeis-a270616-existence": {
+  "id": "oeis-a270616",
+  "title": "A270616"
+ },
+ "oeis-a270705-existence": {
+  "id": "oeis-a270705",
+  "title": "A270705"
+ },
+ "oeis-a270706-existence": {
+  "id": "oeis-a270706",
+  "title": "A270706"
+ },
+ "oeis-a276523-n67": {
+  "id": "mse-3398377",
+  "title": "Proof verification upper bound on the Mondrian Art Problem"
+ },
+ "oeis-a276523-n71": {
+  "id": "mse-3398377",
+  "title": "Proof verification upper bound on the Mondrian Art Problem"
+ },
+ "oeis-a276523-n76": {
+  "id": "mse-3398377",
+  "title": "Proof verification upper bound on the Mondrian Art Problem"
+ },
+ "oeis-a276523-n77": {
+  "id": "mse-3398377",
+  "title": "Proof verification upper bound on the Mondrian Art Problem"
+ },
+ "oeis-a276523-n79": {
+  "id": "mse-3398377",
+  "title": "Proof verification upper bound on the Mondrian Art Problem"
+ },
+ "oeis-a276523-n80": {
+  "id": "mse-3398377",
+  "title": "Proof verification upper bound on the Mondrian Art Problem"
+ },
+ "oeis-a276523-n81": {
+  "id": "mse-3398377",
+  "title": "Proof verification upper bound on the Mondrian Art Problem"
+ },
+ "oeis-a276523-n82": {
+  "id": "mse-3398377",
+  "title": "Proof verification upper bound on the Mondrian Art Problem"
+ },
+ "oeis-a276523-n86": {
+  "id": "mse-3398377",
+  "title": "Proof verification upper bound on the Mondrian Art Problem"
+ },
+ "oeis-a276523-n87": {
+  "id": "mse-3398377",
+  "title": "Proof verification upper bound on the Mondrian Art Problem"
+ },
+ "oeis-a276523-n88": {
+  "id": "mse-3398377",
+  "title": "Proof verification upper bound on the Mondrian Art Problem"
+ },
+ "oeis-a276523-n89": {
+  "id": "mse-3398377",
+  "title": "Proof verification upper bound on the Mondrian Art Problem"
+ },
+ "oeis-a276523-n90": {
+  "id": "mse-3398377",
+  "title": "Proof verification upper bound on the Mondrian Art Problem"
+ },
+ "oeis-a276523-n91": {
+  "id": "mse-3398377",
+  "title": "Proof verification upper bound on the Mondrian Art Problem"
+ },
+ "oeis-a276523-n92": {
+  "id": "mse-3398377",
+  "title": "Proof verification upper bound on the Mondrian Art Problem"
+ },
+ "oeis-a276523-n93": {
+  "id": "mse-3398377",
+  "title": "Proof verification upper bound on the Mondrian Art Problem"
+ },
+ "oeis-a276523-n94": {
+  "id": "mse-3398377",
+  "title": "Proof verification upper bound on the Mondrian Art Problem"
+ },
+ "oeis-a276523-n95": {
+  "id": "mse-3398377",
+  "title": "Proof verification upper bound on the Mondrian Art Problem"
+ },
+ "oeis-a276523-n96": {
+  "id": "mse-3398377",
+  "title": "Proof verification upper bound on the Mondrian Art Problem"
+ },
+ "oeis-a280356-existence": {
+  "id": "oeis-a280356",
+  "title": "A280356: Number of ways to write n as x^4 + y^3 + z^2 + 2^k, where x,y,z are nonnegative integers and k is a positive integer."
+ },
+ "oeis-a349942-existence": {
+  "id": "oeis-a349942",
+  "title": "A349942: Number of ways to write n as a^4 + b^2 + (c^4 + d^2)/25 with a,b,c,d nonnegative integers."
+ },
+ "oeis-a349943-existence": {
+  "id": "oeis-a349943",
+  "title": "A349943: Number of ways to write n as a^4 + (b^4 + c^2 + d^2)/9, where a,b,c,d are nonnegative integers with c <= d."
+ },
+ "physics-equal-circles-circle-100": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-101": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-102": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-103": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-104": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-1044": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-105": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-106": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-107": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-108": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-1088": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-1089": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-109": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-110": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-1108": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-111": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-112": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-113": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-114": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-115": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-116": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-117": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-118": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-119": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-120": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-816": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-86": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-87": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-88": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-89": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-90": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-91": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-919": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-92": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-93": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-94": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-95": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-96": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-97": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-98": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-circle-99": {
+  "id": "oeis-a023393",
+  "title": "A023393: Maximal number of circles of radius 1 that can be packed in a circle of radius n."
+ },
+ "physics-equal-circles-square-121": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-122": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-123": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-124": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-125": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-126": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-127": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-128": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-129": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-130": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-131": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-132": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-133": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-134": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-135": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-136": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-137": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-138": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-139": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-140": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-141": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-142": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-143": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-144": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-145": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-146": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-147": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-148": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-149": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-150": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-151": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-152": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-153": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-154": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-155": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-156": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-157": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-158": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-159": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-160": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-161": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-162": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-163": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-164": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-165": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-166": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-167": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-168": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-169": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-170": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-171": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-172": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-173": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-174": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-175": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-176": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-177": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-178": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-179": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-180": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-385": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-485": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-516": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-517": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-521": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-539": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-548": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-583": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-equal-circles-square-584": {
+  "id": "oeis-a084617",
+  "title": "A084617: Maximum number of circles with diameter 1 that can be packed in a square of side length n."
+ },
+ "physics-hard-balls-4d-59": {
+  "id": "wp-sphere-packing",
+  "title": "Densest sphere packings in dimensions other than 1, 2, 3, 8 and 24"
+ },
+ "physics-hard-balls-4d-62": {
+  "id": "wp-sphere-packing",
+  "title": "Densest sphere packings in dimensions other than 1, 2, 3, 8 and 24"
+ },
+ "physics-hard-balls-4d-63": {
+  "id": "wp-sphere-packing",
+  "title": "Densest sphere packings in dimensions other than 1, 2, 3, 8 and 24"
+ },
+ "physics-hard-balls-4d-64": {
+  "id": "wp-sphere-packing",
+  "title": "Densest sphere packings in dimensions other than 1, 2, 3, 8 and 24"
+ },
+ "physics-hard-balls-4d-65": {
+  "id": "wp-sphere-packing",
+  "title": "Densest sphere packings in dimensions other than 1, 2, 3, 8 and 24"
+ },
+ "physics-hard-balls-4d-68": {
+  "id": "wp-sphere-packing",
+  "title": "Densest sphere packings in dimensions other than 1, 2, 3, 8 and 24"
+ },
+ "physics-hard-balls-4d-71": {
+  "id": "wp-sphere-packing",
+  "title": "Densest sphere packings in dimensions other than 1, 2, 3, 8 and 24"
+ },
+ "physics-hard-balls-4d-72": {
+  "id": "wp-sphere-packing",
+  "title": "Densest sphere packings in dimensions other than 1, 2, 3, 8 and 24"
+ },
+ "physics-hard-balls-4d-73": {
+  "id": "wp-sphere-packing",
+  "title": "Densest sphere packings in dimensions other than 1, 2, 3, 8 and 24"
+ },
+ "physics-hard-spheres-cube-102": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-103": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-110": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-114": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-117": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-125": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-126": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-130": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-134": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-135": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-64": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-65": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-66": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-67": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-68": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-69": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-70": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-71": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-72": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-73": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-74": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-75": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-76": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-77": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-78": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-79": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-80": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-81": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-82": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-83": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-84": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-85": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-86": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-87": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-88": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-89": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-90": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-91": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-92": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-93": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-94": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-95": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-hard-spheres-cube-96": {
+  "id": "oeis-a084824",
+  "title": "A084824: Maximum number of spheres of diameter one that can be packed in a cube of volume n (i.e., with edge length n^(1/3))."
+ },
+ "physics-tammes-60": {
+  "id": "wp-tammes-problem-for-numbers-of-nodes-greater-than-14-except-24",
+  "title": "Tammes problem for numbers of nodes greater than 14 (except 24)."
+ },
+ "physics-tammes-72": {
+  "id": "wp-tammes-problem-for-numbers-of-nodes-greater-than-14-except-24",
+  "title": "Tammes problem for numbers of nodes greater than 14 (except 24)."
+ },
+ "physics-thomson-1382": {
+  "id": "wp-thomson-problem",
+  "title": "Thomson problem"
+ },
+ "physics-thomson-2000": {
+  "id": "wp-thomson-problem",
+  "title": "Thomson problem"
+ },
+ "physics-thomson-2502": {
+  "id": "wp-thomson-problem",
+  "title": "Thomson problem"
+ },
+ "physics-thomson-436": {
+  "id": "wp-thomson-problem",
+  "title": "Thomson problem"
+ },
+ "physics-thomson-572": {
+  "id": "wp-thomson-problem",
+  "title": "Thomson problem"
+ },
+ "physics-thomson-612": {
+  "id": "wp-thomson-problem",
+  "title": "Thomson problem"
+ },
+ "ramsey-lower-3-10": {
+  "id": "Erdos165.erdos_165",
+  "title": "Erdős Problem 165"
+ },
+ "ramsey-lower-3-11": {
+  "id": "Erdos165.erdos_165",
+  "title": "Erdős Problem 165"
+ },
+ "ramsey-lower-3-12": {
+  "id": "Erdos165.erdos_165",
+  "title": "Erdős Problem 165"
+ },
+ "ramsey-lower-3-13": {
+  "id": "Erdos165.erdos_165",
+  "title": "Erdős Problem 165"
+ },
+ "ramsey-lower-3-15": {
+  "id": "Erdos165.erdos_165",
+  "title": "Erdős Problem 165"
+ },
+ "ramsey-lower-3-16": {
+  "id": "Erdos165.erdos_165",
+  "title": "Erdős Problem 165"
+ },
+ "ramsey-lower-4-11": {
+  "id": "mo-204254",
+  "title": "What is the complexity of determining Ramsey Number?"
+ },
+ "ramsey-lower-4-12": {
+  "id": "mo-204254",
+  "title": "What is the complexity of determining Ramsey Number?"
+ },
+ "ramsey-lower-4-13": {
+  "id": "mo-204254",
+  "title": "What is the complexity of determining Ramsey Number?"
+ },
+ "ramsey-lower-4-14": {
+  "id": "mo-204254",
+  "title": "What is the complexity of determining Ramsey Number?"
+ },
+ "ramsey-lower-4-6": {
+  "id": "mo-204254",
+  "title": "What is the complexity of determining Ramsey Number?"
+ },
+ "ramsey-lower-4-7": {
+  "id": "mo-204254",
+  "title": "What is the complexity of determining Ramsey Number?"
+ },
+ "ramsey-lower-4-8": {
+  "id": "mo-204254",
+  "title": "What is the complexity of determining Ramsey Number?"
+ },
+ "ramsey-lower-4-9": {
+  "id": "mo-204254",
+  "title": "What is the complexity of determining Ramsey Number?"
+ },
+ "ramsey-lower-5-10": {
+  "id": "mo-204254",
+  "title": "What is the complexity of determining Ramsey Number?"
+ },
+ "ramsey-lower-5-11": {
+  "id": "mo-204254",
+  "title": "What is the complexity of determining Ramsey Number?"
+ },
+ "ramsey-lower-5-12": {
+  "id": "mo-204254",
+  "title": "What is the complexity of determining Ramsey Number?"
+ },
+ "ramsey-lower-5-14": {
+  "id": "mo-204254",
+  "title": "What is the complexity of determining Ramsey Number?"
+ },
+ "ramsey-lower-5-15": {
+  "id": "mo-204254",
+  "title": "What is the complexity of determining Ramsey Number?"
+ },
+ "ramsey-lower-5-6": {
+  "id": "mo-204254",
+  "title": "What is the complexity of determining Ramsey Number?"
+ },
+ "ramsey-lower-5-9": {
+  "id": "mo-204254",
+  "title": "What is the complexity of determining Ramsey Number?"
+ },
+ "ramsey-lower-6-10": {
+  "id": "mo-204254",
+  "title": "What is the complexity of determining Ramsey Number?"
+ },
+ "ramsey-lower-6-12": {
+  "id": "mo-204254",
+  "title": "What is the complexity of determining Ramsey Number?"
+ },
+ "ramsey-lower-6-7": {
+  "id": "mo-204254",
+  "title": "What is the complexity of determining Ramsey Number?"
+ },
+ "ramsey-lower-6-8": {
+  "id": "mo-204254",
+  "title": "What is the complexity of determining Ramsey Number?"
+ },
+ "ramsey-lower-6-9": {
+  "id": "mo-204254",
+  "title": "What is the complexity of determining Ramsey Number?"
+ },
+ "ramsey-lower-7-10": {
+  "id": "mo-204254",
+  "title": "What is the complexity of determining Ramsey Number?"
+ },
+ "ramsey-lower-7-7": {
+  "id": "opg-diagonal-ramsey-numbers",
+  "title": "Diagonal Ramsey numbers"
+ },
+ "ramsey-lower-7-8": {
+  "id": "mo-204254",
+  "title": "What is the complexity of determining Ramsey Number?"
+ },
+ "ramsey-lower-7-9": {
+  "id": "mo-204254",
+  "title": "What is the complexity of determining Ramsey Number?"
+ },
+ "ramsey-lower-8-8": {
+  "id": "opg-diagonal-ramsey-numbers",
+  "title": "Diagonal Ramsey numbers"
+ },
+ "tao-c30-lower": {
+  "id": "arxiv-2609.06717",
+  "title": "Residual structure and growing inversion-monotonicity regions for 1324-avoiding permutations"
+ },
+ "tao-c3c-lower": {
+  "id": "aist-arithmetic-kakeya-conjecture",
+  "title": "Arithmetic Kakeya conjecture (Katz–Tao)"
+ },
+ "vdw-lower-10-3": {
+  "id": "wp-values-of-the-van-der-waerden-numbers",
+  "title": "Values of the Van der Waerden numbers"
+ },
+ "vdw-lower-11-3": {
+  "id": "wp-values-of-the-van-der-waerden-numbers",
+  "title": "Values of the Van der Waerden numbers"
+ },
+ "vdw-lower-17-3": {
+  "id": "wp-values-of-the-van-der-waerden-numbers",
+  "title": "Values of the Van der Waerden numbers"
+ },
+ "vdw-lower-2-10": {
+  "id": "wp-values-of-the-van-der-waerden-numbers",
+  "title": "Values of the Van der Waerden numbers"
+ },
+ "vdw-lower-2-11": {
+  "id": "wp-values-of-the-van-der-waerden-numbers",
+  "title": "Values of the Van der Waerden numbers"
+ },
+ "vdw-lower-2-7": {
+  "id": "wp-values-of-the-van-der-waerden-numbers",
+  "title": "Values of the Van der Waerden numbers"
+ },
+ "vdw-lower-2-8": {
+  "id": "wp-values-of-the-van-der-waerden-numbers",
+  "title": "Values of the Van der Waerden numbers"
+ },
+ "vdw-lower-2-9": {
+  "id": "wp-values-of-the-van-der-waerden-numbers",
+  "title": "Values of the Van der Waerden numbers"
+ },
+ "vdw-lower-3-5": {
+  "id": "wp-values-of-the-van-der-waerden-numbers",
+  "title": "Values of the Van der Waerden numbers"
+ },
+ "vdw-lower-3-6": {
+  "id": "wp-values-of-the-van-der-waerden-numbers",
+  "title": "Values of the Van der Waerden numbers"
+ },
+ "vdw-lower-3-7": {
+  "id": "wp-values-of-the-van-der-waerden-numbers",
+  "title": "Values of the Van der Waerden numbers"
+ },
+ "vdw-lower-3-8": {
+  "id": "wp-values-of-the-van-der-waerden-numbers",
+  "title": "Values of the Van der Waerden numbers"
+ },
+ "vdw-lower-4-4": {
+  "id": "wp-values-of-the-van-der-waerden-numbers",
+  "title": "Values of the Van der Waerden numbers"
+ },
+ "vdw-lower-4-5": {
+  "id": "wp-values-of-the-van-der-waerden-numbers",
+  "title": "Values of the Van der Waerden numbers"
+ },
+ "vdw-lower-5-4": {
+  "id": "wp-values-of-the-van-der-waerden-numbers",
+  "title": "Values of the Van der Waerden numbers"
+ },
+ "vdw-lower-6-4": {
+  "id": "wp-values-of-the-van-der-waerden-numbers",
+  "title": "Values of the Van der Waerden numbers"
+ },
+ "vdw-lower-6-5": {
+  "id": "wp-values-of-the-van-der-waerden-numbers",
+  "title": "Values of the Van der Waerden numbers"
+ },
+ "vdw-lower-7-3": {
+  "id": "wp-values-of-the-van-der-waerden-numbers",
+  "title": "Values of the Van der Waerden numbers"
+ },
+ "vdw-lower-7-4": {
+  "id": "wp-values-of-the-van-der-waerden-numbers",
+  "title": "Values of the Van der Waerden numbers"
+ },
+ "vdw-lower-8-3": {
+  "id": "wp-values-of-the-van-der-waerden-numbers",
+  "title": "Values of the Van der Waerden numbers"
+ }
+}

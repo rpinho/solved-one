@@ -26,3 +26,10 @@ Certificate data licence: [CC-BY-4.0 (Jaswal)](https://doi.org/10.5281/zenodo.23
 ## What CI checks
 
 CI checks the carry-free encoding, the five pushforward distributions and the certified entropy ratio. The link to the cardinality exponent uses the entropy-to-cardinality transfer cited on the definition page.
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Arithmetic Kakeya conjecture (Katz–Tao)](https://lefttosolve.com/p/aist-arithmetic-kakeya-conjecture).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

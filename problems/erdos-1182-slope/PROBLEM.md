@@ -24,3 +24,10 @@ Submit the rational `degree9_fraction` and three base64/gzip integer proof trees
 ## What CI checks
 
 CI checks the finite certificate for the bidegree-9/10 configuration model: every leaf of the three profile covers satisfies the model's inequalities in exact rational arithmetic. It does not check the reduction from Erdős #1182 to that model. That reduction is a premise stated in the pinned proof packet, and no human has refereed it. A submission that exploits a flaw in the model would pass CI without improving the Erdős bound.
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Erdős Problem 1182 — brandt expects](https://lefttosolve.com/p/Erdos1182.erdos_1182.variants.brandt_expects).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->

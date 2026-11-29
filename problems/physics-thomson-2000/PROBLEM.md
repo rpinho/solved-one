@@ -37,3 +37,10 @@ with absolute values below 10^50. Each nonzero vector specifies a point by
 positive radial normalization. The checker encloses the total Coulomb energy
 with integer arithmetic and rounds the upper bound upward to seven decimal
 places. A submission must give a strictly smaller certified value.
+
+<!-- left-to-solve:start -->
+## Broader question on Left to Solve
+
+This problem is one instance, bound or record of [Thomson problem](https://lefttosolve.com/p/wp-thomson-problem).
+Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+<!-- left-to-solve:end -->
