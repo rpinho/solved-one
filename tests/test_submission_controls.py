@@ -56,10 +56,10 @@ def test_other_board_checked_under_destination_rules(source, target, reason):
         ci.check_submission(problem, path, content)
 
 
-def test_progression_witness_under_covering_problem():
+def test_progression_witness_under_sparse_half_problem():
     content = b'{"k":5,"n":117,"points":[1]}\n'
-    target = PATH.replace("erdos-142", "erdos-7-odd-cover")
-    with pytest.raises(ci.Refused, match="expected exactly these keys: classes"):
+    target = PATH.replace("erdos-142", "erdos-128-sparse-half")
+    with pytest.raises(ci.Refused, match="expected exactly these keys: n, edges"):
         ci.check_submission(ci.submission_problem(target, "contributor", BASE), target, content)
 
 

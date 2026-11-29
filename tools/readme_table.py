@@ -12,7 +12,7 @@ START, END = "<!-- problems:start -->", "<!-- problems:end -->"
 START_HERE = [
     ("erdos-142", "Largest subsets of 1..N with no k-term arithmetic progression"),
     ("erdos-36-upper", "Erdős minimum overlap problem, upper bound"),
-    ("erdos-7-odd-cover", "Find a covering system with distinct odd moduli"),
+    ("erdos-128-sparse-half", "Find a triangle-free graph with no sparse half"),
     ("erdos-112-k3-6", "Digraph Ramsey number: no independent 3-set, no transitive 6-tournament"),
     ("physics-thomson-436", "Lowest Coulomb energy of 436 charges on a sphere"),
     ("golomb-ruler-29", "Shortest Golomb ruler with 29 marks"),

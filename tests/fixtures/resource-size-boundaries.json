@@ -343,11 +343,11 @@
     "repeated edge"
   ],
   [
-    "erdos-137-powerful-product",
-    "erdos-137-powerful-product",
-    "problems/erdos-137-powerful-product/best/certificate.json",
+    "erdos-128-sparse-half-baseline",
+    "erdos-128-sparse-half",
+    "problems/erdos-128-sparse-half/best/certificate.json",
     1,
-    "No improvement"
+    "minimum half density 1/50"
   ],
   [
     "erdos-142",
@@ -371,11 +371,11 @@
     "invalid step-function values"
   ],
   [
-    "erdos-7-odd-cover",
-    "erdos-7-odd-cover",
-    "problems/erdos-7-odd-cover/best/certificate.json",
+    "erdos-149-strong-edge-colouring-baseline",
+    "erdos-149-strong-edge-colouring",
+    "problems/erdos-149-strong-edge-colouring/best/certificate.json",
     1,
-    "No improvement"
+    "strong chromatic index 20"
   ],
   [
     "gaber-restricted-perfect-numbers",
@@ -511,11 +511,11 @@
     "No improvement"
   ],
   [
-    "oeis-a262941-existence",
-    "oeis-a262941-existence",
-    "problems/oeis-a262941-existence/best/certificate.json",
+    "oeis-a262944-existence-domain-start",
+    "oeis-a262944-existence",
+    "problems/oeis-a262944-existence/controls/represented-domain-start.json",
     1,
-    "No improvement"
+    "1 has a representation"
   ],
   [
     "oeis-a262944-existence",
@@ -567,11 +567,11 @@
     "No improvement"
   ],
   [
-    "oeis-a270559-existence",
-    "oeis-a270559-existence",
-    "problems/oeis-a270559-existence/best/certificate.json",
+    "oeis-a270533-existence-domain-start",
+    "oeis-a270533-existence",
+    "problems/oeis-a270533-existence/controls/represented-domain-start.json",
     1,
-    "No improvement"
+    "0 has a representation"
   ],
   [
     "oeis-a270594-ii-omissions",
@@ -665,11 +665,11 @@
     "No improvement"
   ],
   [
-    "oeis-a350012-existence",
-    "oeis-a350012-existence",
-    "problems/oeis-a350012-existence/best/certificate.json",
+    "oeis-a349943-existence-domain-start",
+    "oeis-a349943-existence",
+    "problems/oeis-a349943-existence/controls/represented-domain-start.json",
     1,
-    "No improvement"
+    "0 has a representation"
   ],
   [
     "oeis-a399138",

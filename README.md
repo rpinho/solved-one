@@ -15,7 +15,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | --- | --- | --- | --- |
 | [Erdős #142 – progression-free sets](problems/erdos-142/PROBLEM.md) | Largest subsets of 1..N with no k-term arithmetic progression | [![r_5(117) ≥ 68](https://img.shields.io/endpoint?url=https://rpinho.github.io/solved-one/badges/erdos-142.json)](https://rpinho.github.io/solved-one/problems.html#erdos-142) | `submissions/erdos-142/<github-handle>-<n>.json` |
 | [Erdős #36, minimum overlap upper bound](problems/erdos-36-upper/PROBLEM.md) | Erdős minimum overlap problem, upper bound | [![477745309083403621075297261602751/1254400000000000000000000000000000](https://img.shields.io/endpoint?url=https://rpinho.github.io/solved-one/badges/erdos-36-upper.json)](https://rpinho.github.io/solved-one/problems.html#erdos-36-upper) | `submissions/erdos-36-upper/<github-handle>-<n>.json` |
-| [Erdős #7, distinct odd covering systems](problems/erdos-7-odd-cover/PROBLEM.md) | Find a covering system with distinct odd moduli | [![No odd distinct covering system known](https://img.shields.io/endpoint?url=https://rpinho.github.io/solved-one/badges/erdos-7-odd-cover.json)](https://rpinho.github.io/solved-one/problems.html#erdos-7-odd-cover) | `submissions/erdos-7-odd-cover/<github-handle>-<n>.json` |
+| [Erdős #128, sparse halves in triangle-free graphs](problems/erdos-128-sparse-half/PROBLEM.md) | Find a triangle-free graph with no sparse half | [![1/50 attained by the doubled five-cycle](https://img.shields.io/endpoint?url=https://rpinho.github.io/solved-one/badges/erdos-128-sparse-half.json)](https://rpinho.github.io/solved-one/problems.html#erdos-128-sparse-half) | `submissions/erdos-128-sparse-half/<github-handle>-<n>.json` |
 | [Erdős #112, k(3,6) lower bound](problems/erdos-112-k3-6/PROBLEM.md) | Digraph Ramsey number: no independent 3-set, no transitive 6-tournament | [![73](https://img.shields.io/endpoint?url=https://rpinho.github.io/solved-one/badges/erdos-112-k3-6.json)](https://rpinho.github.io/solved-one/problems.html#erdos-112-k3-6) | `submissions/erdos-112-k3-6/<github-handle>-<n>.json` |
 | [Electrostatics · Thomson problem with 436 charges](problems/physics-thomson-436/PROBLEM.md) | Lowest Coulomb energy of 436 charges on a sphere | [![E ≤ 90020.6812680730118265144605028870](https://img.shields.io/endpoint?url=https://rpinho.github.io/solved-one/badges/physics-thomson-436.json)](https://rpinho.github.io/solved-one/problems.html#physics-thomson-436) | `submissions/physics-thomson-436/<github-handle>-<n>.json` |
 | [Golomb ruler with 29 marks](problems/golomb-ruler-29/PROBLEM.md) | Shortest Golomb ruler with 29 marks | [![623](https://img.shields.io/endpoint?url=https://rpinho.github.io/solved-one/badges/golomb-ruler-29.json)](https://rpinho.github.io/solved-one/problems.html#golomb-ruler-29) | `submissions/golomb-ruler-29/<github-handle>-<n>.json` |
@@ -42,13 +42,11 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Equal circles in a disk | 41 instances | [Packomania](https://www.packomania.com/cci/) | [Family](families/equal-circles-circle.md) |
 | Equal circles in a square | 69 instances | [Packomania](https://www.packomania.com/csq/) | [Family](families/equal-circles-square.md) |
 | Equal spheres in a cube | 43 instances | [Packomania](https://www.packomania.com/scu/) | [Family](families/hard-spheres-cube.md) |
-| Erdős #7, distinct odd covering systems | No odd distinct covering system known | Open (Erdős and Selfridge) | [Problem](problems/erdos-7-odd-cover/PROBLEM.md) |
 | Erdős #36, minimum overlap upper bound | 477745309083403621075297261602751/1254400000000000000000000000000000 | J. P. Samar (candidate) | [Problem](problems/erdos-36-upper/PROBLEM.md) |
 | Erdős #112, k(3,6) lower bound | 73 | Daniel Kirtchakov (candidate) | [Problem](problems/erdos-112-k3-6/PROBLEM.md) |
 | Erdős #112, k(7,3) lower bound | 39 | Tyler Satchel Orden | [Problem](problems/erdos-112-k7-3/PROBLEM.md) |
 | Erdős #112, k(8,3) lower bound | 47 | Tyler Satchel Orden | [Problem](problems/erdos-112-k8-3/PROBLEM.md) |
 | Erdős #128, sparse halves in triangle-free graphs | 1/50 attained by the doubled five-cycle | Five-cycle and Petersen blow-up constructions | [Problem](problems/erdos-128-sparse-half/PROBLEM.md) |
-| Erdős #137, powerful products of consecutive integers | No powerful product known for at least three terms | Open (Erdős and Selfridge) | [Problem](problems/erdos-137-powerful-product/PROBLEM.md) |
 | Erdős #142 – progression-free sets | r_5(117) ≥ 68 | @rpinho | [Problem](problems/erdos-142/PROBLEM.md) |
 | Erdős #149, strong edge colouring | 20 colours attained at maximum degree 4 | Erdős–Nešetřil five-cycle construction | [Problem](problems/erdos-149-strong-edge-colouring/PROBLEM.md) |
 | Erdős #1182, eventual Ramsey-size threshold | 99/20 | @rpinho (candidate) | [Problem](problems/erdos-1182-slope/PROBLEM.md) |
@@ -195,7 +193,6 @@ Bulk existence sweeps and self-staged problems.
 | Problem or family | Current best or instances | Holder or source | Link |
 | --- | --- | --- | --- |
 | Cube, pronic and signed octagonal term | No counterexample below 100,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a270469-existence/PROBLEM.md) |
-| Fourfold quartic, squares and a power of four | No counterexample below 10,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a350012-existence/PROBLEM.md) |
 | Fourth power, cube, square and positive power of two | No counterexample below 2,000,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a280356-existence/PROBLEM.md) |
 | Pentagonal product and two generalized pentagonal numbers | No counterexample below 20,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a270705-existence/PROBLEM.md) |
 | Perfect phylogeny · frequency error defeating the increment-energy filter | maximum frequency change ≤ 316719/8000000 | @rpinho (AI-assisted staging) | [Problem](problems/biology-ppm-increment-energy-frequency-error/PROBLEM.md) |
@@ -208,8 +205,6 @@ Bulk existence sweeps and self-staged problems.
 | Quartic and triangular number with square or pentagonal remainder | No counterexample below 100,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a262944-existence/PROBLEM.md) |
 | Quartic plus cubic, square and generalized pentagonal number | No counterexample below 100,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a270533-existence/PROBLEM.md) |
 | Quartic product, triangular number and signed octagonal term | No counterexample below 100,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a270516-existence/PROBLEM.md) |
-| Quartic, scaled square and positive triangular number | No counterexample below 200,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a262941-existence/PROBLEM.md) |
-| Signed quartic plus cubic, square and positive triangular number | No counterexample below 100,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a270559-existence/PROBLEM.md) |
 | Square, pronic and cubic term | No counterexample below 100,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a270488-existence/PROBLEM.md) |
 | Two fourth powers and two squares with denominator 25 | No counterexample below 10,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a349942-existence/PROBLEM.md) |
 | Two fourth powers and two squares with denominator nine | No counterexample below 10,000,001 | @rpinho (Sun sweep) | [Problem](problems/oeis-a349943-existence/PROBLEM.md) |

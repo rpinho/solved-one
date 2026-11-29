@@ -1,7 +1,6 @@
 import json
 from itertools import combinations
 import runpy
-from math import lcm
 from pathlib import Path
 import sys
 
@@ -11,14 +10,19 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 import ci
 
 
-def test_baseline_reports_the_fact_proved_by_the_odd_cover_fixture():
-    problem = ci.ROOT / "problems/erdos-7-odd-cover"
+def test_baseline_reports_the_fact_proved_by_the_sparse_half_fixture():
+    problem = ci.ROOT / "problems/erdos-128-sparse-half"
     witness = problem / "best/certificate.json"
-    classes = json.loads(witness.read_text())["classes"]
-    period = lcm(*(modulus for _, modulus in classes))
-    assert any(all(x % modulus != residue for residue, modulus in classes) for x in range(period))
-    settles, detail = runpy.run_path(str(problem / "verify.py"))["evaluate"](json.loads(witness.read_text()))
-    assert not settles and detail == "an uncovered residue exists"
+    data = json.loads(witness.read_text())
+    n = data["n"]
+    edges = {frozenset(edge) for edge in data["edges"]}
+    minimum_half_edges = min(
+        sum(frozenset(pair) in edges for pair in combinations(half, 2))
+        for half in combinations(range(n), n // 2)
+    )
+    assert 50 * minimum_half_edges == n * n
+    settles, detail = runpy.run_path(str(problem / "verify.py"))["evaluate"](data)
+    assert not settles and detail == "minimum half density 1/50"
 
 
 def test_shadow_receipt_scopes_the_inequality_to_the_finite_family():

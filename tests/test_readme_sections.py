@@ -19,7 +19,7 @@ def test_long_tail_rows_leave_the_main_table():
     main, _ = readme_table.table(index)
     tail = readme_table.tail_table(index)
     tail_links = [line.rsplit("|", 2)[1].strip() for line in tail.splitlines()[2:]]
-    assert len(tail_links) == 20
+    assert len(tail_links) == 17
     for link in tail_links:
         assert link not in main
 

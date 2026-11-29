@@ -2,6 +2,13 @@
 
 ## 2026-11-29
 
+- Removed 5 problems that Left to Solve already lists, so there is one home for each problem. Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
+  - `erdos-137-powerful-product` → [Erdos137.erdos_137](https://lefttosolve.com/p/Erdos137.erdos_137)
+  - `erdos-7-odd-cover` → [Erdos7.erdos_7](https://lefttosolve.com/p/Erdos7.erdos_7)
+  - `oeis-a262941-existence` → [oeis-a262941](https://lefttosolve.com/p/oeis-a262941)
+  - `oeis-a270559-existence` → [oeis-a270559](https://lefttosolve.com/p/oeis-a270559)
+  - `oeis-a350012-existence` → [oeis-a350012](https://lefttosolve.com/p/oeis-a350012)
+
 - Packomania data, free use, per E. Specht by email 2026-11-29. Added 62 coordinate certificates, each passing its problem's checker at the stated record radius. [65 lower-scoring coordinate files](FLAGGED.md) are listed with their checker output.
 - Perceval records are paused. On the hosted runner the current best measures about 1.04× against the pin, below the 1.05× margin, because importing Perceval and building the circuit take about 2 s per sample and the timed work about 80 ms. Perceval submissions are refused and its current-best timing control is skipped; its refusal controls still run. The 3.943× record stays as published. It reopens with more repetitions per sample once hosted CI minutes are back.
 - Software records reopen. Each sample runs in a fresh offline container with a fresh seed, the host measures the duration from seed release to exit and hashes the output bytes, and a copy of the current best is refused before timing. A submission must beat the current best by more than 5% in at least 10 of 11 paired blocks; in 18 identical-code trials on the hosted runner, the tenth-best block ratio was at most 0.997×. The twelve patches that were accepted on 2026-11-28 are now permanent controls, and all twelve are refused.
