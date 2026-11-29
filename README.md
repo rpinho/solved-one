@@ -60,6 +60,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | HP lattice protein folding · 3D85 | -73 | Ioan Sima, Daniela-Maria Cristea, Laszlo Barna Iantovics and Virginia Niculescu | [Problem](problems/biology-hp-lattice-3d85/PROBLEM.md) |
 | Hydrophobic–polar protein folding on the square lattice | 2 instances | [Lesh, Mitzenmacher and Whitesides](https://www.merl.com/publications/docs/TR2003-07.pdf) · [Wüst and Landau](https://arxiv.org/abs/1207.3974) | [Family](families/hp-lattice-square.md) |
 | Independent transversals at twice maximum degree | Sharp cyclic construction and no deficit in 1,200 degree-two samples | Buys, Kang and Ozeki (conjecture), Cames van Batenburg et al. (proof for at most three parts) | [Problem](problems/buys-kang-ozeki-independent-transversals/PROBLEM.md) |
+| Krasniqi factorial-separation conjecture | No counterexample reported | Valmir Krasniqi | [Problem](problems/krasniqi-factorial-separation/PROBLEM.md) |
 | Lennard-Jones clusters | 6 instances | [Cambridge Cluster Database](https://www-wales.ch.cam.ac.uk/~wales/CCD/jon/structures/LJ/tables.150.html) | [Family](families/lennard-jones.md) |
 | Lewis–Won rook placements at order 15 | 202352501701 | Joel Brewster Lewis and Robert Won (family); @rpinho (evaluation) | [Problem](problems/lewis-won-rooks-15/PROBLEM.md) |
 | Lewis–Won rook placements at order 16 | 4493953750501 | Joel Brewster Lewis and Robert Won (family); @rpinho (evaluation) | [Problem](problems/lewis-won-rooks-16/PROBLEM.md) |

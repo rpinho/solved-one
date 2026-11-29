@@ -1,0 +1,44 @@
+[
+  [
+    "same-perfect-power",
+    "same-perfect-power.json",
+    1,
+    false,
+    "gap is 1904"
+  ],
+  [
+    "nearest-square-example",
+    "nearest-square-example.json",
+    1,
+    false,
+    "gap is 81"
+  ],
+  [
+    "wrong-domain",
+    "wrong-domain.json",
+    2,
+    false,
+    "n must be"
+  ],
+  [
+    "unit-base",
+    "unit-base.json",
+    2,
+    false,
+    "base must"
+  ],
+  [
+    "bad-hexadecimal",
+    "bad-hexadecimal.json",
+    2,
+    false,
+    "lowercase hexadecimal"
+  ],
+  [
+    "bad-json",
+    "bad-json.json",
+    2,
+    false,
+    "Invalid certificate"
+  ]
+]
