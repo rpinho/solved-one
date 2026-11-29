@@ -49,6 +49,7 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Erdős #1183, f(20) upper bound | 12 | @rpinho (exact upper certificate) | [Problem](problems/erdos-1183-f20/PROBLEM.md) |
 | Erdős #1183, f(22) upper bound | 13 | @rpinho (exact upper certificate) | [Problem](problems/erdos-1183-f22/PROBLEM.md) |
 | Erdős #1183, f(23) upper bound | 14 | @rpinho (exact upper certificate) | [Problem](problems/erdos-1183-f23/PROBLEM.md) |
+| Even-linked double-star Ramsey conjecture | Known lower-bound colouring at the conjectured value minus one | Karamchedu, Karamchedu, Klawe and Vindas-Meléndez (lower bound) | [Problem](problems/karamchedu-klawe-vindas-even-double-star/PROBLEM.md) |
 | Four-point circles | 60 instances | [The On-Line Encyclopedia of Integer Sequences, A337747](https://oeis.org/A337747). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). | [Family](families/oeis-a337747.md) |
 | Gaber restricted perfect numbers | No restricted perfect number through 1,000,000 in the candidate probe | Ahmed Gaber and @rpinho (paper and candidate sweep) | [Problem](problems/gaber-restricted-perfect-numbers/PROBLEM.md) |
 | Golomb rulers | 60 instances | [Rokicki and Dogon](https://cube20.org/golomb/) | [Family](families/golomb-ruler.md) |
