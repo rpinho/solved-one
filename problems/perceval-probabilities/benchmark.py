@@ -6,7 +6,7 @@ import numpy as np
 import perceval as pcvl
 
 
-REPETITIONS = 1280
+REPETITIONS = 640
 
 
 def prepare(installed, work, seed):

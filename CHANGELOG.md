@@ -2,7 +2,7 @@
 
 ## 2026-11-29
 
-- Perceval submissions reopen. Each sample repeats the timed call 1,280 times. The incumbent measured 4.246× and 4.292× over the pin in two local Docker runs and 4.395× on the hosted runner. The historical 3.943× record stays as published.
+- Perceval submissions reopen. Each sample repeats the timed call 640 times. At 1,280 repetitions the incumbent measured 4.246× and 4.292× over the pin in two local Docker runs and 4.395× on the hosted runner, but one hosted check of the unchanged pin then ran past the 45-minute limit, so samples now repeat half as often. The historical 3.943× record stays as published.
 - Added a "Broader question on Left to Solve" link to 605 problem pages. Each of these problems is one instance, bound or record of an open question that Left to Solve lists, and all 605 stay here. The list is in [left-to-solve.json](left-to-solve.json). Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
 - Removed 10 problems that Left to Solve already lists, so there is one home for each problem. Credit to Left to Solve (lefttosolve.com, Guillaume Baud).
   - `erdos-137-powerful-product` → [Erdos137.erdos_137](https://lefttosolve.com/p/Erdos137.erdos_137)

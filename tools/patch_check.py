@@ -34,7 +34,7 @@ class CheckError(Exception):
 
 
 def timeout_seconds(problem):
-    # Perceval runs 1,280 pairs of circuits in each fresh process.
+    # Perceval runs 640 pairs of circuits in each fresh process.
     if problem.name == "perceval-probabilities":
         return 45 * 60
     # A hosted BigWig pin replay exhausted the 625 s total budget with a
