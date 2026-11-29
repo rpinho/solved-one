@@ -6,6 +6,7 @@
 1. Save your file as `submissions/atminas-liu-xu-packing-edge-k1/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate atminas-liu-xu-packing-edge-k1 path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Aistis Atminas, Xujun Liu, Zihui Xu pose this in §3, Problem 3.1. [Source paper](https://arxiv.org/html/2611.22254v2#S3.Thmthm1)

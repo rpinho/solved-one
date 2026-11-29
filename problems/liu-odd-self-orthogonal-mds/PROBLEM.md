@@ -6,6 +6,7 @@
 1. Save your file as `submissions/liu-odd-self-orthogonal-mds/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate liu-odd-self-orthogonal-mds path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Shu Liu pose this in §1.2, Conjecture 2. [Source paper](https://arxiv.org/html/2611.30048v1#Thmconjecture2)

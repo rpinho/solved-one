@@ -6,6 +6,7 @@
 1. Save your file as `submissions/erdos-142/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate erdos-142 path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Let `r_k(N)` be the maximum size of a subset of `{1,…,N}` with no arithmetic progression of length `k` and positive step. The featured target is 69 points at `k=5, N=117`. This seed also accepts lower-bound witnesses beyond the frozen OEIS table ends for `k=3,4,5,6`. Every submission supplies a finite lower bound. [Erdős #142](https://www.erdosproblems.com/142)

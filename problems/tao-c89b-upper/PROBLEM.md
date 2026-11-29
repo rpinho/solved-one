@@ -6,6 +6,7 @@
 1. Save your file as `submissions/tao-c89b-upper/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate tao-c89b-upper path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Minimise the limiting fraction of five-vertex cliques that are monochromatic in a red/blue colouring of a complete graph.

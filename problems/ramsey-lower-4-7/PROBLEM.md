@@ -6,6 +6,7 @@
 1. Save your file as `submissions/ramsey-lower-4-7/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate ramsey-lower-4-7 path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Find the largest complete graph with a two-colouring of its edges that avoids a blue K_4 and a red K_7. A witness on v vertices gives R(4,7) ≥ v+1.

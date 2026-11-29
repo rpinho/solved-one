@@ -6,6 +6,7 @@
 1. Save your file as `submissions/erdos-7-odd-cover/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate erdos-7-odd-cover path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Find finitely many residue classes whose moduli are pairwise distinct odd integers greater than one and whose union covers every integer. [Erdős #7](https://www.erdosproblems.com/7) · [Edition dated 22 January 2026](https://www.erdosproblems.com/history/7)

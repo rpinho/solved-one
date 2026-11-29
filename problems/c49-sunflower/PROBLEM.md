@@ -6,6 +6,7 @@
 1. Save your file as `submissions/c49-sunflower/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate c49-sunflower path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 A family of distinct sets is three-sunflower-free if no three members have all three pairwise intersections equal. Let `f(n)` be the largest size of such a family on `n` points. Improve the lower bound on the limsup of `f(n)^(1/n)`. [Tao table definition and bounds](https://github.com/teorth/optimizationproblems/blob/main/constants/49a.md)

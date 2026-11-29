@@ -6,6 +6,7 @@
 1. Save your file as `submissions/inspectrobots-html/<github-handle>-<n>.patch`.
 2. From the repository root, run `tools/run_ci_local.sh candidate inspectrobots-html path/to/entry.patch` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Speed up `render_html` for a completed evaluation with stored camera frames. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/robocurve/inspect-robots/tree/772019598e42ccc7921a043dee3a2ea2692020ea). Edit only `src/inspect_robots/_html.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/inspectrobots-html/<github-handle>-<n>.patch`.

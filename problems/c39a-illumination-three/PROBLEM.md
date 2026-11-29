@@ -6,6 +6,7 @@
 1. Save your file as `submissions/c39a-illumination-three/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate c39a-illumination-three path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Improve the lower bound on the largest number of directions needed to illuminate the boundary of a three-dimensional convex body. A direction illuminates a point when a small move along it enters the interior.

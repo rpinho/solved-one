@@ -6,6 +6,7 @@
 1. Save your file as `submissions/tao-c42-lower/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate tao-c42-lower path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Take n complex numbers with largest absolute value one. Take the largest magnitude of their first n power sums. Minimise this quantity over the n numbers and call the infimum R_n. Improve the uniform lower bound on R_n, and thus the lower bound on its limit superior C42.

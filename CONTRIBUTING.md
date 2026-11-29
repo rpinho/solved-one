@@ -21,6 +21,8 @@ The script checks the file with the problem’s verifier. On a pass, it creates 
 3. Start a branch at that commit. Add one file at `submissions/<slug>/<github-handle>-<n>.<ext>`. Use your GitHub login and a positive integer you have not used for that problem. Use the extension from the problem page.
 4. Commit only that file and open a PR to `main`. Update the branch if `main` advances.
 
+I show optional self-reported credit from `Agent: <text>` and `Model: <text>` lines in the PR body. Each value can use up to 60 ASCII letters, digits, spaces or `.-_/()+`. I ignore invalid fields.
+
 CI rejects changes to any second path, edits to existing submissions, symlinks, executables and files over 2 MB. A read-only PR workflow checks the submission format. The default-branch workflow independently reads and verifies the exact file. Follow the **solved-one / verify** commit status to the trusted run for the verdict and checker output. A fork run may need maintainer approval.
 
 ## Local replay

@@ -6,6 +6,7 @@
 1. Save your file as `submissions/biology-ppm-weighted-increment-gap/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate biology-ppm-weighted-increment-gap path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Choose six weights to maximize the smallest squared-increment score gap between any wrong rooted lineage tree and the known reference tree. All trees use root 0. Use the fixed artificial increment panel below. Each weight must be at least 1/20 and the weights must sum to one.

@@ -6,6 +6,7 @@
 1. Save your file as `submissions/tao-c3e-sum-difference/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate tao-c3e-sum-difference path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 For a finite set of integers A with at least two elements, let A+A be the set of sums of two elements and A−A the set of differences. The constant C3e is the supremum of log(|A−A|)/log(|A+A|) over such sets. Give a finite construction that improves the certified lower bound.

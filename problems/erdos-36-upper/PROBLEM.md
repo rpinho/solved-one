@@ -6,6 +6,7 @@
 1. Save your file as `submissions/erdos-36-upper/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate erdos-36-upper path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Improve the upper bound on the asymptotic minimum-overlap constant for a partition of {1,…,2N} into two parts of size N. The overlap at a shift is the number of pairs with one element in each part whose difference is that shift. Use Tao's equivalent continuous step-function formulation.

@@ -6,6 +6,7 @@
 1. Save your file as `submissions/c20c-kls/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate c20c-kls path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Improve the lower bound on the largest inverse Cheeger constant of an isotropic log-concave measure. A measure and a test halfspace witness a lower bound by dividing the smaller side’s probability by its outer boundary measure.

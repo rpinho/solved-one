@@ -6,6 +6,7 @@
 1. Save your file as `submissions/biology-parsimony-m11762/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate biology-parsimony-m11762 path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Find an unrooted binary tree with minimum equal-weights parsimony length for the fixed [tibetan stream salamander alignment matrix](alignment.tsv). The matrix has 208 taxa and 2468 aligned columns. Assign a state to every internal vertex separately for each column. An edge contributes one step when its endpoints have different states. At the leaves, known states are fixed, and gaps (`-`) and missing characters (`?`) allow any state in the DNA alphabet. IUPAC codes R, K and W allow the state sets {A,G}, {G,T} and {A,T}, respectively. The score is the sum of the minimum number of changes over all columns. All columns have weight one.

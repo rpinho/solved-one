@@ -6,6 +6,7 @@
 1. Save your file as `submissions/vdw-lower-6-5/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate vdw-lower-6-5 path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Find a longer interval from 1 through N with an 6-colouring that avoids monochromatic arithmetic progressions of length 5 and positive common difference. Such a colouring proves W(6,5) ≥ N+1.

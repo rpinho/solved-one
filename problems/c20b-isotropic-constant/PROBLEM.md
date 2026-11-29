@@ -6,6 +6,7 @@
 1. Save your file as `submissions/c20b-isotropic-constant/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate c20b-isotropic-constant path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 For a log-concave probability density in dimension n, take exp(−entropy/n) times det(covariance)^(1/(2n)). Improve the lower bound on the supremum over all dimensions and such densities.

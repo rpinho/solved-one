@@ -6,6 +6,7 @@
 1. Save your file as `submissions/c75a-metric-tsp-gap/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate c75a-metric-tsp-gap path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 For a finite symmetric metric, divide the shortest traveling-salesman tour by the optimum of the degree-two subtour linear program. Improve the lower bound on the supremum of this ratio.

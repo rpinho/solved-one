@@ -6,6 +6,7 @@
 1. Save your file as `submissions/c25a-mahler-volume/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate c25a-mahler-volume path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 For a centrally symmetric convex body K with interior in dimension n, write K* for its polar about the origin after centering it. Improve the upper bound on the infimum over K and n of (n! volume(K) volume(K*))^(1/n).

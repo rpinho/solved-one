@@ -6,6 +6,7 @@
 1. Save your file as `submissions/perceval-probabilities/<github-handle>-<n>.patch`.
 2. From the repository root, run `tools/run_ci_local.sh candidate perceval-probabilities path/to/entry.patch` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 **Paused (2026-11-29):** submissions are refused for now. See [CHANGELOG.md](../../CHANGELOG.md).

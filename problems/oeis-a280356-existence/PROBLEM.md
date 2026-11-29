@@ -6,6 +6,7 @@
 1. Save your file as `submissions/oeis-a280356-existence/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate oeis-a280356-existence path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 The existence clause of part (i) asserts that every integer $n\ge2$ is $x^4+y^3+z^2+2^k$ with nonnegative integers $x,y,z$ and positive integer $k$. [OEIS A280356, revision #26 Feb 20 2018 04:35:56 UTC](https://oeis.org/history?seq=A280356) · [b-file dated 08 Feb 2018](https://oeis.org/A280356/b280356.txt)

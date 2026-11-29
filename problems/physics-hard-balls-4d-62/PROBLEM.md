@@ -6,6 +6,7 @@
 1. Save your file as `submissions/physics-hard-balls-4d-62/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate physics-hard-balls-4d-62 path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Pack 62 equal 4-balls in a four-dimensional ball of radius 1, with disjoint interiors. Maximize their common radius. Contact is allowed.

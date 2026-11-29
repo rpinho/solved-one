@@ -6,6 +6,7 @@
 1. Save your file as `submissions/rosenfeld-squarefree-list-count/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate rosenfeld-squarefree-list-count path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 For any sequence of n lists of three symbols each, do at least as many compatible square-free words exist as there are ternary square-free words of length n? A word is square-free if it contains no nonempty consecutive block immediately repeated. A compatible word uses the i-th list at its i-th position. [arXiv:2611.26768v1](https://arxiv.org/abs/2611.26768v1)

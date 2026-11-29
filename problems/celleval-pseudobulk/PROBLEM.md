@@ -6,6 +6,7 @@
 1. Save your file as `submissions/celleval-pseudobulk/<github-handle>-<n>.patch`.
 2. From the repository root, run `tools/run_ci_local.sh candidate celleval-pseudobulk path/to/entry.patch` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Speed up the pseudobulk aggregation used before perturbation metrics in `PerturbationAnndataPair`. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/ArcInstitute/cell-eval/tree/6928cf8bd7a706040ccfd13119e4085726dee64a). Edit only `src/cell_eval/_types/_anndata.py`, `src/cell_eval/utils.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/celleval-pseudobulk/<github-handle>-<n>.patch`.

@@ -6,6 +6,7 @@
 1. Save your file as `submissions/cooler-dense/<github-handle>-<n>.patch`.
 2. From the repository root, run `tools/run_ci_local.sh candidate cooler-dense path/to/entry.patch` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Speed up dense, unbalanced window queries on a symmetric-upper Cooler contact map. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/open2c/cooler/tree/6a041d9c7a24e6589c156fe5b3054d433c4b3103). Edit only `src/cooler/api.py`, `src/cooler/core/_rangequery.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/cooler-dense/<github-handle>-<n>.patch`.

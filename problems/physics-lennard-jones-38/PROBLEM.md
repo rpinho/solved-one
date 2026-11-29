@@ -6,6 +6,7 @@
 1. Save your file as `submissions/physics-lennard-jones-38/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate physics-lennard-jones-38 path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Place 38 identical atoms at distinct points in three-dimensional Euclidean space. Minimize the total reduced energy `E = 4 Σᵢ<ⱼ (rᵢⱼ⁻¹² − rᵢⱼ⁻⁶)`, where `rᵢⱼ` is their straight-line separation in units of σ. The energy unit is the pair well depth ε. This is a free cluster with every unordered pair included, no periodic boundaries, no distance cutoff, and no division by atom count.

@@ -6,6 +6,7 @@
 1. Save your file as `submissions/code-gf2-80-11/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate code-gf2-80-11 path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Find a length-80, dimension-11 linear code over GF(2) with larger minimum Hamming distance.

@@ -235,7 +235,7 @@ def publish(api, receipt, repo_id, branch, base, url):
     _, submission = read_submission(api, head, repo_id, branch, base, allow_merged=bool(pr.get("merged")))
     if (submission.path, submission.digest) != (receipt["path"], receipt["digest"]):
         raise Refused("the submission differs from the trusted verifier's receipt")
-    destination, updates = record_updates(submission.path, receipt["value"])
+    destination, updates = record_updates(submission.path, receipt["value"], pr.get("body"))
     already_merged = bool(pr.get("merged"))
     if already_merged:
         # A failed write job can be rerun after its squash has already landed.

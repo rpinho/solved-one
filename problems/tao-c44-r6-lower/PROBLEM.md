@@ -6,6 +6,7 @@
 1. Save your file as `submissions/tao-c44-r6-lower/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate tao-c44-r6-lower path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Among Boolean functions of real multilinear degree at most 6, find one that depends on more than 94 variables. The candidate upper bound from the small-degree classification packet is 107.

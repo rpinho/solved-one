@@ -6,6 +6,7 @@
 1. Save your file as `submissions/ramsey-lower-5-15/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate ramsey-lower-5-15 path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Find the largest complete graph with a two-colouring of its edges that avoids a blue K_5 and a red K_15. A witness on v vertices gives R(5,15) ≥ v+1.

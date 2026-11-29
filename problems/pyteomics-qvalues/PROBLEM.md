@@ -6,6 +6,7 @@
 1. Save your file as `submissions/pyteomics-qvalues/<github-handle>-<n>.patch`.
 2. From the repository root, run `tools/run_ci_local.sh candidate pyteomics-qvalues path/to/entry.patch` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Speed up the finite-sample correction in `auxiliary.qvalues`. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/levitsky/pyteomics/tree/43055cccd5b866f702f2f59ff3166d26a0c57571). Edit only `pyteomics/auxiliary/target_decoy.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/pyteomics-qvalues/<github-handle>-<n>.patch`.

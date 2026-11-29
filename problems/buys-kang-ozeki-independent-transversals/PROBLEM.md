@@ -6,6 +6,7 @@
 1. Save your file as `submissions/buys-kang-ozeki-independent-transversals/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate buys-kang-ozeki-independent-transversals path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Partition the vertices of a finite simple graph of maximum degree Delta into n parts of size 2 Delta. Conjecture 4 says there are at least 2 times Delta to the power n independent transversals. Each such transversal chooses one vertex per part and spans no edges. [arXiv:2611.21966v1](https://arxiv.org/abs/2611.21966v1)

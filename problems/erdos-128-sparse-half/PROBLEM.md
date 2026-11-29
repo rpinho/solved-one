@@ -6,6 +6,7 @@
 1. Save your file as `submissions/erdos-128-sparse-half/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate erdos-128-sparse-half path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Does every triangle-free graph on $n$ vertices have a set of at least $\lfloor n/2\rfloor$ vertices that spans at most $n^2/50$ edges? [Erdős #128](https://www.erdosproblems.com/128) · [Edition dated 31 October 2025](https://www.erdosproblems.com/history/128)

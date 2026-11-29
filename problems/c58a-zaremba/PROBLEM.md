@@ -6,6 +6,7 @@
 1. Save your file as `submissions/c58a-zaremba/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate c58a-zaremba path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Find a denominator whose reduced numerators force a larger partial quotient than the current lower bound. C58a is the least universal upper bound on the partial quotients needed to realize every denominator.

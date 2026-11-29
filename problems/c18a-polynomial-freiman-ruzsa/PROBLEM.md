@@ -6,6 +6,7 @@
 1. Save your file as `submissions/c18a-polynomial-freiman-ruzsa/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate c18a-polynomial-freiman-ruzsa path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 For A in a finite vector space over F₂ with |A+A|≤K|A|, cover A by cosets of a subspace of order at most |A|. Improve the lower bound on the exponent in the worst-case number K^(C18a+o(1)) of cosets as K grows.

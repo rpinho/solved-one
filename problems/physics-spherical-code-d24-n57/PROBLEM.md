@@ -6,6 +6,7 @@
 1. Save your file as `submissions/physics-spherical-code-d24-n57/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate physics-spherical-code-d24-n57 path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Place 57 points on the unit sphere in R^24 and maximize their minimum mutual angle. Equivalently, minimize the largest cosine over distinct pairs.

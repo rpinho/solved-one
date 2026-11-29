@@ -6,6 +6,7 @@
 1. Save your file as `submissions/oeis-a270706-existence/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate oeis-a270706-existence path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 The existence clause of part (i) asserts that every positive integer is $x^3(x+1)/2+y^2+z(z+1)/2$ with nonzero integer $x$, positive integer $y$, and nonnegative integer $z$. [OEIS A270706, revision #18 May 30 2026 16:40:45 UTC](https://oeis.org/history?seq=A270706) · [b-file dated 08 Feb 2018](https://oeis.org/A270706/b270706.txt)

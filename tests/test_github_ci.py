@@ -215,6 +215,30 @@ class ForkCI(unittest.TestCase):
         self.assertIn(b"| @contributor |", written["README.md"])
         self.assertIn(b"best/contributor-1.json", written["problems/erdos-142/PROBLEM.md"])
 
+    def test_optional_credit_comes_from_live_pr_in_publish(self):
+        receipt = self.accepted_receipt()
+        self.api.pr["body"] = "Agent: Example CLI (v2)+/-_1.0\r\nModel: " + "M" * 60
+        self.publish(receipt)
+        additions = self.api.writes[-1][1]["fileChanges"]["additions"]
+        entry = next(item for item in additions if item["path"].endswith("/record.json"))
+        record = json.loads(base64.b64decode(entry["contents"]))
+        self.assertEqual(record["agent"], "Example CLI (v2)+/-_1.0")
+        self.assertEqual(record["model"], "M" * 60)
+        self.assertIs(record["agent_model_self_reported"], True)
+
+    def test_bad_credit_does_not_reject_a_record_or_inherit_old_credit(self):
+        import promote
+        problem, old = promote.problem_info(PATH)
+        old.update(agent="Old CLI", model="Old model", agent_model_self_reported=True)
+        for body in (None, "Agent: " + "x" * 61, "Model: M☃", "Agent: A\tB", "Model: <text>"):
+            with self.subTest(body=body), patch.object(promote, "problem_info",
+                                                       return_value=(problem, deepcopy(old))):
+                _, updates = promote.record_updates(PATH, {"value": "synthetic"}, body)
+                record = json.loads(updates[problem / "best" / "record.json"])
+                self.assertTrue({"model", "agent", "agent_model_self_reported"}.isdisjoint(record))
+        self.assertEqual(promote.self_reported_fields("Agent: A\nModel: <invalid>"),
+                         {"agent": "A", "agent_model_self_reported": True})
+
     def test_base_move_before_squash_refuses_all_writes(self):
         receipt = self.accepted_receipt()
         self.api.branch_head = LATER

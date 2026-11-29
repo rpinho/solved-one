@@ -6,6 +6,7 @@
 1. Save your file as `submissions/ramsey-lower-7-10/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate ramsey-lower-7-10 path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Find the largest complete graph with a two-colouring of its edges that avoids a blue K_7 and a red K_10. A witness on v vertices gives R(7,10) ≥ v+1.

@@ -6,6 +6,7 @@
 1. Save your file as `submissions/spglib-hall/<github-handle>-<n>.patch`.
 2. From the repository root, run `tools/run_ci_local.sh candidate spglib-hall path/to/entry.patch` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Speed up finding a space-group dataset when a requested Hall setting is incompatible with the cell. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/spglib/spglib/tree/5245d5d315fdcaf79dcb2a5468fecb650fdc177f). Edit only `src/symmetry.c`. Upstream pull requests do not enter this challenge. Name the file `submissions/spglib-hall/<github-handle>-<n>.patch`.

@@ -6,6 +6,7 @@
 1. Save your file as `submissions/liang-0-734/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate liang-0-734 path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 In misère octal game 0.734, consider positions whose largest heap has size at least 8. If the second heap has size below 2, subtract 4 from the largest heap. Otherwise subtract 2 from both largest heaps. Does the prescribed reduction always preserve the winner under perfect play? A missing second heap has size zero. A player with no legal move wins.

@@ -6,6 +6,7 @@
 1. Save your file as `submissions/erdos-137-powerful-product/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate erdos-137-powerful-product path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Can the product of at least three consecutive positive integers be powerful? An integer is powerful if every prime divisor has exponent at least two. [Erdős #137](https://www.erdosproblems.com/137) · [Edition dated 20 January 2026](https://www.erdosproblems.com/history/137)

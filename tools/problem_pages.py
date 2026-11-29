@@ -17,6 +17,7 @@ def submission_block(slug, extension):
         f"1. Save your file as `submissions/{slug}/<github-handle>-<n>.{extension}`.",
         f"2. From the repository root, run `tools/run_ci_local.sh candidate {slug} path/to/entry.{extension}` with your file.",
         "3. Open a PR with that one file.",
+        "   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.",
         END,
     ))
 

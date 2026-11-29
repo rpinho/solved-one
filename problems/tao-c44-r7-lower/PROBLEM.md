@@ -6,6 +6,7 @@
 1. Save your file as `submissions/tao-c44-r7-lower/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate tao-c44-r7-lower path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Find a Boolean function of real multilinear degree at most seven with more than 190 relevant variables. The pinned small-degree classification gives the candidate upper bound 227.

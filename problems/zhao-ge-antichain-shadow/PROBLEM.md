@@ -6,6 +6,7 @@
 1. Save your file as `submissions/zhao-ge-antichain-shadow/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate zhao-ge-antichain-shadow path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Take a nonempty antichain of subsets of an n-element set. Suppose every member has size at least d+1 and the VC dimension is at most d, where d is positive. The family should have at most as many members as its d-shadow (the d-element subsets contained in some member). Equality should hold exactly for full families of r-subsets of an (r+d)-element set, with r>d. [arXiv:2611.24505v1](https://arxiv.org/abs/2611.24505v1)

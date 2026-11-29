@@ -6,6 +6,7 @@
 1. Save your file as `submissions/biology-hp-lattice-1bqs/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate biology-hp-lattice-1bqs path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Fold the published 209-bead sequence in [sequence.txt](sequence.txt) into a self-avoiding walk on the infinite simple cubic lattice. Consecutive beads are one lattice step apart along a coordinate axis. An unordered pair of nonconsecutive H beads contributes −1 when they are nearest neighbours. All other pairs contribute zero. Minimize the total energy in units of the H–H contact energy magnitude.

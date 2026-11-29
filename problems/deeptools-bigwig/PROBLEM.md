@@ -6,6 +6,7 @@
 1. Save your file as `submissions/deeptools-bigwig/<github-handle>-<n>.patch`.
 2. From the repository root, run `tools/run_ci_local.sh candidate deeptools-bigwig path/to/entry.patch` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Speed up the bin means used by `bigwigCompare` and `bigwigAverage`. Submit one `.patch` against [deepTools at c678938e18](https://github.com/deeptools/deepTools/tree/c678938e18dfaa801484a78b8328da7e6a4b3006). Edit only `pydeeptools/deeptools/writeBedGraph_bam_and_bw.py`.

@@ -6,6 +6,7 @@
 1. Save your file as `submissions/oeis-a278299-n29/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate oeis-a278299-n29 path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Minimize the number of unit tiles in an edge-connected polyomino coloured with N colours so that every unordered pair of distinct colours shares a tile edge somewhere. Here N = 29.

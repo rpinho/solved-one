@@ -6,6 +6,7 @@
 1. Save your file as `submissions/c51a-erdos-maximum-term/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate c51a-erdos-maximum-term path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 For a transcendental entire function, compare the largest term of its power series at radius r to its maximum modulus on the same circle. Improve the lower bound on the supremum, over these functions, of the liminf of that ratio as r tends to infinity.

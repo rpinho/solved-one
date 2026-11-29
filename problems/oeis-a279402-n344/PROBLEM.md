@@ -6,6 +6,7 @@
 1. Save your file as `submissions/oeis-a279402-n344/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate oeis-a279402-n344 path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Minimize the number of queens needed to occupy or attack every cell of an N by N toroidal chessboard. Rows, columns and both diagonals wrap modulo N. Here N = 344.

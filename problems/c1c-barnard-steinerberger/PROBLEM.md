@@ -6,6 +6,7 @@
 1. Save your file as `submissions/c1c-barnard-steinerberger/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate c1c-barnard-steinerberger path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 For a nonnegative integrable f with positive mass, divide the smallest value of its autocorrelation over shifts in [0,1] by the square of its mass. Improve the lower bound on the supremum of that ratio.

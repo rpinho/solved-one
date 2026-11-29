@@ -6,6 +6,7 @@
 1. Save your file as `submissions/c19a-berry-esseen/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate c19a-berry-esseen path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 For independent copies of a mean-zero, variance-one real random variable, let Δn be the Kolmogorov distance between the normalized sum and the standard normal. Improve the lower bound on the least universal constant C in Δn≤C·E|X|³/sqrt(n).

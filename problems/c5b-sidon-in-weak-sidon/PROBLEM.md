@@ -6,6 +6,7 @@
 1. Save your file as `submissions/c5b-sidon-in-weak-sidon/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate c5b-sidon-in-weak-sidon path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Find a (4,5)-set whose largest Sidon subset has a smaller fraction of its points than the current upper bound. Every four points in a (4,5)-set must determine at least five distinct positive differences.

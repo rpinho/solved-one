@@ -6,6 +6,7 @@
 1. Save your file as `submissions/mdtraj-contacts/<github-handle>-<n>.patch`.
 2. From the repository root, run `tools/run_ci_local.sh candidate mdtraj-contacts path/to/entry.patch` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Speed up `compute_contacts` with its default arguments. Submit one `.patch` against [MDTraj at 432af8f5d8](https://github.com/mdtraj/mdtraj/tree/432af8f5d89d6cfb4c98226e947f364f7e51ff42). Edit only `mdtraj/geometry/contact.py`.

@@ -6,6 +6,7 @@
 1. Save your file as `submissions/pybedtools-bam-count/<github-handle>-<n>.patch`.
 2. From the repository root, run `tools/run_ci_local.sh candidate pybedtools-bam-count path/to/entry.patch` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Speed up `BedTool.count()` on BAM files. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/daler/pybedtools/tree/efb8534c11ca6b45a6cd173ff3b3d1bf754e34a1). Edit only `pybedtools/bedtool.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/pybedtools-bam-count/<github-handle>-<n>.patch`.

@@ -6,6 +6,7 @@
 1. Save your file as `submissions/krasniqi-factorial-separation/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate krasniqi-factorial-separation path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Valmir Krasniqi pose this in §1, Conjecture 1.1. [Source paper](https://arxiv.org/html/2610.25661v1#S1.Thmtheorem1)

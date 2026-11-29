@@ -6,6 +6,7 @@
 1. Save your file as `submissions/physics-maxcut-gset-g34/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate physics-maxcut-gset-g34 path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Split the 2,000 vertices of the standard Gset G34 graph into two sides.

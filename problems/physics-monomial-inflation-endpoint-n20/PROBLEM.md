@@ -6,6 +6,7 @@
 1. Save your file as `submissions/physics-monomial-inflation-endpoint-n20/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate physics-monomial-inflation-endpoint-n20 path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Tighten the interval around the first zero-deceleration endpoint on the pure-scalar attractor for a potential proportional to φ^40. Use the variable f of the certificate. If z=r² and v=r f(z), then the endpoint is z=1/2, with H/c^20 = 20^20/(sqrt(2·3^19)·f(1/2)^20) in the source normalization.

@@ -6,6 +6,7 @@
 1. Save your file as `submissions/physics-equal-circles-square-130/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate physics-equal-circles-square-130 path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Pack 130 equal circles in a square of side length 1, with disjoint interiors. Maximize their common radius. Contact is allowed.

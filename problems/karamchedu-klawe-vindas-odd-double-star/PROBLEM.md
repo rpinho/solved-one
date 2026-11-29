@@ -6,6 +6,7 @@
 1. Save your file as `submissions/karamchedu-klawe-vindas-odd-double-star/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate karamchedu-klawe-vindas-odd-double-star path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Chaitanya Karamchedu, Mithra Karamchedu, Maria Klawe, Andrés R. Vindas-Meléndez pose this in §4, Conjecture 2. [Source paper](https://arxiv.org/html/2611.19632v1#Thmconjecture2)

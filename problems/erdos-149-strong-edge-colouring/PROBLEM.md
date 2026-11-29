@@ -6,6 +6,7 @@
 1. Save your file as `submissions/erdos-149-strong-edge-colouring/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate erdos-149-strong-edge-colouring path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Does every finite simple graph of maximum degree $\Delta$ admit a strong edge colouring with at most $\lfloor5\Delta^2/4\rfloor$ colours? Each colour class must be an induced matching. [Erdős #149](https://www.erdosproblems.com/149) · [Edition dated 10 April 2026](https://www.erdosproblems.com/history/149)

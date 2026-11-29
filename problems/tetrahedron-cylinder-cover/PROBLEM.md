@@ -6,6 +6,7 @@
 1. Save your file as `submissions/tetrahedron-cylinder-cover/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate tetrahedron-cylinder-cover path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Cover a regular tetrahedron using finitely many cylinders of the form B + Ru. Minimise the sum of the Euclidean areas of their planar bases perpendicular to the axes, divided by the least area of an orthogonal projection of the tetrahedron.

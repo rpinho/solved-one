@@ -6,6 +6,7 @@
 1. Save your file as `submissions/oeis-a270594-ii-omissions/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate oeis-a270594-ii-omissions path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Find the next positive integer that cannot be written as 4 pen(x)² + T(y) + hep(z) with integer x,y,z. Here pen(x)=x(3x+1)/2, T(y)=y(y+1)/2 and hep(z)=z(5z+3)/2.

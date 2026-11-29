@@ -6,6 +6,7 @@
 1. Save your file as `submissions/biology-dna-gc-rc-10-7/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate biology-dna-gc-rc-10-7 path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Find as many distinct length-10 words over A, C, G and T as possible. Every word has exactly 5 symbols that are C or G. The Hamming distance counts positions with unequal symbols. Distinct words must have Hamming distance at least 7. For **every** pair of codewords `x, y`, including `x = y`, the Hamming distance from `x` to the reverse complement of `y` must also be at least 7. Reverse complement means reversing the word and exchanging A with T and C with G.

@@ -6,6 +6,7 @@
 1. Save your file as `submissions/gaber-restricted-perfect-numbers/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate gaber-restricted-perfect-numbers path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 For an integer ell at least two, take the divisors of n in which every positive prime exponent is at least ell. Include 1 in the sum. Conjecture 3.5 says this restricted divisor sum never equals twice n. [arXiv:2611.32068v1](https://arxiv.org/abs/2611.32068v1)

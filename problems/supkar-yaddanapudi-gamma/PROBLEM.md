@@ -6,6 +6,7 @@
 1. Save your file as `submissions/supkar-yaddanapudi-gamma/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate supkar-yaddanapudi-gamma path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 For a finite simple graph G on n vertices, let gamma(G) equal ½(−1)^(n−1) times the derivative of the chromatic polynomial at 2. How small can a 3-connected non-bipartite graph with gamma(G)<0 be? Compare the number of vertices first, then the number of edges.

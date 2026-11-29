@@ -6,6 +6,7 @@
 1. Save your file as `submissions/physics-maxcut-gset-g63/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate physics-maxcut-gset-g63 path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Split the 7,000 vertices of the standard Gset G63 graph into two sides. Maximize the total weight of the edges with endpoints on opposite sides. Each of the 41,459 undirected edges has unit weight and is counted once. In zero-field Ising variables `sᵢ ∈ {−1,+1}`, minimizing `Σ Jᵢⱼ sᵢ sⱼ` with unit antiferromagnetic couplings gives the same objective, with `E = 41459 − 2 cut`.

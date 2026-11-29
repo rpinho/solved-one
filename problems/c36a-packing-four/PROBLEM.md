@@ -6,6 +6,7 @@
 1. Save your file as `submissions/c36a-packing-four/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate c36a-packing-four path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Improve the lower bound on the best density of equal-radius sphere packings in four dimensions. The D4 lattice provides the table’s construction.

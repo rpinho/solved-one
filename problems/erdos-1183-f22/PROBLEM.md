@@ -6,6 +6,7 @@
 1. Save your file as `submissions/erdos-1183-f22/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate erdos-1183-f22 path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Two-colour all subsets of a 22-element set. For each colouring take the size of its largest monochromatic family closed under union and intersection. The minimum of those sizes is f(22). The unconditional interval is [12,13]. Determine which endpoint is the value.

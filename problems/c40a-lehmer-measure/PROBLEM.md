@@ -6,6 +6,7 @@
 1. Save your file as `submissions/c40a-lehmer-measure/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate c40a-lehmer-measure path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Improve the upper bound on the infimum of Mahler measures strictly above one among nonzero integer polynomials. For a monic polynomial its measure is the product of the moduli of its roots outside the unit disk.

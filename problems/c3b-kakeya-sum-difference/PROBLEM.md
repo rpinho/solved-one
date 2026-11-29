@@ -6,6 +6,7 @@
 1. Save your file as `submissions/c3b-kakeya-sum-difference/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate c3b-kakeya-sum-difference path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Take a finite collection of ordered pairs (x,y). Count the distinct values of x, y, x+y. How large can the log of the number of distinct x−y values be relative to the biggest of those input logs? Improve the lower bound on the least exponent that works for every collection.

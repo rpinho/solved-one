@@ -6,6 +6,7 @@
 1. Save your file as `submissions/physics-ising-spin-glass-678/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate physics-ising-spin-glass-678 path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Minimize the total zero-field Ising Hamiltonian `E = Σᵢ<ⱼ Jᵢⱼ sᵢ sⱼ` for this published 3D spin-glass instance. Each spin is −1 or +1. Include each of the 4455 nonzero couplings once, with the sign and strength given in the release. All other couplings are zero. The release fixes the interaction graph, including its boundaries. Energies are dimensionless in the paper's `J = 1` units and are summed over the whole system.

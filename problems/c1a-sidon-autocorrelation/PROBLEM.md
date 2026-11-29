@@ -6,6 +6,7 @@
 1. Save your file as `submissions/c1a-sidon-autocorrelation/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate c1a-sidon-autocorrelation path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Let f be a nonnegative integrable function. For each f, compare the largest convolution value on [−1/2,1/2] to the square of its integral over [−1/4,1/4]. Improve the upper bound on the largest universal lower bound for that ratio.

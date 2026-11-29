@@ -6,6 +6,7 @@
 1. Save your file as `submissions/physics-harmonic-48-d17/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate physics-harmonic-48-d17 path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Place 48 points on the unit sphere in 17-dimensional Euclidean space. Minimize the sum of d^(-15) over unordered pairs, where d is straight-line distance. This is the harmonic Riesz energy, the analogue of the Coulomb energy in this dimension.

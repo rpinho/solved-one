@@ -6,6 +6,7 @@
 1. Save your file as `submissions/paperqa-retrieval/<github-handle>-<n>.patch`.
 2. From the repository root, run `tools/run_ci_local.sh candidate paperqa-retrieval path/to/entry.patch` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Speed up the repeated, unpartitioned cosine search used by PaperQA retrieval. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/Future-House/paper-qa/tree/c692d0dfeac4a0296599f7fe21a253a58b7ac12a). Edit only `src/paperqa/llms.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/paperqa-retrieval/<github-handle>-<n>.patch`.

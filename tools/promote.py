@@ -3,6 +3,7 @@ import argparse
 from collections import defaultdict
 import json
 from pathlib import Path
+import re
 import sys
 
 from ci import ROOT, Refused, accepted, check_file, git, problem_info, validate_file
@@ -44,7 +45,18 @@ def render_tables(text, rows):
     return replace_block(text, "leaderboard", rating)
 
 
-def record_updates(path, value):
+def self_reported_fields(body):
+    fields = {}
+    for line in (body or "").replace("\r\n", "\n").split("\n"):
+        match = re.fullmatch(r"(Agent|Model): ?([A-Za-z0-9 ./_()+-]{1,60})", line)
+        if match and (value := match[2].strip(" ")):
+            fields.setdefault(match[1].lower(), value)
+    if fields:
+        fields["agent_model_self_reported"] = True
+    return fields
+
+
+def record_updates(path, value, pr_body=None):
     problem, record = problem_info(path)
     file = Path(path)
     holder = "@" + file.stem.rsplit("-", 1)[0]
@@ -69,6 +81,10 @@ def record_updates(path, value):
         if key in value:
             record[key] = value[key]
     record["holder"], record["active"] = holder, file.name
+    # Optional credit belongs only to the submission that set this record.
+    for field in ("agent", "model", "agent_model_self_reported"):
+        record.pop(field, None)
+    record.update(self_reported_fields(pr_body))
     record.pop("status", None)
     record["improvements"].append({"file": file.name, "holder": holder, "value": value["value"]})
 

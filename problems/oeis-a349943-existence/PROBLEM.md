@@ -6,6 +6,7 @@
 1. Save your file as `submissions/oeis-a349943-existence/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate oeis-a349943-existence path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 The existence part of Conjecture 1 asserts that every nonnegative integer is $a^4+(b^4+c^2+d^2)/9$ with nonnegative integers $a,b,c,d$ and $c\le d$. [OEIS A349943, revision #35 May 30 2026 16:40:49 UTC](https://oeis.org/history?seq=A349943) · [b-file dated 06 Dec 2021](https://oeis.org/A349943/b349943.txt)

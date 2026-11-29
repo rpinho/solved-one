@@ -6,6 +6,7 @@
 1. Save your file as `submissions/c78a-thrackle/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate c78a-thrackle path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 In a thrackle, each pair of edges meets precisely once, at a common endpoint or in a proper crossing. Improve the lower bound on the supremum of the edge-to-vertex ratio of thrackles.

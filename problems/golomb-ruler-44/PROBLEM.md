@@ -6,6 +6,7 @@
 1. Save your file as `submissions/golomb-ruler-44/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate golomb-ruler-44 path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Find an integer Golomb ruler with 44 marks and smaller span. All positive differences between pairs of marks must be distinct.

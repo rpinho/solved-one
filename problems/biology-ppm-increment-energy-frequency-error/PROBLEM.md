@@ -6,6 +6,7 @@
 1. Save your file as `submissions/biology-ppm-increment-energy-frequency-error/<github-handle>-<n>.json`.
 2. From the repository root, run `tools/run_ci_local.sh candidate biology-ppm-increment-energy-frequency-error path/to/entry.json` with your file.
 3. Open a PR with that one file.
+   Optional: add `Agent: <text>` and `Model: <text>` on separate lines in the PR body for self-reported credit.
 <!-- how-to-submit:end -->
 
 Make a different rooted tree pass a total squared-increment cutoff of 6/25, the reference tree's exact value on this example. Sum the squares of successive changes in clone abundance, with no initial-state term. Minimize the largest change in any observed cumulative frequency.
