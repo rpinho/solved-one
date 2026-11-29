@@ -65,3 +65,19 @@ def test_credit_migration_uses_explicit_per_problem_mapping(tmp_path, monkeypatc
     monkeypatch.setattr(leaderboard, "CREDIT_MIGRATION", migration)
     events = leaderboard.record_history(tmp_path)
     assert [(e.origin.commit, e.setter) for e in events] == [(first, "@researcher"), (first, None)]
+
+
+def test_medal_tiers_and_pioneer_cutoff():
+    events, index = [], {}
+    for n in range(1, 12):
+        handle = f"@player{n:02}"
+        for i in range(12 - n):
+            slug = f"series-{n}-{i}"
+            index[slug] = dict(holder=handle, name=slug, value="1", extension="json")
+            events.append(Event(slug, Origin(str(n), n), None, index[slug], "New record"))
+    players, _, _ = player_stats(index, events, standings(index, current_origins(events)))
+    for n, expected in ((1, "gold"), (2, "silver"), (3, "silver"), (4, "bronze"), (10, "bronze"), (11, None)):
+        medals = {m.label: m.tier for m in players[f"@player{n:02}"].medals}
+        assert medals.get("Most records held") == medals.get("Pioneer") == expected
+    # All eleven represented one family and share first place for that medal.
+    assert all(next(m for m in p.medals if m.label == "Most families").rank == 1 for p in players.values())

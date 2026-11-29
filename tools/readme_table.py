@@ -84,6 +84,7 @@ def replace_block(text, block, replacement):
 
 def render_readme(text, problem_records):
     badges = (badge("records-held", "Records held", SITE) + " "
+              + badge("players", "Players", SITE) + " "
               + badge("checked", "Submissions checked by CI", "#how-i-prevent-cheating")
               + f" · [Leaderboard]({SITE})")
     text = replace_block(text, "badges", badges)

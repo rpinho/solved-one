@@ -116,7 +116,8 @@ def problem_page(slug, record, events, first, runs, replay, image_path):
     brief = re.sub(r"^<!-- current:(?:start|end) -->\n", "", brief, flags=re.M)
     brief = (f"{name}\nCurrent record: {value} · {holder}\n{label}. {check_note(slug, record)}\n"
              f"Local replay (from repository root): {command(slug)}\nSubmission rules: {CONTRIBUTING}\n"
-             f"Source: {base}PROBLEM.md\n\n{brief.strip()}\n")
+             f"Source: {base}PROBLEM.md\n"
+             + (f"Data licence: {licence}\n" if licence else "") + f"\n{brief.strip()}\n")
     return html, brief, label
 
 
@@ -135,8 +136,10 @@ def profile(player, index, origins):
                        f'<td>{escape(str(e.record["value"]))}</td><td><a href="{REPO}/commit/{e.origin.commit}">'
                        f'{time_tag(e.origin.day)}</a></td></tr>' for e in reversed(events))
     head = columns(("Problem", "Record", "Date (UTC)"))
+    # Git can stage several records together. Use the same slug tie-break as the board.
+    latest = min((e for e in events if e.origin.commit == events[-1].origin.commit), key=lambda e: e.slug)
     dates = " · ".join(f'{label}: {entry(e.slug, e.record["name"], e.origin.commit)} on {time_tag(e.origin.day)}'
-                       for label, e in (("First", events[0]), ("Latest", events[-1])))
+                       for label, e in (("First", events[0]), ("Latest", latest)))
     return page(handle, "", f"""
 <p class="crumb"><a href="../../">Leaderboard</a> / Player</p>
 <h1>{escape(handle)}</h1><p class="intro">{escape(summary)} <a href="https://github.com/{handle[1:]}">GitHub ↗</a></p>

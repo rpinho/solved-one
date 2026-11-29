@@ -3,14 +3,6 @@ name: Publish leaderboard
 on:
   push:
     branches: [main]
-    paths:
-      - problems/**
-      - site/**
-      - tools/promote.py
-      - tools/problem_records.py
-      - tools/leaderboard.py
-      - tools/leaderboard_card.py
-      - .github/workflows/pages.yml
   workflow_dispatch:
   workflow_call:
 
@@ -28,14 +20,14 @@ jobs:
       contents: read
       actions: read
     runs-on: ubuntu-24.04
-    timeout-minutes: 5
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
           ref: main
           fetch-depth: 0
           persist-credentials: false
-      - name: Build leaderboard, badges and card
+      - name: Build pages, badges and share images
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

@@ -11,7 +11,8 @@ sys.path.insert(0, str(ROOT / "tools"))
 sys.path.insert(0, str(ROOT / "site"))
 
 import build
-from leaderboard import Origin, ranked, record_origins, standings
+import details
+from leaderboard import Event, Origin, ranked, record_origins, standings
 
 
 def test_current_holders_rank_ties_and_credit_latest_held_problem():
@@ -50,10 +51,10 @@ def test_record_provenance_survives_metadata_edits_and_tracks_replacements(tmp_p
     save(dict(record, status="published"), "Document the source")
     assert record_origins(tmp_path)["demo"].commit == initial
     record.update(holder="@A", active="A-1.json", value="5")
-    accepted = save(record, "Record submission", "Verification-run: 12345")
+    accepted = save(record, "Record verified submission from PR #27", "Verification-run: 12345")
     save(dict(record, source="additional citation"), "Update bibliographic details")
     origin = record_origins(tmp_path)["demo"]
-    assert (origin.commit, origin.run_id) == (accepted, "12345")
+    assert (origin.commit, origin.run_id, origin.pr) == (accepted, "12345", "27")
     assert "/actions/runs/12345" in build.check_link(origin, {})
     seed = Origin(initial, 0)
     assert f"/commit/{initial}" in build.check_link(seed, {})
@@ -84,14 +85,23 @@ def test_badges_and_stats_cover_open_published_and_held_records(tmp_path, monkey
     }
     origins = {slug: Origin("a" * 40, 0) for slug in index}
     monkeypatch.setattr(build, "records", lambda: index)
-    monkeypatch.setattr(build, "record_origins", lambda: origins)
+    history = [Event(slug, origins[slug], None, record, "New record") for slug, record in index.items()]
+    monkeypatch.setattr(build, "record_history", lambda: history)
+    monkeypatch.setattr(details, "ROOT", tmp_path)
+    for slug in index:
+        folder = tmp_path / "problems" / slug
+        folder.mkdir(parents=True)
+        (folder / "PROBLEM.md").write_text("# Statement\n\nA test problem.")
+    monkeypatch.setattr(build, "problem_card", lambda *args: None)
+    monkeypatch.setattr(build, "profile_card", lambda *args: None)
     rendered = []
     monkeypatch.setattr(build, "render_card", lambda path, index, origins, board: rendered.append((path, board)))
     build.build(tmp_path, {})
     assert [r.holder for r in rendered[0][1]] == ["@A"]
     assert rendered[0][0] == tmp_path / "card.png"
     badges = {p.stem: json.loads(p.read_text()) for p in (tmp_path / "badges").glob("*.json")}
-    assert set(badges) == set(index) | {"checked", "records-held"}
+    assert set(badges) == set(index) | {"checked", "records-held", "players"}
+    assert badges["players"]["message"] == "1"
     assert {s: badges[s]["message"] for s in index} == {s: r["value"] for s, r in index.items()}
     assert badges["records-held"]["message"] == "1" and badges["checked"]["message"] == "checked by CI"
     assert all(b["schemaVersion"] == 1 and b["color"] and b["label"] for b in badges.values())

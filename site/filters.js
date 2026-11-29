@@ -3,7 +3,7 @@ const search = document.getElementById("search");
 const buttons = [...controls.querySelectorAll("[data-filter]")];
 const entries = [...document.querySelectorAll("tr[data-family]")].map(row => ({
   row,
-  text: (row.id + " " + row.textContent).toLowerCase()
+  text: ((row.id || row.dataset.slug || "") + " " + row.textContent).toLowerCase()
 }));
 const url = new URL(location.href);
 let family = url.searchParams.get("family");
@@ -20,7 +20,9 @@ function filter() {
   for (const button of buttons) {
     button.setAttribute("aria-pressed", String(button.dataset.filter === family));
   }
-  document.getElementById("result-count").textContent = count + (count === 1 ? " problem" : " problems");
+  const result = document.getElementById("result-count");
+  const unit = result.dataset.unit || "problem";
+  result.textContent = count + " " + unit + (count === 1 ? "" : "s");
   if (family === "all") url.searchParams.delete("family");
   else url.searchParams.set("family", family);
   if (query) url.searchParams.set("q", search.value);

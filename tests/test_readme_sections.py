@@ -30,7 +30,8 @@ def test_badges_only_in_header_and_start_here():
     header, rest = text.split("<!-- badges:end -->")
     start, rest = rest.split("<!-- start:end -->")
     endpoint = f"https://img.shields.io/endpoint?url={readme_table.SITE}badges/"
-    assert header.count(endpoint) == 2
+    assert header.count(endpoint) == 3
+    assert endpoint + "players.json" in header
     assert set(slug for slug, _ in readme_table.START_HERE) == {
         part.split(".json)", 1)[0] for part in start.split(endpoint)[1:]}
     assert endpoint not in rest
