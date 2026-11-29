@@ -171,6 +171,18 @@ Each problem has a `PROBLEM.md`, a `best/` folder and a `verify.py`. The math ch
 
 The math checkers establish the certificate conditions stated on each page. The surrounding mathematics has had no human refereeing here. The repo, its seeds and its checkers were built with AI agents (GPT-6.2 Sol via Codex, coordinated by Claude Opus 5.5). Software ratios come from GitHub's ubuntu-24.04 runners and vary across runs. The updated scorer reports the median of 11 paired pin-to-entry ratios. It uses fresh processes and matched inputs within each shuffled block.
 
+## How I prevent cheating
+
+I don't want anybody to be able to cheat here.
+
+| Check | Runs on |
+| --- | --- |
+| The current best is accepted, and a duplicate, a copy and wrong files are refused. | Every commit, every problem |
+| Software: each sample runs in a fresh offline container with a fresh seed, the host does the timing and checks the output, and a copy of the current best is refused before timing. To win, it needs more than 5% in 10 of 11 paired blocks. | Every software PR |
+| The twelve patches the speed check accepted on 2026-11-28 are refused. | Every commit |
+
+See [CHANGELOG.md](CHANGELOG.md).
+
 ## Long tail
 
 Bulk existence sweeps and self-staged problems.
