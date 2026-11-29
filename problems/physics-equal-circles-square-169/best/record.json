@@ -3,15 +3,14 @@
   "value": "r ≥ 0.039805392979000000",
   "holder": "David W. Cantrell",
   "extension": "json",
-  "active": null,
+  "active": "certificate.json",
   "improvements": [],
   "family": "equal-circles-square",
   "params": {
     "N": 169
   },
-  "source": "https://www.packomania.com/csq/#csq169",
-  "data_licence": "withheld",
-  "certificate": "withheld",
+  "source": "https://www.packomania.com/csq/csq169.html",
+  "data_licence": "Packomania, free use (E. Specht, email 2026-11-29)",
   "objective": {
     "sense": "max",
     "threshold": "0.039805392979000000"

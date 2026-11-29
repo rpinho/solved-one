@@ -3,15 +3,14 @@
   "value": "r ≥ 0.040377544084677247",
   "holder": "P.G. Szabó, E. Specht",
   "extension": "json",
-  "active": null,
+  "active": "certificate.json",
   "improvements": [],
   "family": "equal-circles-square",
   "params": {
     "N": 165
   },
-  "source": "https://www.packomania.com/csq/#csq165",
-  "data_licence": "withheld",
-  "certificate": "withheld",
+  "source": "https://www.packomania.com/csq/csq165.html",
+  "data_licence": "Packomania, free use (E. Specht, email 2026-11-29)",
   "objective": {
     "sense": "max",
     "threshold": "0.040377544084677247"

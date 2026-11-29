@@ -12,7 +12,7 @@
 Pack 139 equal circles in a square of side length 1, with disjoint interiors. Maximize their common radius. Contact is allowed.
 
 <!-- current:start -->
-Current best: **r ≥ 0.043945742387500000** · David W. Cantrell. [Source](https://www.packomania.com/csq/#csq139). The incumbent certificate is withheld.
+Current best: **r ≥ 0.043945742387500000** · David W. Cantrell. [Certificate](best/certificate.json)
 <!-- current:end -->
 
 ## Sources and credit

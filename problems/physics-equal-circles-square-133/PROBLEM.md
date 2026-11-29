@@ -12,7 +12,7 @@
 Pack 133 equal circles in a square of side length 1, with disjoint interiors. Maximize their common radius. Contact is allowed.
 
 <!-- current:start -->
-Current best: **r ≥ 0.044609641579668271** · Wenqi Huang, Tao Ye. [Source](https://www.packomania.com/csq/#csq133). The incumbent certificate is withheld.
+Current best: **r ≥ 0.044609641579668271** · Wenqi Huang, Tao Ye. [Certificate](best/certificate.json)
 <!-- current:end -->
 
 ## Sources and credit

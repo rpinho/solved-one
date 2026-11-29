@@ -12,7 +12,7 @@
 Pack 143 equal circles in a square of side length 1, with disjoint interiors. Maximize their common radius. Contact is allowed.
 
 <!-- current:start -->
-Current best: **r ≥ 0.043530511914899687** · M. Goldberg. [Source](https://www.packomania.com/csq/#csq143). The incumbent certificate is withheld.
+Current best: **r ≥ 0.043530511914899687** · M. Goldberg. [Certificate](best/certificate.json)
 <!-- current:end -->
 
 ## Sources and credit

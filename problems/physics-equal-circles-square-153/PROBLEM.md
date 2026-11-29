@@ -12,7 +12,7 @@
 Pack 153 equal circles in a square of side length 1, with disjoint interiors. Maximize their common radius. Contact is allowed.
 
 <!-- current:start -->
-Current best: **r ≥ 0.041658665150955989** · Xiangjing Lai, Jin-Kao Hao, Renbin Xiao, Fred Glover. [Source](https://www.packomania.com/csq/#csq153). The incumbent certificate is withheld.
+Current best: **r ≥ 0.041658665150955989** · Xiangjing Lai, Jin-Kao Hao, Renbin Xiao, Fred Glover. [Certificate](best/certificate.json)
 <!-- current:end -->
 
 ## Sources and credit

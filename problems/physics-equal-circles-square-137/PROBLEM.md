@@ -12,7 +12,7 @@
 Pack 137 equal circles in a square of side length 1, with disjoint interiors. Maximize their common radius. Contact is allowed.
 
 <!-- current:start -->
-Current best: **r ≥ 0.044293023545500000** · P.G. Szabó, E. Specht. [Source](https://www.packomania.com/csq/#csq137). The incumbent certificate is withheld.
+Current best: **r ≥ 0.044293023545500000** · P.G. Szabó, E. Specht. [Certificate](best/certificate.json)
 <!-- current:end -->
 
 ## Sources and credit

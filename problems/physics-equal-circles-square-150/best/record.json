@@ -3,15 +3,14 @@
   "value": "r ≥ 0.042145465900914662",
   "holder": "Wenqi Huang, Tao Ye / David W. Cantrell",
   "extension": "json",
-  "active": null,
+  "active": "certificate.json",
   "improvements": [],
   "family": "equal-circles-square",
   "params": {
     "N": 150
   },
-  "source": "https://www.packomania.com/csq/#csq150",
-  "data_licence": "withheld",
-  "certificate": "withheld",
+  "source": "https://www.packomania.com/csq/csq150.html",
+  "data_licence": "Packomania, free use (E. Specht, email 2026-11-29)",
   "objective": {
     "sense": "max",
     "threshold": "0.042145465900914662"

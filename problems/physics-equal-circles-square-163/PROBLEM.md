@@ -12,7 +12,7 @@
 Pack 163 equal circles in a square of side length 1, with disjoint interiors. Maximize their common radius. Contact is allowed.
 
 <!-- current:start -->
-Current best: **r ≥ 0.040681204444619144** · Eckard Specht. [Source](https://www.packomania.com/csq/#csq163). The incumbent certificate is withheld.
+Current best: **r ≥ 0.040681204444619144** · Eckard Specht. [Certificate](best/certificate.json)
 <!-- current:end -->
 
 ## Sources and credit

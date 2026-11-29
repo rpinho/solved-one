@@ -12,7 +12,7 @@
 Pack 159 equal circles in a square of side length 1, with disjoint interiors. Maximize their common radius. Contact is allowed.
 
 <!-- current:start -->
-Current best: **r ≥ 0.041114183403621522** · P.G. Szabó, E. Specht. [Source](https://www.packomania.com/csq/#csq159). The incumbent certificate is withheld.
+Current best: **r ≥ 0.041114183403621522** · P.G. Szabó, E. Specht. [Certificate](best/certificate.json)
 <!-- current:end -->
 
 ## Sources and credit
