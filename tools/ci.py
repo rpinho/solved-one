@@ -220,8 +220,18 @@ def accepted(result):
     return receipt
 
 
+PAUSED = {
+    "perceval-probabilities": (
+        "Perceval records are paused: on the hosted runner the current best measures below the 1.05x margin "
+        "against the pin because import and setup dominate each sample (see CHANGELOG.md)"
+    ),
+}
+
+
 def submission_problem(path, author, base):
     problem, _ = problem_info(path, author)
+    if problem.name in PAUSED:
+        raise Refused(PAUSED[problem.name])
     if (problem / "best" / Path(path).name).exists():
         raise Refused("that submission number has already been used")
     if git(ROOT, "ls-tree", "-r", "-z", base, "--", f"submissions/{problem.name}/"):
@@ -310,6 +320,9 @@ def run_controls(native, *, math_only=False, slug=None):
                 label = "current best against unchanged pin" if software else "baseline"
                 refusal = "No improvement: same implementation as the current best" if software else "No improvement"
                 primary = [(label, active, 0, True, ""), ("duplicate", copy, 1, False, refusal)]
+                if problem.name in PAUSED:
+                    print(f"SKIP {problem.name} / {label} · {PAUSED[problem.name]}", flush=True)
+                    primary = primary[1:]
                 if software:
                     from cosmetic_controls import cosmetic_cases
 

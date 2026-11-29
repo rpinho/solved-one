@@ -8,6 +8,8 @@
 3. Open a PR with that one file.
 <!-- how-to-submit:end -->
 
+**Paused (2026-11-29):** submissions are refused for now. See [CHANGELOG.md](../../CHANGELOG.md).
+
 Speed up `SimulatedComputer.probs` on a 24-mode photonic circuit. Submit one `.patch` file here, in Solved One, against the [pinned upstream commit](https://github.com/Quandela/Perceval/tree/3910d7314c6f2ff935fce0e86dfc90c8ec70fcda). Edit only `perceval/runtime/simulated_computer.py`, `perceval/components/experiment.py`. Upstream pull requests do not enter this challenge. Name the file `submissions/perceval-probabilities/<github-handle>-<n>.patch`.
 
 <!-- current:start -->

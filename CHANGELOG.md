@@ -2,6 +2,7 @@
 
 ## 2026-11-29
 
+- Perceval records are paused. On the hosted runner the current best measures about 1.04× against the pin, below the 1.05× margin, because importing Perceval and building the circuit take about 2 s per sample and the timed work about 80 ms. Perceval submissions are refused and its current-best timing control is skipped; its refusal controls still run. The 3.943× record stays as published. It reopens with more repetitions per sample once hosted CI minutes are back.
 - Software records reopen. Each sample runs in a fresh offline container with a fresh seed, the host measures the duration from seed release to exit and hashes the output bytes, and a copy of the current best is refused before timing. A submission must beat the current best by more than 5% in at least 10 of 11 paired blocks; in 18 identical-code trials on the hosted runner, the tenth-best block ratio was at most 0.997×. The twelve patches that were accepted on 2026-11-28 are now permanent controls, and all twelve are refused.
 
 ## 2026-11-28

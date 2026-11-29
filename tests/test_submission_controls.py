@@ -86,3 +86,9 @@ def test_main_like_branch_receives_its_own_status():
 def test_software_records_enter_verification(slug):
     path = PATH.replace("erdos-142", slug).replace(".json", ".patch")
     assert ci.submission_problem(path, "contributor", BASE).name == slug
+
+
+def test_perceval_paused():
+    path = PATH.replace("erdos-142", "perceval-probabilities").replace(".json", ".patch")
+    with pytest.raises(ci.Refused, match="Perceval records are paused"):
+        ci.submission_problem(path, "contributor", BASE)
