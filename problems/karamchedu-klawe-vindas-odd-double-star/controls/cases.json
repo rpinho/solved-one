@@ -1,0 +1,44 @@
+[
+  [
+    "symmetric-copy",
+    "symmetric-copy.json",
+    1,
+    false,
+    "Known lower-bound colouring at the conjectured value minus one"
+  ],
+  [
+    "all-blue",
+    "all-blue.json",
+    1,
+    false,
+    "monochromatic"
+  ],
+  [
+    "all-red",
+    "all-red.json",
+    1,
+    false,
+    "monochromatic"
+  ],
+  [
+    "repeated-edge",
+    "repeated-edge.json",
+    2,
+    false,
+    "repeated red edge"
+  ],
+  [
+    "wrong-order",
+    "wrong-order.json",
+    2,
+    false,
+    "order must be"
+  ],
+  [
+    "bad-json",
+    "bad-json.json",
+    2,
+    false,
+    "Invalid certificate"
+  ]
+]
