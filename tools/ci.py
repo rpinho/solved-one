@@ -353,7 +353,7 @@ def run_controls(native, *, math_only=False, slug=None):
                     print(f"FAIL {problem.name} / {name} · {exc}", flush=True)
                 if not passed:
                     failures.append(f"{problem.name}/{name}")
-            if problem.name in {"pybedtools-bam-count", "skbio-msa"}:
+            if problem.name in {"perceval-probabilities", "pybedtools-bam-count", "skbio-msa"}:
                 try:
                     code, out, err = check_file(problem, active, native=native, timing_control=True,
                                                 record=record, trusted_control=True)
