@@ -29,14 +29,15 @@ class Origin:
     commit: str
     timestamp: int
     run_id: str = ""
+    pr: str = ""
 
     @property
     def day(self):
         return datetime.fromtimestamp(self.timestamp, timezone.utc).date().isoformat()
 
 
-def record_identities(root, oids):
-    """Read each historical blob once, ignoring edits to descriptive metadata."""
+def record_blobs(root, oids):
+    """Read the small record JSON blobs in one Git process."""
     output = subprocess.check_output(["git", "cat-file", "--batch"], cwd=root,
                                      input="".join(oid + "\n" for oid in sorted(oids)).encode())
     identities = {}
@@ -48,42 +49,117 @@ def record_identities(root, oids):
             raise ValueError(f"missing record blob {oid.decode()}")
         pos = end + 1
         data = json.loads(output[pos:pos + int(size)])
-        identities[oid.decode()] = tuple(data.get(k) for k in ("holder", "value", "active"))
+        identities[oid.decode()] = data
         pos += int(size) + 1
     return identities
 
 
-def record_origins(root=ROOT):
-    """Walk main in commit order, retaining the last actual change of incumbent."""
+# This migration explicitly corrected legacy holder labels, including literature
+# credits. Apply its per-problem mappings backwards, never infer a login from a name.
+CREDIT_MIGRATION = "d6878cf71320afe532737654372ed08a07cc3529"
+
+
+@dataclass(frozen=True)
+class Event:
+    slug: str
+    origin: Origin
+    before: dict | None
+    after: dict | None
+    kind: str
+
+    @property
+    def record(self):
+        return self.after or self.before
+
+    @property
+    def setter(self):
+        if self.after and self.kind in ("New record", "Holder change", "New witness"):
+            holder = self.after["holder"]
+            if HANDLE.fullmatch(holder):
+                return holder.lower()
+        return None
+
+
+def change_kind(before, after):
+    if after is None:
+        return "Removed"
+    if before is None:
+        return "Opened" if open_problem(after) else "New record"
+    if before["holder"].casefold() != after["holder"].casefold():
+        return "Holder change"
+    if len(after.get("improvements", [])) > len(before.get("improvements", [])):
+        return "New record"
+    if before.get("active") != after.get("active"):
+        if before.get("active") and after.get("active"):
+            return "New witness"
+        return "Certificate change"
+    if before["value"] != after["value"]:
+        return "Score update"
+    return None
+
+
+def record_history(root=ROOT):
+    """Mainline transitions in commit order, including retired problems."""
     shallow = subprocess.check_output(["git", "rev-parse", "--is-shallow-repository"],
                                       cwd=root, text=True).strip()
     if shallow == "true":
         raise ValueError("record dates require full Git history (git fetch --unshallow)")
     log = subprocess.check_output([
         "git", "log", "--first-parent", "--reverse", "--raw", "--no-abbrev", "--no-renames",
-        "--format=@%H %ct %(trailers:key=Verification-run,valueonly)", "--",
+        "--format=@%H%x09%ct%x09%s%x09%(trailers:key=Verification-run,valueonly,separator=%x2c)", "--",
         "problems/*/best/record.json",
     ], cwd=root, text=True)
     changes, oids = [], set()
     for line in log.splitlines():
         if line.startswith("@"):
-            sha, timestamp, *run = line[1:].split()
-            run_id = run[0] if len(run) == 1 and re.fullmatch(r"[0-9]+", run[0]) else ""
-            origin = Origin(sha, int(timestamp), run_id)
+            sha, timestamp, subject, run = line[1:].split("\t", 3)
+            pr = re.fullmatch(r"Record verified submission from PR #([0-9]+)", subject)
+            origin = Origin(sha, int(timestamp), run if run.isdecimal() else "", pr[1] if pr else "")
         elif line.startswith(":"):
             raw, path = line.split("\t")
-            _, _, before, after, status = raw.split()
-            if status != "D":
-                changes.append((path.split("/")[1], before, after, origin))
-                oids.add(after)
-                if status != "A":
-                    oids.add(before)
-    identities = record_identities(root, oids)
+            _, _, before, after, _ = raw.split()
+            changes.append((path.split("/")[1], before, after, origin))
+            oids.update(oid for oid in (before, after) if oid.strip("0"))
+    blobs = record_blobs(root, oids)
+    aliases = {}
+    for slug, old, new, origin in changes:
+        if origin.commit == CREDIT_MIGRATION and old in blobs and new in blobs:
+            aliases[slug, blobs[old]["holder"]] = blobs[new]["holder"]
+    events = []
+    before_migration = True
+    for slug, old, new, origin in changes:
+        before, after = blobs.get(old), blobs.get(new)
+        if before_migration or origin.commit == CREDIT_MIGRATION:
+            if before:
+                before = dict(before, holder=aliases.get((slug, before["holder"]), before["holder"]))
+            if origin.commit == CREDIT_MIGRATION:
+                before_migration = False
+            elif after:
+                after = dict(after, holder=aliases.get((slug, after["holder"]), after["holder"]))
+        kind = change_kind(before, after)
+        if kind:
+            events.append(Event(slug, origin, before, after, kind))
+    return events
+
+
+def current_origins(events):
     result = {}
-    for slug, before, after, origin in changes:
-        if identities.get(before) != identities[after]:
-            result[slug] = origin
+    for event in events:
+        if event.after is None:
+            result.pop(event.slug, None)
+        else:
+            result[event.slug] = event.origin
     return result
+
+
+def record_origins(root=ROOT):
+    return current_origins(record_history(root))
+
+
+def agent_credit(record):
+    if record.get("agent_model_self_reported") is True:
+        return " · ".join(record[key] for key in ("agent", "model") if record.get(key))
+    return ""
 
 
 @dataclass(frozen=True)
@@ -103,9 +179,7 @@ def standings(records, origins):
     for slugs in held.values():
         latest = min(slugs, key=lambda slug: (-origins[slug].timestamp, slug))
         record = records[latest]
-        credit = ""
-        if record.get("agent_model_self_reported") is True:
-            credit = " · ".join(record[key] for key in ("agent", "model") if record.get(key))
+        credit = agent_credit(record)
         rows.append(Standing(record["holder"], len(slugs), latest, credit))
     return sorted(rows, key=lambda row: (-row.held, row.holder.lower()))
 
