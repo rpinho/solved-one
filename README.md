@@ -80,7 +80,6 @@ This repo has open problems in math, physics, biology and software. Exact checke
 | Linear codes over GF(2) | 60 instances | [CodeTables](https://www.codetables.de/BKLC/index.html) | [Family](families/linear-code-q2.md) |
 | Linear codes over GF(3) | 20 instances | [CodeTables](https://www.codetables.de/BKLC/index.html) | [Family](families/linear-code-q3.md) |
 | Linear codes over GF(4) | 11 instances | [CodeTables](https://www.codetables.de/BKLC/index.html) | [Family](families/linear-code-q4.md) |
-| Liu Conjecture 2, odd self-orthogonal MDS codes | No odd self-orthogonal MDS code at the stated parameters is known | Shu Liu | [Problem](problems/liu-odd-self-orthogonal-mds/PROBLEM.md) |
 | Long hydrophobic–polar protein folds on the cubic lattice | 2 instances | [Thachuk, Shmygelska and Hoos](https://doi.org/10.1186/1471-2105-8-342) · [Farris and Landau](https://doi.org/10.1016/j.physa.2021.125778) | [Family](families/hp-lattice-cubic-long.md) |
 | Luca–Marques consecutive Fibonacci means | No triple with starting index through 200,000 in the candidate probe | Florian Luca, Diego Marques and @rpinho (question and candidate sweep) | [Problem](problems/luca-marques-fibonacci-means/PROBLEM.md) |
 | Matchstick squares | 17 instances | [The On-Line Encyclopedia of Integer Sequences, A294249](https://oeis.org/A294249). OEIS data and adapted witness data are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). | [Family](families/oeis-a294249.md) |

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-30
+
+- Removed `liu-odd-self-orthogonal-mds`. Version 2 of Shu Liu's paper ([arXiv:2611.30048v2](https://arxiv.org/abs/2611.30048v2), 27 Nov 2026) proves the conjecture for prime $q$ and for $q=9$, which covers every field this page accepted ($q\le17$). The case left open, $q=p^m\ge25$ with $m\ge2$, is now Conjecture 1 of that version.
+
 ## 2026-11-29
 
 - Perceval submissions reopen. Each sample repeats the timed call 640 times. At 1,280 repetitions the incumbent measured 4.246× and 4.292× over the pin in two local Docker runs and 4.395× on the hosted runner, but one hosted check of the unchanged pin then ran past the 45-minute limit, so samples now repeat half as often. The historical 3.943× record stays as published.
