@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Generate the submission instructions in each problem page."""
+"""Generate submission instructions, source credits and broader links on problem pages."""
 
 import argparse
 
-from problem_records import LTS_CREDIT, LTS_SITE, ROOT, left_to_solve, records
+from problem_records import LJCR_CREDIT, LTS_CREDIT, LTS_SITE, ROOT, left_to_solve, records
 
 START = "<!-- how-to-submit:start -->"
 END = "<!-- how-to-submit:end -->"
@@ -49,8 +49,15 @@ def strip_block(text, slug, start, end):
     return head.rstrip("\n") + ("\n\n" + tail.lstrip("\n") if tail.strip() else "\n")
 
 
-def render_page(text, slug, extension, broader=None):
+def render_page(text, slug, extension, broader=None, family=None):
     text = strip_block(text, slug, LTS_START, LTS_END)
+    if family == "covering-design":
+        before, heading, after = text.partition("\n## Source\n")
+        if not heading:
+            raise ValueError(f"{slug}: missing Source section for the La Jolla credit")
+        source = after.partition("\n## ")[0]
+        if LJCR_CREDIT not in source.splitlines():
+            text = before + heading + "\n" + LJCR_CREDIT + "\n\n" + after.lstrip("\n")
     start_count, end_count = text.count(START), text.count(END)
     if start_count != end_count or start_count > 1:
         raise ValueError(f"{slug}: expected at most one complete submission block")
@@ -89,7 +96,7 @@ def main():
     for slug, record in problem_records.items():
         page = pages[slug]
         original = page.read_text(encoding="utf-8")
-        rendered = render_page(original, slug, record["extension"], broader.get(slug))
+        rendered = render_page(original, slug, record["extension"], broader.get(slug), record.get("family"))
         if rendered != original:
             stale.append(slug)
             if not args.check:

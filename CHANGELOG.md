@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-01
+
+- Daniel Gordon confirmed that the La Jolla Covering Repository data is CC BY 4.0. Every covering-design problem now names the repository and links to [ljcr.dmgordon.org](https://ljcr.dmgordon.org).
+
 ## 2026-11-30
 
 - Removed `liu-odd-self-orthogonal-mds`. Version 2 of Shu Liu's paper ([arXiv:2611.30048v2](https://arxiv.org/abs/2611.30048v2), 27 Nov 2026) proves the conjecture for prime $q$ and for $q=9$, which covers every field this page accepted ($q\le17$). The case left open, $q=p^m\ge25$ with $m\ge2$, is now Conjecture 1 of that version.

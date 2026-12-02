@@ -26,7 +26,11 @@ that their union has size `binom(19,6)`.
 
 ## Source
 
-The published design is by **Chanhun Jeong**. The certificate encodes the source's block list as JSON. [Commit-pinned construction](https://github.com/keyolk/covering-designs/blob/b42aad566c3f1ceb726fc65b26fd153deb51d5eb/covers/C_19_10_6_229.txt). [Archived source row](best/jeong-2026-11-28.json).
+Covering designs from the La Jolla Covering Repository (Daniel Gordon, https://ljcr.dmgordon.org), CC BY 4.0
+
+The [La Jolla v1.2.1 archive](https://doi.org/10.5281/zenodo.24119701) credits **Jan de Heer and Steve Muir** for the earlier 230-block design.
+
+The published design is by **Chanhun Jeong**. His 229-block construction is available under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The certificate encodes the source's block list as JSON. [Commit-pinned construction](https://github.com/keyolk/covering-designs/blob/b42aad566c3f1ceb726fc65b26fd153deb51d5eb/covers/C_19_10_6_229.txt). [Archived source row](best/jeong-2026-11-28.json).
 
 <!-- left-to-solve:start -->
 ## Broader question on Left to Solve

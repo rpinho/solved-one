@@ -5,7 +5,7 @@ from urllib.parse import urljoin, urlsplit
 
 from ci import PAUSED
 from leaderboard import HANDLE, REPO, agent_credit, discipline, open_problem
-from problem_records import LTS_CREDIT, LTS_SITE, ROOT, SITE, left_to_solve, natural
+from problem_records import LJCR_CREDIT, LJCR_SITE, LTS_CREDIT, LTS_SITE, ROOT, SITE, left_to_solve, natural
 from problem_pages import END, LTS_END, LTS_START, START
 from evidence import evidence, replay_job
 from views import chip, columns, filters, page, share_box, time_tag, user_link, user_path
@@ -113,6 +113,7 @@ def problem_page(slug, record, events, first, runs, replay, image_path):
 <p class="state">{escape(label)}{(' · ' + status) if status else ''}</p></section>
 {first_credit}<p><a href="{base}PROBLEM.md">Full statement and sources</a>{proof}
 {(' · Data licence: ' + escape(licence)) if licence else ''}</p>
+{f'<p>Family source · <a href="{LJCR_SITE}">{LJCR_CREDIT}</a></p>' if record.get("family") == "covering-design" else ''}
 {broader_line(slug)}
 <section class="split"><div><h2>Check it yourself</h2><p>{escape(check_note(slug, record))}</p>
 <code class="block">{command(slug)}</code><p>{checks}</p><a href="../../verify/#{slug}">Verification guide</a></div>

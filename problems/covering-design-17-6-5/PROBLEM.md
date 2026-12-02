@@ -26,6 +26,8 @@ that their union has size `binom(17,5)`.
 
 ## Source
 
+Covering designs from the La Jolla Covering Repository (Daniel Gordon, https://ljcr.dmgordon.org), CC BY 4.0
+
 The La Jolla Coverings Repository archive, maintained by Daniel M. Gordon, credits **Mathias Liesener**. [Version 1.2.1 source bounds and block lists](https://doi.org/10.5281/zenodo.24119701). The archived block list is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). [Certificate attribution](best/ATTRIBUTION.md).
 
 <!-- left-to-solve:start -->

@@ -2,7 +2,7 @@
 
 Minimize the number of k-element blocks needed to cover every t-element subset of v points.
 
-Many contributors constructed the archived designs. The individual record holders are credited below. [La Jolla Coverings Repository](https://doi.org/10.5281/zenodo.24119701) by Daniel M. Gordon ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))
+Many contributors constructed the archived designs. The individual record holders are credited below. Covering designs from the La Jolla Covering Repository (Daniel Gordon, https://ljcr.dmgordon.org), CC BY 4.0 · [Archive v1.2.1](https://doi.org/10.5281/zenodo.24119701) · [Licence](https://creativecommons.org/licenses/by/4.0/)
 
 The problem pages link to the active block lists. Attribution for La Jolla certificates accompanies each block list.
 

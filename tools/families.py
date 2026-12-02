@@ -5,7 +5,7 @@ import argparse
 from collections import defaultdict
 from dataclasses import dataclass
 
-from problem_records import ROOT, holder_text, markdown_row, natural, records
+from problem_records import LJCR_CREDIT, ROOT, holder_text, markdown_row, natural, records
 
 
 @dataclass(frozen=True)
@@ -162,8 +162,8 @@ FAMILIES = {
     "covering-design": Family(
         "Covering designs",
         "Minimize the number of k-element blocks needed to cover every t-element subset of v points.",
-        "[La Jolla Coverings Repository](https://doi.org/10.5281/zenodo.24119701) by Daniel M. Gordon "
-        "([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/))",
+        f"{LJCR_CREDIT} · [Archive v1.2.1](https://doi.org/10.5281/zenodo.24119701) · "
+        "[Licence](https://creativecommons.org/licenses/by/4.0/)",
         "Many contributors constructed the archived designs.",
         "The problem pages link to the active block lists. "
         "Attribution for La Jolla certificates accompanies each block list.",

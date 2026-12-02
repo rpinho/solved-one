@@ -6,6 +6,8 @@ import re
 
 SITE = "https://rpinho.github.io/solved-one/"
 ROOT = Path(__file__).resolve().parents[1]
+LJCR_SITE = "https://ljcr.dmgordon.org"
+LJCR_CREDIT = f"Covering designs from the La Jolla Covering Repository (Daniel Gordon, {LJCR_SITE}), CC BY 4.0"
 
 
 def natural(text):
